@@ -1,5 +1,6 @@
 package com.frestfeld.medievalalchemy;
 
+import com.frestfeld.medievalalchemy.creativemodtab.ModCreativeModeTabs;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -35,10 +36,11 @@ public class MedievalFantasyAndAlchemy {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+        ModCreativeModeTabs.register(modEventBus);
+
         ModItems.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
-        modEventBus.addListener(this::addCreative);
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
@@ -46,14 +48,6 @@ public class MedievalFantasyAndAlchemy {
     private void commonSetup(FMLCommonSetupEvent event) {
 
     }
-    // Add the example block item to the building block tab
-    private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-            event.accept(ModItems.MORTAR_AND_PESTLE);
-        }
-
-    }
-
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
     @SubscribeEvent
