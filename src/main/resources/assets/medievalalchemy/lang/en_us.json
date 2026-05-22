@@ -1,13 +1,3 @@
 {
-  "itemGroup.medievalalchemy": "Example Mod Tab",
-  "block.medievalalchemy.example_block": "Example Block",
-  "item.medievalalchemy.example_item": "Example Item",
-
-  "medievalalchemy.configuration.title": "MedievalFantasyAndAlchemy Configs",
-  "medievalalchemy.configuration.section.medievalalchemy.common.toml": "MedievalFantasyAndAlchemy Configs",
-  "medievalalchemy.configuration.section.medievalalchemy.common.toml.title": "MedievalFantasyAndAlchemy Configs",
-  "medievalalchemy.configuration.items": "Item List",
-  "medievalalchemy.configuration.logDirtBlock": "Log Dirt Block",
-  "medievalalchemy.configuration.magicNumberIntroduction": "Magic Number Text",
-  "medievalalchemy.configuration.magicNumber": "Magic Number"
+  "item.medievalalchemy.mortar_and_pestle": "Mortar and Pestle"
 }
