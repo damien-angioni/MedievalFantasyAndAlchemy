@@ -1,5 +1,6 @@
 package com.frestfeld.medievalalchemy;
 
+import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.creativemodtab.ModCreativeModeTabs;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -39,6 +40,7 @@ public class MedievalFantasyAndAlchemy {
         ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
