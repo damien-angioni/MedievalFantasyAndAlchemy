@@ -3,5 +3,15 @@
   "creativetab.medievalalchemy.medieval_ingredients": "Medieval ingredients",
   "creativetab.medievalalchemy.medieval_consumables": "Medieval consumables",
   "creativetab.medievalalchemy.medieval_blocks": "Medieval blocks",
-  "item.medievalalchemy.mortar_and_pestle": "Mortar and Pestle"
+
+  "item.medievalalchemy.mortar_and_pestle": "Mortar and Pestle",
+
+  "item.medievalalchemy.raw_tin": "Raw tin",
+  "item.medievalalchemy.tin_ingot": "Tin ingot",
+  "item.medievalalchemy.tin_nugget": "Tin nugget",
+
+  "block.medievalalchemy.tin_ore": "Tin ore",
+  "block.medievalalchemy.deepslate_tin_ore": "Deepslate tin ore",
+  "block.medievalalchemy.raw_tin_block": "Raw tin block",
+  "block.medievalalchemy.tin_block": "Tin block"
 }

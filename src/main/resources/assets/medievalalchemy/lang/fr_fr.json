@@ -3,5 +3,15 @@
   "creativetab.medievalalchemy.medieval_ingredients": "Ingrédients médiévaux",
   "creativetab.medievalalchemy.medieval_consumables": "Consommables médiévaux",
   "creativetab.medievalalchemy.medieval_blocks": "Blocs médiévaux",
-  "item.medievalalchemy.mortar_and_pestle": "Mortier et Pilon"
+
+  "item.medievalalchemy.mortar_and_pestle": "Mortier et Pilon",
+
+  "item.medievalalchemy.raw_tin": "Etain brut",
+  "item.medievalalchemy.tin_ingot": "Lingot d'étain",
+  "item.medievalalchemy.tin_nugget": "Pépitte d'étain",
+
+  "block.medievalalchemy.tin_ore": "Minerai d'étain",
+  "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
+  "block.medievalalchemy.raw_tin_block": "Bloc d'étain brut",
+  "block.medievalalchemy.tin_block": "Bloc d'étain"
 }

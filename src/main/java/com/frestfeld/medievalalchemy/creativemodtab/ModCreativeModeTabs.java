@@ -1,6 +1,7 @@
 package com.frestfeld.medievalalchemy.creativemodtab;
 
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
+import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -22,11 +23,13 @@ public class ModCreativeModeTabs {
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
             }).build());
-    public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
+    public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.TIN_INGOT.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_ingredients")))
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_tools_tab"))
             .displayItems((itemDisplayParameters, output) -> {
-                output.accept(ModItems.MORTAR_AND_PESTLE);
+                output.accept(ModItems.RAW_TIN);
+                output.accept(ModItems.TIN_INGOT);
+                output.accept(ModItems.TIN_NUGGET);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_CONSUMABLES_TAB = CREATIVE_MODE_TABS.register("medieval_consumables_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_consumables")))
@@ -34,11 +37,14 @@ public class ModCreativeModeTabs {
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
             }).build());
-    public static  final Supplier<CreativeModeTab> MEDIEVAL_BLOCKS_TAB = CREATIVE_MODE_TABS.register("medieval_blocks_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
+    public static  final Supplier<CreativeModeTab> MEDIEVAL_BLOCKS_TAB = CREATIVE_MODE_TABS.register("medieval_blocks_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModBlocks.TIN_BLOCK.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_blocks")))
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_consumables_tab"))
             .displayItems((itemDisplayParameters, output) -> {
-                output.accept(ModItems.MORTAR_AND_PESTLE);
+                output.accept(ModBlocks.TIN_ORE);
+                output.accept(ModBlocks.DEEPSLATE_TIN_ORE);
+                output.accept(ModBlocks.RAW_TIN_BLOCK);
+                output.accept(ModBlocks.TIN_BLOCK);
             }).build());
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);

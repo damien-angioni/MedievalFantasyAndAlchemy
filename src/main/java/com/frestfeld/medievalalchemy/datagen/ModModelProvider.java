@@ -1,6 +1,7 @@
 package com.frestfeld.medievalalchemy.datagen;
 
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
+import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -15,7 +16,16 @@ public class ModModelProvider extends ModelProvider{
 
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
+        //Items:
         itemModels.generateFlatItem(ModItems.MORTAR_AND_PESTLE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.RAW_TIN.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.TIN_INGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.TIN_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        //Blocks:
+        blockModels.createTrivialCube(ModBlocks.TIN_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.RAW_TIN_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.TIN_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.DEEPSLATE_TIN_ORE.get());
     }
 }
 

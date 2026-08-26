@@ -7,15 +7,24 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 public class ModItems {
-    // Will contain all the future items.
+    // Register for NeoForge items management
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MedievalFantasyAndAlchemy.MODID);
 
-    // Items down there:
+    // Items are down there:
     public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.registerSimpleItem("mortar_and_pestle",
             ()-> new Item.Properties()
                     .stacksTo(1)
                     .durability(99));
-    // Call canal for items.
+    public static final DeferredItem<Item> RAW_TIN = ITEMS.registerSimpleItem("raw_tin",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> TIN_INGOT = ITEMS.registerSimpleItem("tin_ingot",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> TIN_NUGGET = ITEMS.registerSimpleItem("tin_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    // load the items register on Mod Event Bus at start.
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);
     }
