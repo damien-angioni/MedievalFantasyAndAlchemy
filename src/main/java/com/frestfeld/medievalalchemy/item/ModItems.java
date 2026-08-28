@@ -33,6 +33,12 @@ public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("te
     public static final DeferredItem<Item> OXYDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxyded_tea_leaves",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    public static final DeferredItem<Item> BRONZE_BLAST = ITEMS.registerSimpleItem("bronze_blast",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> BRONZE_INGOT = ITEMS.registerSimpleItem("bronze_ingot",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
     // load the items register on Mod Event Bus at start.
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);

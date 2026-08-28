@@ -23,7 +23,7 @@ public class ModCreativeModeTabs {
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
             }).build());
-    public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.TIN_INGOT.get())))
+    public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.BRONZE_INGOT.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_ingredients")))
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_tools_tab"))
             .displayItems((itemDisplayParameters, output) -> {
@@ -33,6 +33,8 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.TEA_SEEDS);
                 output.accept(ModItems.TEA_LEAVES);
                 output.accept(ModItems.OXYDED_TEA_LEAVES);
+                output.accept(ModItems.BRONZE_BLAST);
+                output.accept(ModItems.BRONZE_INGOT);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_CONSUMABLES_TAB = CREATIVE_MODE_TABS.register("medieval_consumables_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_consumables")))

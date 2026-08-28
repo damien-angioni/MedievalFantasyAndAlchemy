@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:copper_nugget",
+    "minecraft:copper_nugget",
+    "minecraft:copper_nugget",
+    "minecraft:copper_nugget",
+    "medievalalchemy:tin_nugget",
+    "medievalalchemy:tin_nugget",
+    "medievalalchemy:tin_nugget",
+    "medievalalchemy:tin_nugget",
+    "#medievalalchemy:coals"
+  ],
+  "result": {
+    "id": "medievalalchemy:bronze_blast",
+    "count": 1
+  }
+}
