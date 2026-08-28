@@ -24,6 +24,15 @@ public class ModItems {
     public static final DeferredItem<Item> TIN_NUGGET = ITEMS.registerSimpleItem("tin_nugget",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    public static final DeferredItem<Item> TEA_SEEDS = ITEMS.registerSimpleItem("tea_seeds",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> OXYDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxyded_tea_leaves",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
     // load the items register on Mod Event Bus at start.
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);

@@ -30,6 +30,9 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.RAW_TIN);
                 output.accept(ModItems.TIN_INGOT);
                 output.accept(ModItems.TIN_NUGGET);
+                output.accept(ModItems.TEA_SEEDS);
+                output.accept(ModItems.TEA_LEAVES);
+                output.accept(ModItems.OXYDED_TEA_LEAVES);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_CONSUMABLES_TAB = CREATIVE_MODE_TABS.register("medieval_consumables_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_consumables")))

@@ -9,6 +9,9 @@
   "item.medievalalchemy.raw_tin": "Etain brut",
   "item.medievalalchemy.tin_ingot": "Lingot d'étain",
   "item.medievalalchemy.tin_nugget": "Pépitte d'étain",
+  "item.medievalalchemy.tea_seeds": "Graines de thé",
+  "item.medievalalchemy.tea_leaves": "Feuilles de thé",
+  "item.medievalalchemy.oxyded_tea_leaves": "Feuilles de thé oxydées",
 
   "block.medievalalchemy.tin_ore": "Minerai d'étain",
   "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
