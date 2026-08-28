@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "medievalalchemy:tin_ingot"
+  ],
+  "result": {
+    "id": "medievalalchemy:tin_nugget",
+    "count": 9
+  }
+}

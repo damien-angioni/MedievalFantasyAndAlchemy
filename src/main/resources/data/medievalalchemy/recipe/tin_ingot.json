@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "TTT",
+    "TTT"
+  ],
+  "key": {
+    "T": "medievalalchemy:tin_nugget"
+  },
+  "result": {
+    "id": "medievalalchemy:tin_ingot",
+    "count": 1
+  }
+}
