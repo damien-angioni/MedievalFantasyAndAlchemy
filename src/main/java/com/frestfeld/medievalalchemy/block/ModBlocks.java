@@ -1,5 +1,6 @@
 package com.frestfeld.medievalalchemy.block;
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
+import com.frestfeld.medievalalchemy.block.crop.TeaCropBlock;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.Block;
@@ -7,6 +8,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -45,6 +47,8 @@ public class ModBlocks {
             .mapColor(MapColor.DEEPSLATE)
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
+    public static final DeferredBlock TEA_CROP = BLOCKS.registerBlock("tea_crop",properties -> new TeaCropBlock(properties.randomTicks().instabreak().mapColor(MapColor.COLOR_GREEN).noCollision().pushReaction(PushReaction.DESTROY).sound(SoundType.GRASS)));
+
 
     private static <T extends Block>  DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function){
         DeferredBlock<T> toReturn = BLOCKS.registerBlock(name, function);

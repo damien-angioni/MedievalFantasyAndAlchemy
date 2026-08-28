@@ -1,6 +1,9 @@
 package com.frestfeld.medievalalchemy.item;
 
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
+import com.frestfeld.medievalalchemy.block.ModBlocks;
+import com.frestfeld.medievalalchemy.food.ModFoods;
+import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -24,15 +27,15 @@ public class ModItems {
     public static final DeferredItem<Item> TIN_NUGGET = ITEMS.registerSimpleItem("tin_nugget",
             ()-> new Item.Properties()
                     .stacksTo(64));
-    public static final DeferredItem<Item> TEA_SEEDS = ITEMS.registerSimpleItem("tea_seeds",
+    public static final DeferredItem<Item> TEA_SEEDS = ITEMS.registerItem("tea_seeds",
+            properties -> new net.minecraft.world.item.BlockItem((net.minecraft.world.level.block.Block) ModBlocks.TEA_CROP.get(), properties.stacksTo(64)));
+
+    public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
             ()-> new Item.Properties()
-                    .stacksTo(64));
-public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
-            ()-> new Item.Properties()
-                    .stacksTo(64));
+                    .stacksTo(64).food(ModFoods.TEA_LEAVES));
     public static final DeferredItem<Item> OXYDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxyded_tea_leaves",
             ()-> new Item.Properties()
-                    .stacksTo(64));
+                    .stacksTo(64).food(ModFoods.OXYDED_TEA_LEAVES));
     public static final DeferredItem<Item> BRONZE_BLAST = ITEMS.registerSimpleItem("bronze_blast",
             ()-> new Item.Properties()
                     .stacksTo(64));
