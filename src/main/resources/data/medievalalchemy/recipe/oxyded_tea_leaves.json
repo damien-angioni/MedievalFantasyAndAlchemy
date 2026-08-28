@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "category": "misc",
+  "cookingtime": 100,
+  "ingredient": "medievalalchemy:tea_leaves",
+  "result": {
+    "id": "medievalalchemy:oxyded_tea_leaves"
+  }
+}
