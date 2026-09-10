@@ -2,7 +2,6 @@ package com.frestfeld.medievalalchemy.block.crop;
 
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.world.level.ItemLike;
-import net.minecraft.world.level.block.BeetrootBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.CropBlock;
 import net.minecraft.world.level.block.state.BlockState;
