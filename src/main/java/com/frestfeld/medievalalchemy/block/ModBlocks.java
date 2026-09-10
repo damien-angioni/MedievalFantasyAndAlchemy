@@ -61,6 +61,13 @@ public class ModBlocks {
         registerBlockItem(name, toReturn);
         return toReturn;
     }
+    public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block",properties -> new Block(properties
+            .strength(4.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.IRON)
+            .mapColor(MapColor.COLOR_ORANGE)
+            .instrument(NoteBlockInstrument.TRUMPET)
+    ));
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) { ModItems.ITEMS.registerItem(name,properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));}
 
     // load the blocks register on Mod Event Bus.

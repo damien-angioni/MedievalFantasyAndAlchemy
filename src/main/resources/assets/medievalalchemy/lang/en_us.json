@@ -14,9 +14,11 @@
   "item.medievalalchemy.oxided_tea_leaves": "Oxided tea leaves",
   "item.medievalalchemy.bronze_blast": "Bronze blast",
   "item.medievalalchemy.bronze_ingot": "Bronze ingot",
+  "item.medievalalchemy.bronze_nugget": "Bronze nugget",
 
   "block.medievalalchemy.tin_ore": "Tin ore",
   "block.medievalalchemy.deepslate_tin_ore": "Deepslate tin ore",
   "block.medievalalchemy.raw_tin_block": "Raw tin block",
-  "block.medievalalchemy.tin_block": "Tin block"
+  "block.medievalalchemy.tin_block": "Tin block",
+  "block.medievalalchemy.bronze_block": "Bronze block"
 }

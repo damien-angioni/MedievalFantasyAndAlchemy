@@ -91,6 +91,30 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(ModItems.TIN_NUGGET.get()), has(ModItems.TIN_NUGGET.get()))
                 .group("bronze")
                 .save(output);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BRONZE_BLOCK.get())
+                .pattern("BBB")
+                .pattern("BBB")
+                .pattern("BBB")
+                .define('B', ModItems.BRONZE_INGOT.get())
+                .unlockedBy(getHasName(ModItems.BRONZE_INGOT.get()), has(ModItems.BRONZE_INGOT))
+                .group("bronze")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.BRONZE_INGOT.get(), 9)
+                .requires(ModBlocks.BRONZE_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.BRONZE_BLOCK.get()), has(ModBlocks.BRONZE_BLOCK))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.BRONZE_NUGGET.get(), 9)
+                .requires(ModItems.BRONZE_INGOT)
+                .unlockedBy(getHasName(ModItems.BRONZE_INGOT.get()), has(ModItems.BRONZE_INGOT))
+                .save(output);
+        shaped(RecipeCategory.MISC, ModItems.BRONZE_INGOT.get())
+                .pattern("BBB")
+                .pattern("BBB")
+                .pattern("BBB")
+                .define('B', ModItems.BRONZE_NUGGET.get())
+                .unlockedBy(getHasName(ModItems.BRONZE_NUGGET.get()), has(ModItems.BRONZE_NUGGET))
+                .group("bronze")
+                .save(output,"medievalalchemy:bronze_ingot_from_nuggets");
         oreBlasting(BRONZE_CHARGE, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.BRONZE_INGOT.get(),0.25f,100,"bronze");
 
         //Tea group

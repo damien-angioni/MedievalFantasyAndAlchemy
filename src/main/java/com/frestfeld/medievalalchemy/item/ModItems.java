@@ -45,6 +45,10 @@ public class ModItems {
             ()-> new Item.Properties()
                     .stacksTo(64));
 
+    public static final DeferredItem<Item> BRONZE_NUGGET = ITEMS.registerSimpleItem("bronze_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }

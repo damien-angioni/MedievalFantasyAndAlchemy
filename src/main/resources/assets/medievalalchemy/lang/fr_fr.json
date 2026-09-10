@@ -14,9 +14,11 @@
   "item.medievalalchemy.oxided_tea_leaves": "Feuilles de thé oxidées",
   "item.medievalalchemy.bronze_blast": "Alliage de bronze",
   "item.medievalalchemy.bronze_ingot": "Lingot de bronze",
+  "item.medievalalchemy.bronze_nugget": "Pépitte de Bronze",
 
   "block.medievalalchemy.tin_ore": "Minerai d'étain",
   "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
   "block.medievalalchemy.raw_tin_block": "Bloc d'étain brut",
-  "block.medievalalchemy.tin_block": "Bloc d'étain"
+  "block.medievalalchemy.tin_block": "Bloc d'étain",
+  "block.medievalalchemy.bronze_block": "Bloc de bronze"
 }

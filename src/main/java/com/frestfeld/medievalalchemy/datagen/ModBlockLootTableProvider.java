@@ -34,6 +34,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
     protected void generate() {
         dropSelf(ModBlocks.TIN_BLOCK.get());
         dropSelf(ModBlocks.RAW_TIN_BLOCK.get());
+        dropSelf(ModBlocks.BRONZE_BLOCK.get());
 
         //add('oreblock', createOreDrop('oreblock', 'oreitem'));
 
@@ -41,27 +42,27 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.DEEPSLATE_TIN_ORE.get(), createMultipleOreDrops(ModBlocks.DEEPSLATE_TIN_ORE.get(), ModItems.RAW_TIN.get(),2,5));
         this.add(ModBlocks.TEA_CROP.get(),
                 LootTable.lootTable()
-                        // POOL 1 : Les feuilles de thé (Uniquement si mûre + soumis à la Fortune)
+                        // POOL 1: First Pool: Tea leaves
                         .withPool(LootPool.lootPool()
                                 .add(LootItem.lootTableItem(ModItems.TEA_LEAVES.get())
                                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(ModBlocks.TEA_CROP.get())
                                                 .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(TeaCropBlock.AGE, 7)))
-                                        // Configuration de base : entre 1 et 3 feuilles
+                                        // Base Configuration: 1 - 3 leaves
                                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 3.0F)))
-                                        // Bonus de Fortune appliqué ici ! (Augmente les feuilles de thé)
+                                        // Applying Fortune bonus on leaves drop
                                         .apply(ApplyBonusCount.addOreBonusCount(this.registries.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.FORTUNE)))
                                 )
                         )
-                        // POOL 2 : La graine de base (Donnée dans TOUS les cas, même si pas mûre, pour pouvoir la replanter)
+                        // POOL 2: The seed from breaking it
                         .withPool(LootPool.lootPool()
                                 .add(LootItem.lootTableItem(ModItems.TEA_SEEDS.get()))
                         )
-                        // POOL 3 : Les graines supplémentaires (Entre 0 et 2 bonus UNIQUEMENT si la plante est mûre, sans Fortune)
+                        // POOL 3: Additional seed from breaking fully grown plant.
                         .withPool(LootPool.lootPool()
                                 .add(LootItem.lootTableItem(ModItems.TEA_SEEDS.get())
                                         .when(LootItemBlockStatePropertyCondition.hasBlockStateProperties(ModBlocks.TEA_CROP.get())
                                                 .setProperties(StatePropertiesPredicate.Builder.properties().hasProperty(TeaCropBlock.AGE, 7)))
-                                        // Ajoute entre 0 et 2 graines de manière uniforme (0, 1 ou 2)
+                                        // Applying in a range of 0 to two seeds to the one from breaking.
                                         .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 2.0F)))
                                 )
                         )
