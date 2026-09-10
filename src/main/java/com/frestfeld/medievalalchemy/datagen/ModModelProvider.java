@@ -22,7 +22,6 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.RAW_TIN.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.TIN_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.TIN_NUGGET.get(), ModelTemplates.FLAT_ITEM);
-        //itemModels.generateFlatItem(ModItems.TEA_SEEDS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.TEA_LEAVES.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.OXIDED_TEA_LEAVES.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.BRONZE_BLAST.get(), ModelTemplates.FLAT_ITEM);
