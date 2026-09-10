@@ -32,7 +32,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.TIN_NUGGET);
                 output.accept(ModItems.TEA_SEEDS);
                 output.accept(ModItems.TEA_LEAVES);
-                output.accept(ModItems.OXYDED_TEA_LEAVES);
+                output.accept(ModItems.OXIDED_TEA_LEAVES);
                 output.accept(ModItems.BRONZE_BLAST);
                 output.accept(ModItems.BRONZE_INGOT);
             }).build());

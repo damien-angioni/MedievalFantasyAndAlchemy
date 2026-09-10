@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 0.25,
+  "group": "bronze",
+  "ingredient": "medievalalchemy:bronze_blast",
+  "result": {
+    "id": "medievalalchemy:bronze_ingot"
+  }
+}

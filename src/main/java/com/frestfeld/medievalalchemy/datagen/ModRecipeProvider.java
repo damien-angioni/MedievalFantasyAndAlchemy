@@ -1,0 +1,105 @@
+package com.frestfeld.medievalalchemy.datagen;
+
+import com.frestfeld.medievalalchemy.block.ModBlocks;
+import com.frestfeld.medievalalchemy.item.ModItems;
+import net.minecraft.core.HolderLookup;
+import net.minecraft.data.PackOutput;
+import net.minecraft.data.recipes.RecipeCategory;
+import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CookingBookCategory;
+import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.SmokingRecipe;
+import net.minecraft.world.level.ItemLike;
+
+import java.util.List;
+import java.util.concurrent.CompletableFuture;
+
+public class ModRecipeProvider extends RecipeProvider {
+    public ModRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
+        super(registries, output);
+    }
+
+    public static class Runner extends RecipeProvider.Runner {
+
+        public Runner(PackOutput packOutput, CompletableFuture<HolderLookup.Provider> registries) {
+            super(packOutput, registries);
+        }
+
+        @Override
+        protected RecipeProvider createRecipeProvider(HolderLookup.Provider registries, RecipeOutput output) {
+            return new ModRecipeProvider(registries, output);
+        }
+
+        @Override
+        public String getName() {
+            return "MedievalAlchemmy Recipes";
+        }
+    }
+    @Override
+    protected void buildRecipes() {
+        //Tin group
+        List<ItemLike> TIN_SMELTABLES = List.of(ModItems.RAW_TIN,ModBlocks.TIN_ORE,ModBlocks.DEEPSLATE_TIN_ORE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TIN_BLOCK.get())
+                .pattern("TTT")
+                .pattern("TTT")
+                .pattern("TTT")
+                .define('T', ModItems.TIN_INGOT.get())
+                .unlockedBy(getHasName(ModItems.TIN_INGOT.get()), has(ModItems.TIN_INGOT))
+                .group("tin")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.TIN_INGOT.get(), 9)
+                .requires(ModBlocks.TIN_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.TIN_BLOCK.get()), has(ModBlocks.TIN_BLOCK))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.TIN_NUGGET.get(), 9)
+                .requires(ModItems.TIN_INGOT)
+                .unlockedBy(getHasName(ModItems.TIN_INGOT.get()), has(ModItems.TIN_INGOT))
+                .save(output);
+        shaped(RecipeCategory.MISC, ModItems.TIN_INGOT.get())
+                .pattern("TTT")
+                .pattern("TTT")
+                .pattern("TTT")
+                .define('T', ModItems.TIN_NUGGET.get())
+                .unlockedBy(getHasName(ModItems.TIN_NUGGET.get()), has(ModItems.TIN_NUGGET))
+                .group("tin")
+                .save(output,"medievalalchemy:tin_ingot_from_nuggets");
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RAW_TIN_BLOCK.get())
+                .pattern("TTT")
+                .pattern("TTT")
+                .pattern("TTT")
+                .define('T', ModItems.RAW_TIN.get())
+                .unlockedBy(getHasName(ModItems.RAW_TIN.get()), has(ModItems.RAW_TIN))
+                .group("tin")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.RAW_TIN.get(), 9)
+                .requires(ModBlocks.RAW_TIN_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.RAW_TIN_BLOCK.get()), has(ModBlocks.RAW_TIN_BLOCK))
+                .save(output);
+        oreSmelting(TIN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.TIN_INGOT.get(),0.25f,200,"tin");
+        oreBlasting(TIN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.TIN_INGOT.get(),0.25f,100,"tin");
+
+        //Bronze group
+        List<ItemLike> BRONZE_CHARGE = List.of(ModItems.BRONZE_BLAST);
+        shapeless(RecipeCategory.MISC, ModItems.BRONZE_BLAST.get())
+                .requires(ModItems.TIN_NUGGET.get(), 4)
+                .requires(Items.COPPER_NUGGET, 4)
+                .requires(ItemTags.COALS)
+                .unlockedBy(getHasName(ModItems.TIN_NUGGET.get()), has(ModItems.TIN_NUGGET.get()))
+                .group("bronze")
+                .save(output);
+        oreBlasting(BRONZE_CHARGE, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.BRONZE_INGOT.get(),0.25f,100,"bronze");
+
+        //Tea group
+        SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
+                .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))
+                .group("tea")
+                .save(output);
+
+        //No group
+
+    }
+}

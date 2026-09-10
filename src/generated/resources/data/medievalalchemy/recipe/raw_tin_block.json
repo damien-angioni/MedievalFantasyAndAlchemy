@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "tin",
+  "key": {
+    "T": "medievalalchemy:raw_tin"
+  },
+  "pattern": [
+    "TTT",
+    "TTT",
+    "TTT"
+  ],
+  "result": {
+    "id": "medievalalchemy:raw_tin_block"
+  }
+}

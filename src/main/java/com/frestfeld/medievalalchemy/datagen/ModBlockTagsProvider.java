@@ -20,14 +20,16 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.RAW_TIN_BLOCK.get())
-                .add(ModBlocks.TIN_BLOCK.get())
-                .add(ModBlocks.TIN_ORE.get())
-                .add(ModBlocks.DEEPSLATE_TIN_ORE.get());
+                .add(ModBlocks.getRK(ModBlocks.RAW_TIN_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.TIN_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.TIN_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_TIN_ORE.get()));
         tag(BlockTags.NEEDS_STONE_TOOL)
-                .add(ModBlocks.RAW_TIN_BLOCK.get())
-                .add(ModBlocks.TIN_BLOCK.get())
-                .add(ModBlocks.TIN_ORE.get())
-                .add(ModBlocks.DEEPSLATE_TIN_ORE.get());
+                .add(ModBlocks.getRK(ModBlocks.RAW_TIN_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.TIN_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.TIN_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_TIN_ORE.get()));
+        tag(BlockTags.CROPS)
+                .add(ModBlocks.getRK(ModBlocks.TEA_CROP.get()));
     }
 }

@@ -3,6 +3,8 @@ package com.frestfeld.medievalalchemy.item;
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
 import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.food.ModFoods;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
@@ -33,7 +35,7 @@ public class ModItems {
     public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
             ()-> new Item.Properties()
                     .stacksTo(64).food(ModFoods.TEA_LEAVES));
-    public static final DeferredItem<Item> OXYDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxyded_tea_leaves",
+    public static final DeferredItem<Item> OXIDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxided_tea_leaves",
             ()-> new Item.Properties()
                     .stacksTo(64).food(ModFoods.OXYDED_TEA_LEAVES));
     public static final DeferredItem<Item> BRONZE_BLAST = ITEMS.registerSimpleItem("bronze_blast",
@@ -42,6 +44,10 @@ public class ModItems {
     public static final DeferredItem<Item> BRONZE_INGOT = ITEMS.registerSimpleItem("bronze_ingot",
             ()-> new Item.Properties()
                     .stacksTo(64));
+
+    public static ResourceKey<Item> getRK(Item item){
+        return BuiltInRegistries.ITEM.getResourceKey(item).get();
+    }
     // load the items register on Mod Event Bus at start.
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);
