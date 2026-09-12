@@ -26,12 +26,16 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.BRONZE_BLAST.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.BRONZE_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.BRONZE_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.RUBY.get(), ModelTemplates.FLAT_ITEM);
         //Blocks:
         blockModels.createTrivialCube(ModBlocks.TIN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RAW_TIN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.TIN_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_TIN_ORE.get());
         blockModels.createTrivialCube(ModBlocks.BRONZE_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.RUBY_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.DEEPSLATE_RUBY_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.RUBY_BLOCK.get());
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);
 

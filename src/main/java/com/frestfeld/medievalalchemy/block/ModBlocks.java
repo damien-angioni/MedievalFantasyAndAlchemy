@@ -49,6 +49,34 @@ public class ModBlocks {
             .mapColor(MapColor.DEEPSLATE)
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
+    public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block",properties -> new Block(properties
+            .strength(4.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.IRON)
+            .mapColor(MapColor.COLOR_ORANGE)
+            .instrument(NoteBlockInstrument.TRUMPET)
+    ));
+    public static final DeferredBlock<Block> RUBY_ORE = registerBlock("ruby_ore", properties -> new Block(properties
+            .strength(3.0F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.COLOR_RED)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
+    public static final DeferredBlock<Block> DEEPSLATE_RUBY_ORE = registerBlock("deepslate_ruby_ore", properties -> new Block(properties
+            .strength(4.5F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.DEEPSLATE)
+            .mapColor(MapColor.COLOR_RED)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
+    public static final DeferredBlock<Block> RUBY_BLOCK = registerBlock("ruby_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_RED)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->
             new TeaCropBlock(properties.randomTicks().instabreak().mapColor(MapColor.COLOR_GREEN).noCollision().pushReaction(PushReaction.DESTROY).sound(SoundType.GRASS)));
 
@@ -61,13 +89,7 @@ public class ModBlocks {
         registerBlockItem(name, toReturn);
         return toReturn;
     }
-    public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block",properties -> new Block(properties
-            .strength(4.0F, 6.0F)
-            .requiresCorrectToolForDrops()
-            .sound(SoundType.IRON)
-            .mapColor(MapColor.COLOR_ORANGE)
-            .instrument(NoteBlockInstrument.TRUMPET)
-    ));
+
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) { ModItems.ITEMS.registerItem(name,properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));}
 
     // load the blocks register on Mod Event Bus.

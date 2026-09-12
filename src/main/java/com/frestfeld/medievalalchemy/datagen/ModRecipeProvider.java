@@ -117,6 +117,23 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(output,"medievalalchemy:bronze_ingot_from_nuggets");
         oreBlasting(BRONZE_CHARGE, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.BRONZE_INGOT.get(),0.25f,100,"bronze");
 
+        //Ruby group
+        List<ItemLike> RUBY_SMELTABLES = List.of(ModBlocks.RUBY_ORE,ModBlocks.DEEPSLATE_RUBY_ORE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RUBY_BLOCK.get())
+                .pattern("RRR")
+                .pattern("RRR")
+                .pattern("RRR")
+                .define('R', ModItems.RUBY.get())
+                .unlockedBy(getHasName(ModItems.RUBY.get()), has(ModItems.RUBY))
+                .group("ruby")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.RUBY.get(), 9)
+                .requires(ModBlocks.RUBY_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.RUBY_BLOCK.get()), has(ModBlocks.RUBY_BLOCK))
+                .save(output);
+        oreSmelting(RUBY_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.RUBY.get(),0.25f,200,"ruby");
+        oreBlasting(RUBY_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.RUBY.get(),0.25f,100,"ruby");
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))
@@ -124,6 +141,12 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(output);
 
         //No group
-
+        shaped(RecipeCategory.TOOLS, ModItems.MORTAR_AND_PESTLE.get())
+                .pattern("S")
+                .pattern("B")
+                .define('S', Items.STICK)
+                .define('B', Items.BOWL)
+                .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                .save(output);
     }
 }

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "minecraft:bowl",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "S",
+    "B"
+  ],
+  "result": {
+    "id": "medievalalchemy:mortar_and_pestle"
+  }
+}

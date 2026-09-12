@@ -1,5 +1,8 @@
 {
   "values": [
-    "medievalalchemy:bronze_block"
+    "medievalalchemy:bronze_block",
+    "medievalalchemy:ruby_ore",
+    "medievalalchemy:deepslate_ruby_ore",
+    "medievalalchemy:ruby_block"
   ]
 }

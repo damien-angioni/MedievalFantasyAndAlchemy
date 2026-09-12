@@ -36,6 +36,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.BRONZE_BLAST);
                 output.accept(ModItems.BRONZE_INGOT);
                 output.accept(ModItems.BRONZE_NUGGET);
+                output.accept(ModItems.RUBY);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_CONSUMABLES_TAB = CREATIVE_MODE_TABS.register("medieval_consumables_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_consumables")))
@@ -52,6 +53,9 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.RAW_TIN_BLOCK);
                 output.accept(ModBlocks.TIN_BLOCK);
                 output.accept(ModBlocks.BRONZE_BLOCK);
+                output.accept(ModBlocks.RUBY_ORE);
+                output.accept(ModBlocks.DEEPSLATE_RUBY_ORE);
+                output.accept(ModBlocks.RUBY_BLOCK);
             }).build());
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);

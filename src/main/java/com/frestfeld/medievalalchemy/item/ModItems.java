@@ -44,8 +44,10 @@ public class ModItems {
     public static final DeferredItem<Item> BRONZE_INGOT = ITEMS.registerSimpleItem("bronze_ingot",
             ()-> new Item.Properties()
                     .stacksTo(64));
-
     public static final DeferredItem<Item> BRONZE_NUGGET = ITEMS.registerSimpleItem("bronze_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> RUBY = ITEMS.registerSimpleItem("ruby",
             ()-> new Item.Properties()
                     .stacksTo(64));
 

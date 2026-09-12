@@ -15,10 +15,14 @@
   "item.medievalalchemy.bronze_blast": "Alliage de bronze",
   "item.medievalalchemy.bronze_ingot": "Lingot de bronze",
   "item.medievalalchemy.bronze_nugget": "Pépitte de Bronze",
+  "item.medievalalchemy.ruby": "Rubis",
 
   "block.medievalalchemy.tin_ore": "Minerai d'étain",
   "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
   "block.medievalalchemy.raw_tin_block": "Bloc d'étain brut",
   "block.medievalalchemy.tin_block": "Bloc d'étain",
-  "block.medievalalchemy.bronze_block": "Bloc de bronze"
+  "block.medievalalchemy.bronze_block": "Bloc de bronze",
+  "block.medievalalchemy.ruby_ore": "Minerai de rubis",
+  "block.medievalalchemy.deepslate_ruby_ore": "Minerai de rubis dans l'ardoise",
+  "block.medievalalchemy.ruby_block": "Bloc de rubis"
 }
