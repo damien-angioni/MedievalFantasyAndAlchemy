@@ -134,6 +134,47 @@ public class ModRecipeProvider extends RecipeProvider {
         oreSmelting(RUBY_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.RUBY.get(),0.25f,200,"ruby");
         oreBlasting(RUBY_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.RUBY.get(),0.25f,100,"ruby");
 
+        //Silver Group
+        List<ItemLike> SILVER_SMELTABLES = List.of(ModItems.RAW_SILVER,ModBlocks.SILVER_ORE,ModBlocks.DEEPSLATE_SILVER_ORE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SILVER_BLOCK.get())
+                .pattern("SSS")
+                .pattern("SSS")
+                .pattern("SSS")
+                .define('S', ModItems.SILVER_INGOT.get())
+                .unlockedBy(getHasName(ModItems.SILVER_INGOT.get()), has(ModItems.SILVER_INGOT))
+                .group("silver")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.SILVER_INGOT.get(), 9)
+                .requires(ModBlocks.SILVER_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.SILVER_BLOCK.get()), has(ModBlocks.SILVER_BLOCK))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.SILVER_NUGGET.get(), 9)
+                .requires(ModItems.SILVER_INGOT)
+                .unlockedBy(getHasName(ModItems.SILVER_INGOT.get()), has(ModItems.SILVER_INGOT))
+                .save(output);
+        shaped(RecipeCategory.MISC, ModItems.SILVER_INGOT.get())
+                .pattern("SSS")
+                .pattern("SSS")
+                .pattern("SSS")
+                .define('S', ModItems.SILVER_NUGGET.get())
+                .unlockedBy(getHasName(ModItems.SILVER_NUGGET.get()), has(ModItems.SILVER_NUGGET))
+                .group("silver")
+                .save(output,"medievalalchemy:silver_ingot_from_nuggets");
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RAW_SILVER_BLOCK.get())
+                .pattern("SSS")
+                .pattern("SSS")
+                .pattern("SSS")
+                .define('S', ModItems.RAW_SILVER.get())
+                .unlockedBy(getHasName(ModItems.RAW_SILVER.get()), has(ModItems.RAW_SILVER))
+                .group("silver")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.RAW_SILVER.get(), 9)
+                .requires(ModBlocks.RAW_SILVER_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.RAW_SILVER_BLOCK.get()), has(ModBlocks.RAW_SILVER_BLOCK))
+                .save(output);
+        oreSmelting(SILVER_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.SILVER_INGOT.get(),0.25f,200,"silver");
+        oreBlasting(SILVER_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.SILVER_INGOT.get(),0.25f,100,"silver");
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))

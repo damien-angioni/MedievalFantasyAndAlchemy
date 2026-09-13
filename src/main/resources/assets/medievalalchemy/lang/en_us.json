@@ -16,6 +16,9 @@
   "item.medievalalchemy.bronze_ingot": "Bronze ingot",
   "item.medievalalchemy.bronze_nugget": "Bronze nugget",
   "item.medievalalchemy.ruby": "Ruby",
+  "item.medievalalchemy.raw_silver": "Raw silver",
+  "item.medievalalchemy.silver_ingot": "Silver ingot",
+  "item.medievalalchemy.silver_nugget": "Silver nugget",
 
   "block.medievalalchemy.tin_ore": "Tin ore",
   "block.medievalalchemy.deepslate_tin_ore": "Deepslate tin ore",
@@ -24,5 +27,9 @@
   "block.medievalalchemy.bronze_block": "Bronze block",
   "block.medievalalchemy.ruby_ore": "Ruby ore",
   "block.medievalalchemy.deepslate_ruby_ore": "Deepslate ruby ore",
-  "block.medievalalchemy.ruby_block": "Ruby block"
+  "block.medievalalchemy.ruby_block": "Ruby block",
+  "block.medievalalchemy.silver_ore": "Silver ore",
+  "block.medievalalchemy.deepslate_silver_ore": "Deepslate silver ore",
+  "block.medievalalchemy.raw_silver_block": "Raw silver block",
+  "block.medievalalchemy.silver_block": "Silver ore"
 }

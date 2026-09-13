@@ -50,6 +50,15 @@ public class ModItems {
     public static final DeferredItem<Item> RUBY = ITEMS.registerSimpleItem("ruby",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    public static final DeferredItem<Item> RAW_SILVER = ITEMS.registerSimpleItem("raw_silver",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> SILVER_INGOT = ITEMS.registerSimpleItem("silver_ingot",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> SILVER_NUGGET = ITEMS.registerSimpleItem("silver_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
 
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

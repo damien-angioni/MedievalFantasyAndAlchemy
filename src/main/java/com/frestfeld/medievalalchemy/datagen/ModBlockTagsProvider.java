@@ -33,7 +33,11 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.BRONZE_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.RUBY_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_RUBY_ORE.get()))
-                .add(ModBlocks.getRK(ModBlocks.RUBY_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.RUBY_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.SILVER_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_SILVER_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.RAW_SILVER_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.SILVER_BLOCK.get()));
         tag(BlockTags.CROPS)
                 .add(ModBlocks.getRK(ModBlocks.TEA_CROP.get()));
     }

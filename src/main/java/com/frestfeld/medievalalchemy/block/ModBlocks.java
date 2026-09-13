@@ -60,14 +60,14 @@ public class ModBlocks {
             .strength(3.0F, 3.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.STONE)
-            .mapColor(MapColor.COLOR_RED)
+            .mapColor(MapColor.STONE)
             .instrument(NoteBlockInstrument.BIT)
     ));
     public static final DeferredBlock<Block> DEEPSLATE_RUBY_ORE = registerBlock("deepslate_ruby_ore", properties -> new Block(properties
             .strength(4.5F, 3.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.DEEPSLATE)
-            .mapColor(MapColor.COLOR_RED)
+            .mapColor(MapColor.DEEPSLATE)
             .instrument(NoteBlockInstrument.BIT)
     ));
     public static final DeferredBlock<Block> RUBY_BLOCK = registerBlock("ruby_block", properties -> new Block(properties
@@ -75,6 +75,34 @@ public class ModBlocks {
             .requiresCorrectToolForDrops()
             .sound(SoundType.METAL)
             .mapColor(MapColor.COLOR_RED)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
+    public static final DeferredBlock<Block> SILVER_ORE = registerBlock("silver_ore", properties -> new Block(properties
+            .strength(3.0F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.STONE)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
+    public static final DeferredBlock<Block> DEEPSLATE_SILVER_ORE = registerBlock("deepslate_silver_ore", properties -> new Block(properties
+            .strength(4.5F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.DEEPSLATE)
+            .mapColor(MapColor.DEEPSLATE)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
+    public static final DeferredBlock<Block> RAW_SILVER_BLOCK = registerBlock("raw_silver_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_GRAY)
+            .instrument(NoteBlockInstrument.BIT)
+    ));
+    public static final DeferredBlock<Block> SILVER_BLOCK = registerBlock("silver_block", properties -> new Block(properties
+            .strength(3.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_LIGHT_GRAY)
             .instrument(NoteBlockInstrument.BIT)
     ));
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->
