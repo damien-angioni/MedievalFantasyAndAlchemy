@@ -67,6 +67,12 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL);
+                output.accept(ModBlocks.LAPIS_LAZULI_BRICKS);
+                output.accept(ModBlocks.LAPIS_LAZULI_BRICKS_STAIRS);
+                output.accept(ModBlocks.LAPIS_LAZULI_BRICKS_SLAB);
+                output.accept(ModBlocks.LAPIS_LAZULI_BRICKS_WALL);
+                output.accept(ModBlocks.QUARTZ_ORE);
+                output.accept(ModBlocks.DEEPSLATE_QUARTZ_ORE);
             }).build());
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);

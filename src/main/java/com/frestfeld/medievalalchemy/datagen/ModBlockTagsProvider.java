@@ -27,7 +27,13 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get()))
                 .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS.get()))
                 .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get()))
-                .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get()));
+                .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get()))
+                .add(ModBlocks.getRK(ModBlocks.LAPIS_LAZULI_BRICKS.get()))
+                .add(ModBlocks.getRK(ModBlocks.LAPIS_LAZULI_BRICKS_STAIRS.get()))
+                .add(ModBlocks.getRK(ModBlocks.LAPIS_LAZULI_BRICKS_SLAB.get()))
+                .add(ModBlocks.getRK(ModBlocks.LAPIS_LAZULI_BRICKS_WALL.get()))
+                .add(ModBlocks.getRK(ModBlocks.QUARTZ_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_QUARTZ_ORE.get()));
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.RAW_TIN_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.TIN_BLOCK.get()))
@@ -45,6 +51,7 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.CROPS)
                 .add(ModBlocks.getRK(ModBlocks.TEA_CROP.get()));
         tag(BlockTags.WALLS)
-                .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get()));
+                .add(ModBlocks.getRK(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get()))
+                .add(ModBlocks.getRK(ModBlocks.LAPIS_LAZULI_BRICKS_WALL.get()));
     }
 }

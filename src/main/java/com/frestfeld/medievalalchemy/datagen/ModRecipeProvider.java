@@ -176,7 +176,7 @@ public class ModRecipeProvider extends RecipeProvider {
         oreBlasting(SILVER_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.SILVER_INGOT.get(),0.25f,100,"silver");
 
         //Lapis Lazuli group
-        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get())
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get(), 4)
                 .pattern("LL")
                 .pattern("LL")
                 .define('L', Items.LAPIS_LAZULI)
@@ -189,6 +189,24 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(output);
         slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get());
         wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get(), ModBlocks.SMALL_LAPIS_LAZULI_BRICKS);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LAPIS_LAZULI_BRICKS.get(), 4)
+                .pattern("SS")
+                .pattern("SS")
+                .define('S', ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get())
+                .unlockedBy(getHasName(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get()), has(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS))
+                .group("lapis_lazuli")
+                .save(output);
+        stairBuilder(ModBlocks.LAPIS_LAZULI_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.LAPIS_LAZULI_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.LAPIS_LAZULI_BRICKS.get()), has(ModBlocks.LAPIS_LAZULI_BRICKS))
+                .group("lapis_lazuli")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LAPIS_LAZULI_BRICKS_SLAB.get(), ModBlocks.LAPIS_LAZULI_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LAPIS_LAZULI_BRICKS_WALL.get(), ModBlocks.LAPIS_LAZULI_BRICKS);
+
+        //Quartz group
+        List<ItemLike> QUARTZ_SMELTABLES = List.of(ModBlocks.QUARTZ_ORE,ModBlocks.DEEPSLATE_QUARTZ_ORE);
+        oreSmelting(QUARTZ_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, Items.QUARTZ,0.25f,200,"silver");
+        oreBlasting(QUARTZ_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, Items.QUARTZ,0.25f,100,"silver");
 
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)

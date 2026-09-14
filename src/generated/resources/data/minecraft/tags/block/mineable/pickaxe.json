@@ -7,6 +7,12 @@
     "medievalalchemy:small_lapis_lazuli_bricks",
     "medievalalchemy:small_lapis_lazuli_bricks_stairs",
     "medievalalchemy:small_lapis_lazuli_bricks_slab",
-    "medievalalchemy:small_lapis_lazuli_bricks_wall"
+    "medievalalchemy:small_lapis_lazuli_bricks_wall",
+    "medievalalchemy:lapis_lazuli_bricks",
+    "medievalalchemy:lapis_lazuli_bricks_stairs",
+    "medievalalchemy:lapis_lazuli_bricks_slab",
+    "medievalalchemy:lapis_lazuli_bricks_wall",
+    "medievalalchemy:quartz_ore",
+    "medievalalchemy:deepslate_quartz_ore"
   ]
 }

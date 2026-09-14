@@ -10,6 +10,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
@@ -41,8 +42,12 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get());
         dropSelf(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS.get());
         dropSelf(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get());
+        dropSelf(ModBlocks.LAPIS_LAZULI_BRICKS.get());
+        dropSelf(ModBlocks.LAPIS_LAZULI_BRICKS_STAIRS.get());
+        dropSelf(ModBlocks.LAPIS_LAZULI_BRICKS_WALL.get());
 
         add(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
+        add(ModBlocks.LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
         //add('oreblock', createOreDrop('oreblock', 'oreitem'));
 
         add(ModBlocks.TIN_ORE.get(), createMultipleOreDrops(ModBlocks.TIN_ORE.get(), ModItems.RAW_TIN.get(),2,5));
@@ -51,6 +56,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.DEEPSLATE_RUBY_ORE.get(), block -> createOreDrop(block, ModItems.RUBY.get()));
         add(ModBlocks.SILVER_ORE.get(), block -> createOreDrop(block, ModItems.RAW_SILVER.get()));
         add(ModBlocks.DEEPSLATE_SILVER_ORE.get(), block -> createOreDrop(block, ModItems.RAW_SILVER.get()));
+        add(ModBlocks.QUARTZ_ORE.get(), createMultipleOreDrops(ModBlocks.QUARTZ_ORE.get(), Items.QUARTZ,1,4));
+        add(ModBlocks.DEEPSLATE_QUARTZ_ORE.get(), createMultipleOreDrops(ModBlocks.DEEPSLATE_QUARTZ_ORE.get(), Items.QUARTZ,1,4));
 
 
         this.add(ModBlocks.TEA_CROP.get(),

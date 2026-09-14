@@ -35,5 +35,11 @@
   "block.medievalalchemy.small_lapis_lazuli_bricks": "Small lapis lazuli bricks",
   "block.medievalalchemy.small_lapis_lazuli_bricks_stairs": "Small lapis lazuli bricks stairs",
   "block.medievalalchemy.small_lapis_lazuli_bricks_slab": "Small lapis lazuli bricks slab",
-  "block.medievalalchemy.small_lapis_lazuli_bricks_wall": "Small lapis lazuli bricks wall"
+  "block.medievalalchemy.small_lapis_lazuli_bricks_wall": "Small lapis lazuli bricks wall",
+  "block.medievalalchemy.lapis_lazuli_bricks": "Lapis lazuli bricks",
+  "block.medievalalchemy.lapis_lazuli_bricks_stairs": "Lapis lazuli bricks stairs",
+  "block.medievalalchemy.lapis_lazuli_bricks_slab": "Lapis lazuli bricks slab",
+  "block.medievalalchemy.lapis_lazuli_bricks_wall": "Lapis lazuli bricks wall",
+  "block.medievalalchemy.quartz_ore": "Quartz ore",
+  "block.medievalalchemy.deepslate_quartz_ore": "Deepslate quartz ore"
 }

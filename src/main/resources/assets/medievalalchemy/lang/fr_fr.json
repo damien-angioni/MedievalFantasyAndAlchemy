@@ -35,5 +35,11 @@
   "block.medievalalchemy.small_lapis_lazuli_bricks": "Briques fines de lapis lazuli",
   "block.medievalalchemy.small_lapis_lazuli_bricks_stairs": "Escaliers de briques fines de lapis lazuli",
   "block.medievalalchemy.small_lapis_lazuli_bricks_slab": "Dalle de briques fines de lapis lazuli",
-  "block.medievalalchemy.small_lapis_lazuli_bricks_wall": "Mur de briques fines de lapis lazuli"
+  "block.medievalalchemy.small_lapis_lazuli_bricks_wall": "Mur de briques fines de lapis lazuli",
+  "block.medievalalchemy.lapis_lazuli_bricks": "Briques de lapis lazuli",
+  "block.medievalalchemy.lapis_lazuli_bricks_stairs": "Escaliers de briques de lapis lazuli",
+  "block.medievalalchemy.lapis_lazuli_bricks_slab": "Dalle de briques de lapis lazuli",
+  "block.medievalalchemy.lapis_lazuli_bricks_wall": "Mur de briques de lapis lazuli",
+  "block.medievalalchemy.quartz_ore": "Minerai de quartz",
+  "block.medievalalchemy.deepslate_quartz_ore": "Minerai de quartz dans l'ardoise"
 }

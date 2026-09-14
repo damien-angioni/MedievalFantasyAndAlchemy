@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0.25,
+  "group": "silver",
+  "ingredient": "medievalalchemy:deepslate_quartz_ore",
+  "result": {
+    "id": "minecraft:quartz"
+  }
+}
