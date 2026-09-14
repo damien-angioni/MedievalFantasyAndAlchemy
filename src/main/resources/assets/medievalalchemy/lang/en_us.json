@@ -31,5 +31,9 @@
   "block.medievalalchemy.silver_ore": "Silver ore",
   "block.medievalalchemy.deepslate_silver_ore": "Deepslate silver ore",
   "block.medievalalchemy.raw_silver_block": "Raw silver block",
-  "block.medievalalchemy.silver_block": "Silver ore"
+  "block.medievalalchemy.silver_block": "Silver ore",
+  "block.medievalalchemy.small_lapis_lazuli_bricks": "Small lapis lazuli bricks",
+  "block.medievalalchemy.small_lapis_lazuli_bricks_stairs": "Small lapis lazuli bricks stairs",
+  "block.medievalalchemy.small_lapis_lazuli_bricks_slab": "Small lapis lazuli bricks slab",
+  "block.medievalalchemy.small_lapis_lazuli_bricks_wall": "Small lapis lazuli bricks wall"
 }

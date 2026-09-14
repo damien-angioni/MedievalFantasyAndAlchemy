@@ -43,6 +43,10 @@ public class ModModelProvider extends ModelProvider{
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_SILVER_ORE.get());
         blockModels.createTrivialCube(ModBlocks.RAW_SILVER_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.SILVER_BLOCK.get());
+        blockModels.family(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get())
+                .stairs(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS.get())
+                .slab(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get())
+                .wall(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get());
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);
 

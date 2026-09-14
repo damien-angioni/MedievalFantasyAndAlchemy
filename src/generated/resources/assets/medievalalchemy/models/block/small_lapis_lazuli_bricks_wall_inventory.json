@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "medievalalchemy:block/small_lapis_lazuli_bricks"
+  }
+}

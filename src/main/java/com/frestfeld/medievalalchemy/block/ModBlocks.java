@@ -5,8 +5,7 @@ import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
@@ -61,14 +60,14 @@ public class ModBlocks {
             .requiresCorrectToolForDrops()
             .sound(SoundType.STONE)
             .mapColor(MapColor.STONE)
-            .instrument(NoteBlockInstrument.BIT)
+            .instrument(NoteBlockInstrument.BASEDRUM)
     ));
     public static final DeferredBlock<Block> DEEPSLATE_RUBY_ORE = registerBlock("deepslate_ruby_ore", properties -> new Block(properties
             .strength(4.5F, 3.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.DEEPSLATE)
             .mapColor(MapColor.DEEPSLATE)
-            .instrument(NoteBlockInstrument.BIT)
+            .instrument(NoteBlockInstrument.BASEDRUM)
     ));
     public static final DeferredBlock<Block> RUBY_BLOCK = registerBlock("ruby_block", properties -> new Block(properties
             .strength(5.0F, 6.0F)
@@ -82,28 +81,56 @@ public class ModBlocks {
             .requiresCorrectToolForDrops()
             .sound(SoundType.STONE)
             .mapColor(MapColor.STONE)
-            .instrument(NoteBlockInstrument.BIT)
+            .instrument(NoteBlockInstrument.BASEDRUM)
     ));
     public static final DeferredBlock<Block> DEEPSLATE_SILVER_ORE = registerBlock("deepslate_silver_ore", properties -> new Block(properties
             .strength(4.5F, 3.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.DEEPSLATE)
             .mapColor(MapColor.DEEPSLATE)
-            .instrument(NoteBlockInstrument.BIT)
+            .instrument(NoteBlockInstrument.BASEDRUM)
     ));
     public static final DeferredBlock<Block> RAW_SILVER_BLOCK = registerBlock("raw_silver_block", properties -> new Block(properties
             .strength(5.0F, 6.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.METAL)
             .mapColor(MapColor.COLOR_GRAY)
-            .instrument(NoteBlockInstrument.BIT)
+            .instrument(NoteBlockInstrument.BASEDRUM)
     ));
     public static final DeferredBlock<Block> SILVER_BLOCK = registerBlock("silver_block", properties -> new Block(properties
             .strength(3.0F, 6.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.METAL)
             .mapColor(MapColor.COLOR_LIGHT_GRAY)
-            .instrument(NoteBlockInstrument.BIT)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> SMALL_LAPIS_LAZULI_BRICKS = registerBlock("small_lapis_lazuli_bricks", properties -> new Block(properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.LAPIS)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> SMALL_LAPIS_LAZULI_BRICKS_STAIRS = registerBlock("small_lapis_lazuli_bricks_stairs", properties -> new StairBlock(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get().defaultBlockState(), properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.LAPIS)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> SMALL_LAPIS_LAZULI_BRICKS_SLAB = registerBlock("small_lapis_lazuli_bricks_slab", properties -> new SlabBlock(properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.LAPIS)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> SMALL_LAPIS_LAZULI_BRICKS_WALL = registerBlock("small_lapis_lazuli_bricks_wall", properties -> new WallBlock(properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.LAPIS)
+            .instrument(NoteBlockInstrument.BASEDRUM)
     ));
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->
             new TeaCropBlock(properties.randomTicks().instabreak().mapColor(MapColor.COLOR_GREEN).noCollision().pushReaction(PushReaction.DESTROY).sound(SoundType.GRASS)));

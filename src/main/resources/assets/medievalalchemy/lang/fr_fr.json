@@ -31,5 +31,9 @@
   "block.medievalalchemy.silver_ore": "Minerai d'argent",
   "block.medievalalchemy.deepslate_silver_ore": "Minerai d'argent dans l'ardoise",
   "block.medievalalchemy.raw_silver_block": "Bloc d'argent brut",
-  "block.medievalalchemy.silver_block": "Bloc d'argent"
+  "block.medievalalchemy.silver_block": "Bloc d'argent",
+  "block.medievalalchemy.small_lapis_lazuli_bricks": "Briques fines de lapis lazuli",
+  "block.medievalalchemy.small_lapis_lazuli_bricks_stairs": "Escaliers de briques fines de lapis lazuli",
+  "block.medievalalchemy.small_lapis_lazuli_bricks_slab": "Dalle de briques fines de lapis lazuli",
+  "block.medievalalchemy.small_lapis_lazuli_bricks_wall": "Mur de briques fines de lapis lazuli"
 }

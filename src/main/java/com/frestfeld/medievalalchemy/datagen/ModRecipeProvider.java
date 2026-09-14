@@ -175,6 +175,21 @@ public class ModRecipeProvider extends RecipeProvider {
         oreSmelting(SILVER_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.SILVER_INGOT.get(),0.25f,200,"silver");
         oreBlasting(SILVER_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.SILVER_INGOT.get(),0.25f,100,"silver");
 
+        //Lapis Lazuli group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get())
+                .pattern("LL")
+                .pattern("LL")
+                .define('L', Items.LAPIS_LAZULI)
+                .unlockedBy("has_lapis_lazuli", has(Items.LAPIS_LAZULI))
+                .group("lapis_lazuli")
+                .save(output);
+        stairBuilder(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get()), has(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS))
+                .group("lapis_lazuli")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get(), ModBlocks.SMALL_LAPIS_LAZULI_BRICKS);
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))

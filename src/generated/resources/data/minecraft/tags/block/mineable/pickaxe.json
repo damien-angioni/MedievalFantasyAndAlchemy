@@ -3,6 +3,10 @@
     "medievalalchemy:raw_tin_block",
     "medievalalchemy:tin_block",
     "medievalalchemy:tin_ore",
-    "medievalalchemy:deepslate_tin_ore"
+    "medievalalchemy:deepslate_tin_ore",
+    "medievalalchemy:small_lapis_lazuli_bricks",
+    "medievalalchemy:small_lapis_lazuli_bricks_stairs",
+    "medievalalchemy:small_lapis_lazuli_bricks_slab",
+    "medievalalchemy:small_lapis_lazuli_bricks_wall"
   ]
 }

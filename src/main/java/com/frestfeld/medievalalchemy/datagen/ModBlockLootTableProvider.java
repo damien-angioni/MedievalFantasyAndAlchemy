@@ -38,7 +38,11 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.RUBY_BLOCK.get());
         dropSelf(ModBlocks.RAW_SILVER_BLOCK.get());
         dropSelf(ModBlocks.SILVER_BLOCK.get());
+        dropSelf(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get());
+        dropSelf(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS.get());
+        dropSelf(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_WALL.get());
 
+        add(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
         //add('oreblock', createOreDrop('oreblock', 'oreitem'));
 
         add(ModBlocks.TIN_ORE.get(), createMultipleOreDrops(ModBlocks.TIN_ORE.get(), ModItems.RAW_TIN.get(),2,5));
