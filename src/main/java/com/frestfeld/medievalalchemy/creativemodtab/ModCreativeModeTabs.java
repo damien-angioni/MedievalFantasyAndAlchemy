@@ -58,6 +58,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.BRONZE_BLOCK);
                 output.accept(ModBlocks.RUBY_ORE);
                 output.accept(ModBlocks.DEEPSLATE_RUBY_ORE);
+                output.accept(ModBlocks.RUBY_BLOCK);
                 output.accept(ModBlocks.SILVER_ORE);
                 output.accept(ModBlocks.DEEPSLATE_SILVER_ORE);
                 output.accept(ModBlocks.RAW_SILVER_BLOCK);

@@ -1,0 +1,13 @@
+{
+  "values": {
+    "medievalalchemy:oxided_tea_leaves": {
+      "chance": 0.3
+    },
+    "medievalalchemy:tea_leaves": {
+      "chance": 0.3
+    },
+    "medievalalchemy:tea_seeds": {
+      "chance": 0.3
+    }
+  }
+}
