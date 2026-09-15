@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "niter",
+  "key": {
+    "#": "medievalalchemy:polished_niter"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "medievalalchemy:polished_niter_stairs"
+  }
+}

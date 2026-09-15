@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "medievalalchemy:block/polished_calcite",
+    "side": "medievalalchemy:block/polished_calcite",
+    "top": "medievalalchemy:block/polished_calcite"
+  }
+}

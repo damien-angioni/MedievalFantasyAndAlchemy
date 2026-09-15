@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "medievalalchemy:block/niter_block",
+    "side": "medievalalchemy:block/niter_block",
+    "top": "medievalalchemy:block/niter_block"
+  }
+}

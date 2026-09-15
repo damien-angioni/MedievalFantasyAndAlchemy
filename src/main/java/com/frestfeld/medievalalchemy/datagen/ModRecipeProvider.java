@@ -208,6 +208,189 @@ public class ModRecipeProvider extends RecipeProvider {
         oreSmelting(QUARTZ_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, Items.QUARTZ,0.25f,200,"silver");
         oreBlasting(QUARTZ_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, Items.QUARTZ,0.25f,100,"silver");
 
+        //Andesite group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.ANDESITE_BRICKS.get(), 4)
+                .pattern("AA")
+                .pattern("AA")
+            .define('A', Items.ANDESITE)
+                .unlockedBy("has_andesite", has(Items.ANDESITE))
+                .group("andesite")
+                .save(output);
+        stairBuilder(ModBlocks.ANDESITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.ANDESITE_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.ANDESITE_BRICKS.get()), has(ModBlocks.ANDESITE_BRICKS))
+                .group("andesite")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.ANDESITE_BRICKS_SLAB.get(), ModBlocks.ANDESITE_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.ANDESITE_BRICKS_WALL.get(), ModBlocks.ANDESITE_BRICKS);
+
+        //Diorite group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS.get(), 4)
+                .pattern("DD")
+                .pattern("DD")
+                .define('D', Items.DIORITE)
+                .unlockedBy("has_diorite", has(Items.DIORITE))
+                .group("diorite")
+                .save(output);
+        stairBuilder(ModBlocks.DIORITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.DIORITE_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.DIORITE_BRICKS.get()), has(ModBlocks.DIORITE_BRICKS))
+                .group("diorite")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_SLAB.get(), ModBlocks.DIORITE_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DIORITE_BRICKS_WALL.get(), ModBlocks.DIORITE_BRICKS);
+
+        //Granite group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRANITE_BRICKS.get(), 4)
+                .pattern("GG")
+                .pattern("GG")
+                .define('G', Items.GRANITE)
+                .unlockedBy("has_granite", has(Items.GRANITE))
+                .group("granite")
+                .save(output);
+        stairBuilder(ModBlocks.GRANITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.GRANITE_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.GRANITE_BRICKS.get()), has(ModBlocks.GRANITE_BRICKS))
+                .group("granite")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRANITE_BRICKS_SLAB.get(), ModBlocks.GRANITE_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.GRANITE_BRICKS_WALL.get(), ModBlocks.GRANITE_BRICKS);
+
+        //Dripstone group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE.get(), 4)
+                .pattern("DD")
+                .pattern("DD")
+                .define('D', Items.DRIPSTONE_BLOCK)
+                .unlockedBy("has_dripstone_block", has(Items.DRIPSTONE_BLOCK))
+                .group("dripstone")
+                .save(output);
+        stairBuilder(ModBlocks.POLISHED_DRIPSTONE_STAIRS.get(), Ingredient.of(ModBlocks.POLISHED_DRIPSTONE))
+                .unlockedBy(getHasName(ModBlocks.POLISHED_DRIPSTONE.get()), has(ModBlocks.POLISHED_DRIPSTONE))
+                .group("dripstone")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_SLAB.get(), ModBlocks.POLISHED_DRIPSTONE.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_WALL.get(), ModBlocks.POLISHED_DRIPSTONE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_BRICKS.get(), 4)
+                .pattern("PP")
+                .pattern("PP")
+                .define('P', ModBlocks.POLISHED_DRIPSTONE.get())
+                .unlockedBy(getHasName(ModBlocks.DRIPSTONE_BRICKS.get()), has(ModBlocks.DRIPSTONE_BRICKS))
+                .group("dripstone")
+                .save(output);
+        stairBuilder(ModBlocks.DRIPSTONE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.DRIPSTONE_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.DRIPSTONE_BRICKS.get()), has(ModBlocks.DRIPSTONE_BRICKS))
+                .group("dripstone")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_BRICKS_SLAB.get(), ModBlocks.DRIPSTONE_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_BRICKS_WALL.get(), ModBlocks.DRIPSTONE_BRICKS);
+
+        //Calcite group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE.get(), 4)
+                .pattern("CC")
+                .pattern("CC")
+                .define('C', Items.CALCITE)
+                .unlockedBy("has_calcite", has(Items.CALCITE))
+                .group("calcite")
+                .save(output);
+        stairBuilder(ModBlocks.POLISHED_CALCITE_STAIRS.get(), Ingredient.of(ModBlocks.POLISHED_CALCITE))
+                .unlockedBy(getHasName(ModBlocks.POLISHED_CALCITE.get()), has(ModBlocks.POLISHED_CALCITE))
+                .group("calcite")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE_SLAB.get(), ModBlocks.POLISHED_CALCITE.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_CALCITE_WALL.get(), ModBlocks.POLISHED_CALCITE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_BRICKS.get(), 4)
+                .pattern("PP")
+                .pattern("PP")
+                .define('P', ModBlocks.POLISHED_CALCITE.get())
+                .unlockedBy(getHasName(ModBlocks.POLISHED_CALCITE.get()), has(ModBlocks.POLISHED_CALCITE))
+                .group("calcite")
+                .save(output);
+        stairBuilder(ModBlocks.CALCITE_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.CALCITE_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.CALCITE_BRICKS.get()), has(ModBlocks.CALCITE_BRICKS))
+                .group("calcite")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_BRICKS_SLAB.get(), ModBlocks.CALCITE_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CALCITE_BRICKS_WALL.get(), ModBlocks.CALCITE_BRICKS);
+
+        //Phosphorus group
+        stairBuilder(ModBlocks.PHOSPHORUS_STAIRS.get(), Ingredient.of(ModBlocks.PHOSPHORUS_BLOCK))
+                .unlockedBy(getHasName(ModBlocks.PHOSPHORUS_BLOCK.get()), has(ModBlocks.PHOSPHORUS_BLOCK))
+                .group("phosphorus")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_SLAB.get(), ModBlocks.PHOSPHORUS_BLOCK.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_WALL.get(), ModBlocks.PHOSPHORUS_BLOCK);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_PHOSPHORUS.get())
+                .pattern("P")
+                .pattern("P")
+                .define('P', ModBlocks.PHOSPHORUS_SLAB.get())
+                .unlockedBy(getHasName(ModBlocks.PHOSPHORUS_SLAB.get()), has(ModBlocks.PHOSPHORUS_SLAB))
+                .group("phosphorus")
+                .save(output);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_PHOSPHORUS.get(), 4)
+                .pattern("PP")
+                .pattern("PP")
+                .define('P', ModBlocks.PHOSPHORUS_BLOCK.get())
+                .unlockedBy(getHasName(ModBlocks.PHOSPHORUS_BLOCK.get()), has(ModBlocks.PHOSPHORUS_BLOCK))
+                .group("phosphorus")
+                .save(output);
+        stairBuilder(ModBlocks.POLISHED_PHOSPHORUS_STAIRS.get(), Ingredient.of(ModBlocks.POLISHED_PHOSPHORUS))
+                .unlockedBy(getHasName(ModBlocks.POLISHED_PHOSPHORUS.get()), has(ModBlocks.POLISHED_PHOSPHORUS))
+                .group("phosphorus")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_PHOSPHORUS_SLAB.get(), ModBlocks.POLISHED_PHOSPHORUS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_PHOSPHORUS_WALL.get(), ModBlocks.POLISHED_PHOSPHORUS);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_BRICKS.get(), 4)
+                .pattern("PP")
+                .pattern("PP")
+                .define('P', ModBlocks.POLISHED_PHOSPHORUS.get())
+                .unlockedBy(getHasName(ModBlocks.POLISHED_PHOSPHORUS.get()), has(ModBlocks.POLISHED_PHOSPHORUS))
+                .group("phosphorus")
+                .save(output);
+        stairBuilder(ModBlocks.PHOSPHORUS_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.PHOSPHORUS_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.PHOSPHORUS_BRICKS.get()), has(ModBlocks.PHOSPHORUS_BRICKS))
+                .group("phosphorus")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_BRICKS_SLAB.get(), ModBlocks.PHOSPHORUS_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_BRICKS_WALL.get(), ModBlocks.PHOSPHORUS_BRICKS);
+
+        //Niter group
+        stairBuilder(ModBlocks.NITER_STAIRS.get(), Ingredient.of(ModBlocks.NITER_BLOCK))
+                .unlockedBy(getHasName(ModBlocks.NITER_BLOCK.get()), has(ModBlocks.NITER_BLOCK))
+                .group("niter")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_SLAB.get(), ModBlocks.NITER_BLOCK.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_WALL.get(), ModBlocks.NITER_BLOCK);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CHISELED_NITER.get())
+                .pattern("N")
+                .pattern("N")
+                .define('N', ModBlocks.NITER_SLAB.get())
+                .unlockedBy(getHasName(ModBlocks.NITER_SLAB.get()), has(ModBlocks.NITER_SLAB))
+                .group("niter")
+                .save(output);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_NITER.get(), 4)
+                .pattern("NN")
+                .pattern("NN")
+                .define('N', ModBlocks.NITER_BLOCK.get())
+                .unlockedBy(getHasName(ModBlocks.NITER_BLOCK.get()), has(ModBlocks.NITER_BLOCK))
+                .group("niter")
+                .save(output);
+        stairBuilder(ModBlocks.POLISHED_NITER_STAIRS.get(), Ingredient.of(ModBlocks.POLISHED_NITER))
+                .unlockedBy(getHasName(ModBlocks.POLISHED_NITER.get()), has(ModBlocks.POLISHED_NITER))
+                .group("niter")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_NITER_SLAB.get(), ModBlocks.POLISHED_NITER.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_NITER_WALL.get(), ModBlocks.POLISHED_NITER);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_BRICKS.get(), 4)
+                .pattern("PP")
+                .pattern("PP")
+                .define('P', ModBlocks.POLISHED_NITER.get())
+                .unlockedBy(getHasName(ModBlocks.POLISHED_NITER.get()), has(ModBlocks.POLISHED_NITER))
+                .group("niter")
+                .save(output);
+        stairBuilder(ModBlocks.NITER_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.NITER_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.NITER_BRICKS.get()), has(ModBlocks.NITER_BRICKS))
+                .group("niter")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_BRICKS_SLAB.get(), ModBlocks.NITER_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_BRICKS_WALL.get(), ModBlocks.NITER_BRICKS);
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))

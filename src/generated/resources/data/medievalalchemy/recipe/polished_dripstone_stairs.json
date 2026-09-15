@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "dripstone",
+  "key": {
+    "#": "medievalalchemy:polished_dripstone"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "medievalalchemy:polished_dripstone_stairs"
+  }
+}

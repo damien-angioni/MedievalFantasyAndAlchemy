@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "medievalalchemy:block/phosphorus_slab"
+    },
+    "type=double": {
+      "model": "medievalalchemy:block/phosphorus_block"
+    },
+    "type=top": {
+      "model": "medievalalchemy:block/phosphorus_slab_top"
+    }
+  }
+}

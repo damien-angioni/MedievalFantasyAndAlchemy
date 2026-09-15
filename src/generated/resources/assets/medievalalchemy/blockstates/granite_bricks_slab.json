@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "medievalalchemy:block/granite_bricks_slab"
+    },
+    "type=double": {
+      "model": "medievalalchemy:block/granite_bricks"
+    },
+    "type=top": {
+      "model": "medievalalchemy:block/granite_bricks_slab_top"
+    }
+  }
+}

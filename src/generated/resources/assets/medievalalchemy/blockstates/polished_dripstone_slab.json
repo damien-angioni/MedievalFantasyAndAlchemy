@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "medievalalchemy:block/polished_dripstone_slab"
+    },
+    "type=double": {
+      "model": "medievalalchemy:block/polished_dripstone"
+    },
+    "type=top": {
+      "model": "medievalalchemy:block/polished_dripstone_slab_top"
+    }
+  }
+}

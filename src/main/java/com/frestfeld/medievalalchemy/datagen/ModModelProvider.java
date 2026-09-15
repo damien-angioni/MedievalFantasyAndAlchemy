@@ -53,6 +53,61 @@ public class ModModelProvider extends ModelProvider{
                 .wall(ModBlocks.LAPIS_LAZULI_BRICKS_WALL.get());
         blockModels.createTrivialCube(ModBlocks.QUARTZ_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_QUARTZ_ORE.get());
+        blockModels.family(ModBlocks.ANDESITE_BRICKS.get())
+                .stairs(ModBlocks.ANDESITE_BRICKS_STAIRS.get())
+                .slab(ModBlocks.ANDESITE_BRICKS_SLAB.get())
+                .wall(ModBlocks.ANDESITE_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.DIORITE_BRICKS.get())
+                .stairs(ModBlocks.DIORITE_BRICKS_STAIRS.get())
+                .slab(ModBlocks.DIORITE_BRICKS_SLAB.get())
+                .wall(ModBlocks.DIORITE_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.GRANITE_BRICKS.get())
+                .stairs(ModBlocks.GRANITE_BRICKS_STAIRS.get())
+                .slab(ModBlocks.GRANITE_BRICKS_SLAB.get())
+                .wall(ModBlocks.GRANITE_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.POLISHED_DRIPSTONE.get())
+                .stairs(ModBlocks.POLISHED_DRIPSTONE_STAIRS.get())
+                .slab(ModBlocks.POLISHED_DRIPSTONE_SLAB.get())
+                .wall(ModBlocks.POLISHED_DRIPSTONE_WALL.get());
+        blockModels.family(ModBlocks.DRIPSTONE_BRICKS.get())
+                .stairs(ModBlocks.DRIPSTONE_BRICKS_STAIRS.get())
+                .slab(ModBlocks.DRIPSTONE_BRICKS_SLAB.get())
+                .wall(ModBlocks.DRIPSTONE_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.POLISHED_CALCITE.get())
+                .stairs(ModBlocks.POLISHED_CALCITE_STAIRS.get())
+                .slab(ModBlocks.POLISHED_CALCITE_SLAB.get())
+                .wall(ModBlocks.POLISHED_CALCITE_WALL.get());
+        blockModels.family(ModBlocks.CALCITE_BRICKS.get())
+                .stairs(ModBlocks.CALCITE_BRICKS_STAIRS.get())
+                .slab(ModBlocks.CALCITE_BRICKS_SLAB.get())
+                .wall(ModBlocks.CALCITE_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.PHOSPHORUS_BLOCK.get())
+                .stairs(ModBlocks.PHOSPHORUS_STAIRS.get())
+                .slab(ModBlocks.PHOSPHORUS_SLAB.get())
+                .wall(ModBlocks.PHOSPHORUS_WALL.get());
+        blockModels.createTrivialCube(ModBlocks.CHISELED_PHOSPHORUS.get());
+        blockModels.family(ModBlocks.POLISHED_PHOSPHORUS.get())
+                .stairs(ModBlocks.POLISHED_PHOSPHORUS_STAIRS.get())
+                .slab(ModBlocks.POLISHED_PHOSPHORUS_SLAB.get())
+                .wall(ModBlocks.POLISHED_PHOSPHORUS_WALL.get());
+        blockModels.family(ModBlocks.PHOSPHORUS_BRICKS.get())
+                .stairs(ModBlocks.PHOSPHORUS_BRICKS_STAIRS.get())
+                .slab(ModBlocks.PHOSPHORUS_BRICKS_SLAB.get())
+                .wall(ModBlocks.PHOSPHORUS_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.NITER_BLOCK.get())
+                .stairs(ModBlocks.NITER_STAIRS.get())
+                .slab(ModBlocks.NITER_SLAB.get())
+                .wall(ModBlocks.NITER_WALL.get());
+        blockModels.createTrivialCube(ModBlocks.CHISELED_NITER.get());
+        blockModels.family(ModBlocks.POLISHED_NITER.get())
+                .stairs(ModBlocks.POLISHED_NITER_STAIRS.get())
+                .slab(ModBlocks.POLISHED_NITER_SLAB.get())
+                .wall(ModBlocks.POLISHED_NITER_WALL.get());
+        blockModels.family(ModBlocks.NITER_BRICKS.get())
+                .stairs(ModBlocks.NITER_BRICKS_STAIRS.get())
+                .slab(ModBlocks.NITER_BRICKS_SLAB.get())
+                .wall(ModBlocks.NITER_BRICKS_WALL.get());
+
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);
 

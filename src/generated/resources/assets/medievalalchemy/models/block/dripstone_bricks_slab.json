@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "medievalalchemy:block/dripstone_bricks",
+    "side": "medievalalchemy:block/dripstone_bricks",
+    "top": "medievalalchemy:block/dripstone_bricks"
+  }
+}

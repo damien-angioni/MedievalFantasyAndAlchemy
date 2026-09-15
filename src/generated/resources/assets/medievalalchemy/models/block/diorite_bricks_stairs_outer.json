@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "medievalalchemy:block/diorite_bricks",
+    "side": "medievalalchemy:block/diorite_bricks",
+    "top": "medievalalchemy:block/diorite_bricks"
+  }
+}

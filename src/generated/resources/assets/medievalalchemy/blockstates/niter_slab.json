@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "medievalalchemy:block/niter_slab"
+    },
+    "type=double": {
+      "model": "medievalalchemy:block/niter_block"
+    },
+    "type=top": {
+      "model": "medievalalchemy:block/niter_slab_top"
+    }
+  }
+}

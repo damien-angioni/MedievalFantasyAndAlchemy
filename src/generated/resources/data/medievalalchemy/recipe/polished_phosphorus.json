@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "phosphorus",
+  "key": {
+    "P": "medievalalchemy:phosphorus_block"
+  },
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "result": {
+    "count": 4,
+    "id": "medievalalchemy:polished_phosphorus"
+  }
+}

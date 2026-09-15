@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "medievalalchemy:block/dripstone_bricks_slab"
+    },
+    "type=double": {
+      "model": "medievalalchemy:block/dripstone_bricks"
+    },
+    "type=top": {
+      "model": "medievalalchemy:block/dripstone_bricks_slab_top"
+    }
+  }
+}

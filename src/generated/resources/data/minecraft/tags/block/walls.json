@@ -1,6 +1,19 @@
 {
   "values": [
     "medievalalchemy:small_lapis_lazuli_bricks_wall",
-    "medievalalchemy:lapis_lazuli_bricks_wall"
+    "medievalalchemy:lapis_lazuli_bricks_wall",
+    "medievalalchemy:andesite_bricks_wall",
+    "medievalalchemy:diorite_bricks_wall",
+    "medievalalchemy:granite_bricks_wall",
+    "medievalalchemy:polished_dripstone_wall",
+    "medievalalchemy:dripstone_bricks_wall",
+    "medievalalchemy:polished_calcite_wall",
+    "medievalalchemy:calcite_bricks_wall",
+    "medievalalchemy:phosphorus_wall",
+    "medievalalchemy:polished_phosphorus_wall",
+    "medievalalchemy:phosphorus_bricks_wall",
+    "medievalalchemy:niter_wall",
+    "medievalalchemy:polished_niter_wall",
+    "medievalalchemy:niter_bricks_wall"
   ]
 }
