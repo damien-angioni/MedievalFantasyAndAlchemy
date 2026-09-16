@@ -37,6 +37,9 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.BRONZE_INGOT);
                 output.accept(ModItems.BRONZE_NUGGET);
                 output.accept(ModItems.RUBY);
+                output.accept(ModItems.CITRINE);
+                output.accept(ModItems.ONYX);
+                output.accept(ModItems.OPAL);
                 output.accept(ModItems.RAW_SILVER);
                 output.accept(ModItems.SILVER_INGOT);
                 output.accept(ModItems.SILVER_NUGGET);

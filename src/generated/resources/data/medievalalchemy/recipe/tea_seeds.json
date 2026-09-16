@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "medievalalchemy:tea_seeds"
+  }
+}

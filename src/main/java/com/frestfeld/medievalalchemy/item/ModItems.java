@@ -50,6 +50,15 @@ public class ModItems {
     public static final DeferredItem<Item> RUBY = ITEMS.registerSimpleItem("ruby",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    public static final DeferredItem<Item> CITRINE = ITEMS.registerSimpleItem("citrine",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> ONYX = ITEMS.registerSimpleItem("onyx",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> OPAL = ITEMS.registerSimpleItem("opal",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
     public static final DeferredItem<Item> RAW_SILVER = ITEMS.registerSimpleItem("raw_silver",
             ()-> new Item.Properties()
                     .stacksTo(64));

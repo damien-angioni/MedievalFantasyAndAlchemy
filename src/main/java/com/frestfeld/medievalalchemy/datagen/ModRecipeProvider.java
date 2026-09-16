@@ -396,6 +396,10 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))
                 .group("tea")
                 .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.TEA_SEEDS.get())
+                .requires(Items.WHEAT_SEEDS)
+                .unlockedBy("has_wheat_seeds", has(Items.WHEAT_SEEDS))
+                .save(output);
 
         //No group
         shaped(RecipeCategory.TOOLS, ModItems.MORTAR_AND_PESTLE.get())
