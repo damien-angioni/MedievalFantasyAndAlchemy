@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "lead",
+  "key": {
+    "L": "medievalalchemy:raw_lead"
+  },
+  "pattern": [
+    "LLL",
+    "LLL",
+    "LLL"
+  ],
+  "result": {
+    "id": "medievalalchemy:raw_lead_block"
+  }
+}

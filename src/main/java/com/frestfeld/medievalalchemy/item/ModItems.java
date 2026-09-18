@@ -68,6 +68,33 @@ public class ModItems {
     public static final DeferredItem<Item> SILVER_NUGGET = ITEMS.registerSimpleItem("silver_nugget",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    public static final DeferredItem<Item> RAW_LEAD = ITEMS.registerSimpleItem("raw_lead",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> LEAD_INGOT = ITEMS.registerSimpleItem("lead_ingot",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> LEAD_NUGGET = ITEMS.registerSimpleItem("lead_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> STEEL_BLAST = ITEMS.registerSimpleItem("steel_blast",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> STEEL_INGOT = ITEMS.registerSimpleItem("steel_ingot",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> STEEL_NUGGET = ITEMS.registerSimpleItem("steel_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> WOOTZ_BLAST = ITEMS.registerSimpleItem("wootz_blast",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> WOOTZ_INGOT = ITEMS.registerSimpleItem("wootz_ingot",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
+    public static final DeferredItem<Item> WOOTZ_NUGGET = ITEMS.registerSimpleItem("wootz_nugget",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
 
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

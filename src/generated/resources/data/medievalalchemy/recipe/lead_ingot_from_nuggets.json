@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lead",
+  "key": {
+    "L": "medievalalchemy:lead_nugget"
+  },
+  "pattern": [
+    "LLL",
+    "LLL",
+    "LLL"
+  ],
+  "result": {
+    "id": "medievalalchemy:lead_ingot"
+  }
+}

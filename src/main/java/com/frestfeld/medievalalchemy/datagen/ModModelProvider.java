@@ -33,6 +33,15 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.RAW_SILVER.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.SILVER_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.SILVER_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.RAW_LEAD.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.LEAD_INGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.LEAD_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.STEEL_BLAST.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.STEEL_INGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.STEEL_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WOOTZ_BLAST.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WOOTZ_INGOT.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.WOOTZ_NUGGET.get(), ModelTemplates.FLAT_ITEM);
         //Blocks:
         blockModels.createTrivialCube(ModBlocks.TIN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RAW_TIN_BLOCK.get());
@@ -110,6 +119,10 @@ public class ModModelProvider extends ModelProvider{
                 .stairs(ModBlocks.NITER_BRICKS_STAIRS.get())
                 .slab(ModBlocks.NITER_BRICKS_SLAB.get())
                 .wall(ModBlocks.NITER_BRICKS_WALL.get());
+        blockModels.createTrivialCube(ModBlocks.LEAD_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.DEEPSLATE_LEAD_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.RAW_LEAD_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.LEAD_BLOCK.get());
 
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);

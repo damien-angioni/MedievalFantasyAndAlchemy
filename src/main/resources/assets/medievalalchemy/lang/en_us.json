@@ -22,6 +22,15 @@
   "item.medievalalchemy.raw_silver": "Raw silver",
   "item.medievalalchemy.silver_ingot": "Silver ingot",
   "item.medievalalchemy.silver_nugget": "Silver nugget",
+  "item.medievalalchemy.raw_lead": "Raw lead",
+  "item.medievalalchemy.lead_ingot": "Lead ingot",
+  "item.medievalalchemy.lead_nugget": "Lead nugget",
+  "item.medievalalchemy.steel_blast": "Steel blast",
+  "item.medievalalchemy.steel_ingot": "Steel ingot",
+  "item.medievalalchemy.steel_nugget": "Steel nugget",
+  "item.medievalalchemy.wootz_blast": "Wootz blast",
+  "item.medievalalchemy.wootz_ingot": "Wootz ingot",
+  "item.medievalalchemy.wootz_nugget": "Wootz nugget",
 
   "block.medievalalchemy.tin_ore": "Tin ore",
   "block.medievalalchemy.deepslate_tin_ore": "Deepslate tin ore",
@@ -98,5 +107,9 @@
   "block.medievalalchemy.niter_bricks": "Niter bricks",
   "block.medievalalchemy.niter_bricks_stairs": "Niter bricks stairs",
   "block.medievalalchemy.niter_bricks_slab": "Niter bricks slab",
-  "block.medievalalchemy.niter_bricks_wall": "Niter bricks wall"
+  "block.medievalalchemy.niter_bricks_wall": "Niter bricks wall",
+  "block.medievalalchemy.lead_ore": "Lead ore",
+  "block.medievalalchemy.deepslate_lead_ore": "Deepslate lead ore",
+  "block.medievalalchemy.raw_lead_block": "Raw lead block",
+  "block.medievalalchemy.lead_block": "Lead ore"
 }

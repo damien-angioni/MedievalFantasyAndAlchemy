@@ -23,26 +23,35 @@ public class ModCreativeModeTabs {
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
             }).build());
-    public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.BRONZE_INGOT.get())))
+    public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.ONYX.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_ingredients")))
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_tools_tab"))
             .displayItems((itemDisplayParameters, output) -> {
-                output.accept(ModItems.RAW_TIN);
-                output.accept(ModItems.TIN_INGOT);
-                output.accept(ModItems.TIN_NUGGET);
-                output.accept(ModItems.TEA_SEEDS);
-                output.accept(ModItems.TEA_LEAVES);
-                output.accept(ModItems.OXIDED_TEA_LEAVES);
-                output.accept(ModItems.BRONZE_BLAST);
-                output.accept(ModItems.BRONZE_INGOT);
-                output.accept(ModItems.BRONZE_NUGGET);
                 output.accept(ModItems.RUBY);
                 output.accept(ModItems.CITRINE);
                 output.accept(ModItems.ONYX);
                 output.accept(ModItems.OPAL);
+                output.accept(ModItems.RAW_TIN);
+                output.accept(ModItems.TIN_INGOT);
+                output.accept(ModItems.TIN_NUGGET);
                 output.accept(ModItems.RAW_SILVER);
                 output.accept(ModItems.SILVER_INGOT);
                 output.accept(ModItems.SILVER_NUGGET);
+                output.accept(ModItems.RAW_LEAD);
+                output.accept(ModItems.LEAD_INGOT);
+                output.accept(ModItems.LEAD_NUGGET);
+                output.accept(ModItems.BRONZE_BLAST);
+                output.accept(ModItems.BRONZE_INGOT);
+                output.accept(ModItems.BRONZE_NUGGET);
+                output.accept(ModItems.STEEL_BLAST);
+                output.accept(ModItems.STEEL_INGOT);
+                output.accept(ModItems.STEEL_NUGGET);
+                output.accept(ModItems.WOOTZ_BLAST);
+                output.accept(ModItems.WOOTZ_INGOT);
+                output.accept(ModItems.WOOTZ_NUGGET);
+                output.accept(ModItems.TEA_SEEDS);
+                output.accept(ModItems.TEA_LEAVES);
+                output.accept(ModItems.OXIDED_TEA_LEAVES);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_CONSUMABLES_TAB = CREATIVE_MODE_TABS.register("medieval_consumables_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.MORTAR_AND_PESTLE.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_consumables")))
@@ -50,22 +59,26 @@ public class ModCreativeModeTabs {
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
             }).build());
-    public static  final Supplier<CreativeModeTab> MEDIEVAL_BLOCKS_TAB = CREATIVE_MODE_TABS.register("medieval_blocks_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModBlocks.TIN_BLOCK.get())))
+    public static  final Supplier<CreativeModeTab> MEDIEVAL_BLOCKS_TAB = CREATIVE_MODE_TABS.register("medieval_blocks_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_blocks")))
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_consumables_tab"))
             .displayItems((itemDisplayParameters, output) -> {
+                output.accept(ModBlocks.RUBY_ORE);
+                output.accept(ModBlocks.DEEPSLATE_RUBY_ORE);
+                output.accept(ModBlocks.RUBY_BLOCK);
                 output.accept(ModBlocks.TIN_ORE);
                 output.accept(ModBlocks.DEEPSLATE_TIN_ORE);
                 output.accept(ModBlocks.RAW_TIN_BLOCK);
                 output.accept(ModBlocks.TIN_BLOCK);
-                output.accept(ModBlocks.BRONZE_BLOCK);
-                output.accept(ModBlocks.RUBY_ORE);
-                output.accept(ModBlocks.DEEPSLATE_RUBY_ORE);
-                output.accept(ModBlocks.RUBY_BLOCK);
                 output.accept(ModBlocks.SILVER_ORE);
                 output.accept(ModBlocks.DEEPSLATE_SILVER_ORE);
                 output.accept(ModBlocks.RAW_SILVER_BLOCK);
                 output.accept(ModBlocks.SILVER_BLOCK);
+                output.accept(ModBlocks.LEAD_ORE);
+                output.accept(ModBlocks.DEEPSLATE_LEAD_ORE);
+                output.accept(ModBlocks.RAW_LEAD_BLOCK);
+                output.accept(ModBlocks.LEAD_BLOCK);
+                output.accept(ModBlocks.BRONZE_BLOCK);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB);

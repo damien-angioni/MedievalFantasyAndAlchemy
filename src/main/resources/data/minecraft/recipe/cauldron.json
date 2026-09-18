@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "T": "medievalalchemy:tin_ingot"
+  },
+  "pattern": [
+    "T T",
+    "T T",
+    "TTT"
+  ],
+  "result": {
+    "id": "minecraft:cauldron"
+  }
+}

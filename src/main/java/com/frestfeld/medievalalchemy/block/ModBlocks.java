@@ -553,6 +553,35 @@ public class ModBlocks {
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
 
+    public static final DeferredBlock<Block> LEAD_ORE = registerBlock("lead_ore", properties -> new Block(properties
+            .strength(3.0F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.STONE)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> DEEPSLATE_LEAD_ORE = registerBlock("deepslate_lead_ore", properties -> new Block(properties
+            .strength(4.5F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.DEEPSLATE)
+            .mapColor(MapColor.DEEPSLATE)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> RAW_LEAD_BLOCK = registerBlock("raw_lead_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.TERRACOTTA_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> LEAD_BLOCK = registerBlock("lead_block", properties -> new Block(properties
+            .strength(3.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.TERRACOTTA_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+
     //crops
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->
             new TeaCropBlock(properties.randomTicks().instabreak().mapColor(MapColor.COLOR_GREEN).noCollision().pushReaction(PushReaction.DESTROY).sound(SoundType.GRASS)));

@@ -3,6 +3,7 @@ package com.frestfeld.medievalalchemy.datagen;
 import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -390,6 +391,47 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(output);
         slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_BRICKS_SLAB.get(), ModBlocks.NITER_BRICKS.get());
         wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.NITER_BRICKS_WALL.get(), ModBlocks.NITER_BRICKS);
+
+        //Silver Group
+        List<ItemLike> LEAD_SMELTABLES = List.of(ModItems.RAW_LEAD,ModBlocks.LEAD_ORE,ModBlocks.DEEPSLATE_LEAD_ORE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.LEAD_BLOCK.get())
+                .pattern("LLL")
+                .pattern("LLL")
+                .pattern("LLL")
+                .define('L', ModItems.LEAD_INGOT.get())
+                .unlockedBy(getHasName(ModItems.LEAD_INGOT.get()), has(ModItems.LEAD_INGOT))
+                .group("lead")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.LEAD_INGOT.get(), 9)
+                .requires(ModBlocks.LEAD_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.LEAD_BLOCK.get()), has(ModBlocks.LEAD_BLOCK))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.LEAD_NUGGET.get(), 9)
+                .requires(ModItems.LEAD_INGOT)
+                .unlockedBy(getHasName(ModItems.LEAD_INGOT.get()), has(ModItems.LEAD_INGOT))
+                .save(output);
+        shaped(RecipeCategory.MISC, ModItems.LEAD_INGOT.get())
+                .pattern("LLL")
+                .pattern("LLL")
+                .pattern("LLL")
+                .define('L', ModItems.LEAD_NUGGET.get())
+                .unlockedBy(getHasName(ModItems.LEAD_NUGGET.get()), has(ModItems.LEAD_NUGGET))
+                .group("lead")
+                .save(output,"medievalalchemy:lead_ingot_from_nuggets");
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RAW_LEAD_BLOCK.get())
+                .pattern("LLL")
+                .pattern("LLL")
+                .pattern("LLL")
+                .define('L', ModItems.RAW_LEAD.get())
+                .unlockedBy(getHasName(ModItems.RAW_LEAD.get()), has(ModItems.RAW_LEAD))
+                .group("lead")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.RAW_LEAD.get(), 9)
+                .requires(ModBlocks.RAW_SILVER_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.RAW_LEAD_BLOCK.get()), has(ModBlocks.RAW_LEAD_BLOCK))
+                .save(output);
+        oreSmelting(LEAD_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.LEAD_INGOT.get(),0.25f,200,"lead");
+        oreBlasting(LEAD_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.LEAD_INGOT.get(),0.25f,100,"lead");
 
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)

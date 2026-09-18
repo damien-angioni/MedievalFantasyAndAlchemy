@@ -22,6 +22,15 @@
   "item.medievalalchemy.raw_silver": "Argent brut",
   "item.medievalalchemy.silver_ingot": "Lingot d'argent",
   "item.medievalalchemy.silver_nugget": "Pépitte d'argent",
+  "item.medievalalchemy.raw_lead": "Plomb brut",
+  "item.medievalalchemy.lead_ingot": "Lingot de plomb",
+  "item.medievalalchemy.lead_nugget": "Pépitte de plomb",
+  "item.medievalalchemy.steel_blast": "Alliage d'acier",
+  "item.medievalalchemy.steel_ingot": "Lingot d'acier",
+  "item.medievalalchemy.steel_nugget": "Pépite d'acier",
+  "item.medievalalchemy.wootz_blast": "Alliage d'acier wootz",
+  "item.medievalalchemy.wootz_ingot": "Lingot d'acier wootz",
+  "item.medievalalchemy.wootz_nugget": "Pépite d'acier wootz",
 
   "block.medievalalchemy.tin_ore": "Minerai d'étain",
   "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
@@ -98,5 +107,9 @@
   "block.medievalalchemy.niter_bricks": "Briques de salpêtre",
   "block.medievalalchemy.niter_bricks_stairs": "Escaliers de briques de salpêtre",
   "block.medievalalchemy.niter_bricks_slab": "Dalle de briques de salpêtre",
-  "block.medievalalchemy.niter_bricks_wall": "Mur de briques de salpêtre"
+  "block.medievalalchemy.niter_bricks_wall": "Mur de briques de salpêtre",
+  "block.medievalalchemy.lead_ore": "Minerai de plomb",
+  "block.medievalalchemy.deepslate_lead_ore": "Minerai de plomb dans l'ardoise",
+  "block.medievalalchemy.raw_lead_block": "Bloc de plomb brut",
+  "block.medievalalchemy.lead_block": "Bloc de plomb"
 }

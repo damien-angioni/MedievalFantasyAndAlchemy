@@ -86,7 +86,10 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.NITER_BRICKS.get());
         dropSelf(ModBlocks.NITER_BRICKS_STAIRS.get());
         dropSelf(ModBlocks.NITER_BRICKS_WALL.get());
+        dropSelf(ModBlocks.RAW_LEAD_BLOCK.get());
+        dropSelf(ModBlocks.LEAD_BLOCK.get());
 
+        //Slabs
         add(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
         add(ModBlocks.LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
         add(ModBlocks.ANDESITE_BRICKS_SLAB.get(), this::createSlabItemTable);
@@ -102,8 +105,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.NITER_SLAB.get(), this::createSlabItemTable);
         add(ModBlocks.POLISHED_NITER_SLAB.get(), this::createSlabItemTable);
         add(ModBlocks.NITER_BRICKS_SLAB.get(), this::createSlabItemTable);
-        //add('oreblock', createOreDrop('oreblock', 'oreitem'));
 
+        //Ores
         add(ModBlocks.TIN_ORE.get(), createMultipleOreDrops(ModBlocks.TIN_ORE.get(), ModItems.RAW_TIN.get(),2,5));
         add(ModBlocks.DEEPSLATE_TIN_ORE.get(), createMultipleOreDrops(ModBlocks.DEEPSLATE_TIN_ORE.get(), ModItems.RAW_TIN.get(),2,5));
         add(ModBlocks.RUBY_ORE.get(), block -> createOreDrop(block, ModItems.RUBY.get()));
@@ -112,8 +115,10 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.DEEPSLATE_SILVER_ORE.get(), block -> createOreDrop(block, ModItems.RAW_SILVER.get()));
         add(ModBlocks.QUARTZ_ORE.get(), createMultipleOreDrops(ModBlocks.QUARTZ_ORE.get(), Items.QUARTZ,1,4));
         add(ModBlocks.DEEPSLATE_QUARTZ_ORE.get(), createMultipleOreDrops(ModBlocks.DEEPSLATE_QUARTZ_ORE.get(), Items.QUARTZ,1,4));
+        add(ModBlocks.LEAD_ORE.get(), block -> createOreDrop(block, ModItems.RAW_LEAD.get()));
+        add(ModBlocks.DEEPSLATE_LEAD_ORE.get(), block -> createOreDrop(block, ModItems.RAW_LEAD.get()));
 
-
+        //Crops
         this.add(ModBlocks.TEA_CROP.get(),
                 LootTable.lootTable()
                         // POOL 1: First Pool: Tea leaves

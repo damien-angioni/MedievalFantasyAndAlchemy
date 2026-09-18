@@ -7,6 +7,10 @@
     "medievalalchemy:silver_ore",
     "medievalalchemy:deepslate_silver_ore",
     "medievalalchemy:raw_silver_block",
-    "medievalalchemy:silver_block"
+    "medievalalchemy:silver_block",
+    "medievalalchemy:lead_ore",
+    "medievalalchemy:deepslate_lead_ore",
+    "medievalalchemy:raw_lead_block",
+    "medievalalchemy:lead_block"
   ]
 }
