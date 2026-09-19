@@ -51,6 +51,18 @@
     "medievalalchemy:niter_stairs",
     "medievalalchemy:niter_slab",
     "medievalalchemy:niter_wall",
-    "medievalalchemy:chiseled_niter"
+    "medievalalchemy:chiseled_niter",
+    "medievalalchemy:bronze_block",
+    "medievalalchemy:ruby_ore",
+    "medievalalchemy:deepslate_ruby_ore",
+    "medievalalchemy:ruby_block",
+    "medievalalchemy:silver_ore",
+    "medievalalchemy:deepslate_silver_ore",
+    "medievalalchemy:raw_silver_block",
+    "medievalalchemy:silver_block",
+    "medievalalchemy:lead_ore",
+    "medievalalchemy:deepslate_lead_ore",
+    "medievalalchemy:raw_lead_block",
+    "medievalalchemy:lead_block"
   ]
 }
