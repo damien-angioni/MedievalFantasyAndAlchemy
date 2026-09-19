@@ -46,6 +46,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_LEAD_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.RAW_LEAD_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.LEAD_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.WOOTZ_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.ANDESITE_BRICKS.get()))
                 .add(ModBlocks.getRK(ModBlocks.ANDESITE_BRICKS_STAIRS.get()))
                 .add(ModBlocks.getRK(ModBlocks.ANDESITE_BRICKS_SLAB.get()))
@@ -101,7 +103,9 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.LEAD_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_LEAD_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.RAW_LEAD_BLOCK.get()))
-                .add(ModBlocks.getRK(ModBlocks.LEAD_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.LEAD_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.WOOTZ_BLOCK.get()));
         tag(BlockTags.CROPS)
                 .add(ModBlocks.getRK(ModBlocks.TEA_CROP.get()));
         tag(BlockTags.WALLS)

@@ -111,5 +111,7 @@
   "block.medievalalchemy.lead_ore": "Lead ore",
   "block.medievalalchemy.deepslate_lead_ore": "Deepslate lead ore",
   "block.medievalalchemy.raw_lead_block": "Raw lead block",
-  "block.medievalalchemy.lead_block": "Lead ore"
+  "block.medievalalchemy.lead_block": "Lead block",
+  "block.medievalalchemy.steel_block": "Steel block",
+  "block.medievalalchemy.wootz_block": "Wootz block"
 }

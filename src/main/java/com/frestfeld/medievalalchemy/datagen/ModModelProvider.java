@@ -123,6 +123,8 @@ public class ModModelProvider extends ModelProvider{
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_LEAD_ORE.get());
         blockModels.createTrivialCube(ModBlocks.RAW_LEAD_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.LEAD_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.STEEL_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.WOOTZ_BLOCK.get());
 
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);

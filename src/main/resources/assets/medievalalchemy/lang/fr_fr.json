@@ -111,5 +111,7 @@
   "block.medievalalchemy.lead_ore": "Minerai de plomb",
   "block.medievalalchemy.deepslate_lead_ore": "Minerai de plomb dans l'ardoise",
   "block.medievalalchemy.raw_lead_block": "Bloc de plomb brut",
-  "block.medievalalchemy.lead_block": "Bloc de plomb"
+  "block.medievalalchemy.lead_block": "Bloc de plomb",
+  "block.medievalalchemy.steel_block": "Bloc d'acier",
+  "block.medievalalchemy.wootz_block": "Bloc d'acier wootz"
 }

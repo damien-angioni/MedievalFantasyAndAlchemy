@@ -433,6 +433,73 @@ public class ModRecipeProvider extends RecipeProvider {
         oreSmelting(LEAD_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.LEAD_INGOT.get(),0.25f,200,"lead");
         oreBlasting(LEAD_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.LEAD_INGOT.get(),0.25f,100,"lead");
 
+        //Steem group
+        List<ItemLike> STEEL_SMELTABLES = List.of(ModItems.STEEL_BLAST);
+        List<ItemLike> WOOTZ_SMELTABLES = List.of(ModItems.WOOTZ_BLAST);
+        shapeless(RecipeCategory.MISC, ModItems.STEEL_BLAST.get())
+                .requires(Items.IRON_NUGGET, 8)
+                .requires(ItemTags.COALS)
+                .unlockedBy("has_iron_nugget", has(Items.IRON_NUGGET))
+                .group("steels")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.WOOTZ_BLAST.get())
+                .requires(ModItems.STEEL_NUGGET.get(), 4)
+                .requires(Items.IRON_NUGGET, 4)
+                .requires(ItemTags.COALS)
+                .unlockedBy(getHasName(ModItems.STEEL_NUGGET.get()), has(ModItems.STEEL_NUGGET.get()))
+                .group("steels")
+                .save(output);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STEEL_BLOCK.get())
+                .pattern("SSS")
+                .pattern("SSS")
+                .pattern("SSS")
+                .define('S', ModItems.STEEL_INGOT.get())
+                .unlockedBy(getHasName(ModItems.STEEL_INGOT.get()), has(ModItems.STEEL_INGOT))
+                .group("steels")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.STEEL_INGOT.get(), 9)
+                .requires(ModBlocks.STEEL_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.STEEL_BLOCK.get()), has(ModBlocks.STEEL_BLOCK))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.STEEL_NUGGET.get(), 9)
+                .requires(ModItems.STEEL_INGOT)
+                .unlockedBy(getHasName(ModItems.STEEL_INGOT.get()), has(ModItems.STEEL_INGOT))
+                .save(output);
+        shaped(RecipeCategory.MISC, ModItems.STEEL_INGOT.get())
+                .pattern("SSS")
+                .pattern("SSS")
+                .pattern("SSS")
+                .define('S', ModItems.STEEL_NUGGET.get())
+                .unlockedBy(getHasName(ModItems.STEEL_NUGGET.get()), has(ModItems.STEEL_NUGGET))
+                .group("steels")
+                .save(output,"medievalalchemy:steel_ingot_from_nuggets");
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.WOOTZ_BLOCK.get())
+                .pattern("WWW")
+                .pattern("WWW")
+                .pattern("WWW")
+                .define('W', ModItems.WOOTZ_INGOT.get())
+                .unlockedBy(getHasName(ModItems.WOOTZ_INGOT.get()), has(ModItems.WOOTZ_INGOT))
+                .group("steels")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.WOOTZ_INGOT.get(), 9)
+                .requires(ModBlocks.LEAD_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.WOOTZ_BLOCK.get()), has(ModBlocks.WOOTZ_BLOCK))
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.WOOTZ_NUGGET.get(), 9)
+                .requires(ModItems.WOOTZ_INGOT)
+                .unlockedBy(getHasName(ModItems.WOOTZ_INGOT.get()), has(ModItems.WOOTZ_INGOT))
+                .save(output);
+        shaped(RecipeCategory.MISC, ModItems.WOOTZ_INGOT.get())
+                .pattern("WWW")
+                .pattern("WWW")
+                .pattern("WWW")
+                .define('W', ModItems.WOOTZ_NUGGET.get())
+                .unlockedBy(getHasName(ModItems.WOOTZ_NUGGET.get()), has(ModItems.WOOTZ_NUGGET))
+                .group("lead")
+                .save(output,"medievalalchemy:wootz_ingot_from_nuggets");
+        oreBlasting(STEEL_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.STEEL_INGOT.get(),0.25f,100,"steels");
+        oreBlasting(WOOTZ_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.WOOTZ_INGOT.get(),0.25f,100,"steels");
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))

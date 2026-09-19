@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "steels",
+  "ingredients": [
+    "medievalalchemy:steel_nugget",
+    "medievalalchemy:steel_nugget",
+    "medievalalchemy:steel_nugget",
+    "medievalalchemy:steel_nugget",
+    "minecraft:iron_nugget",
+    "minecraft:iron_nugget",
+    "minecraft:iron_nugget",
+    "minecraft:iron_nugget",
+    "#minecraft:coals"
+  ],
+  "result": {
+    "id": "medievalalchemy:wootz_blast"
+  }
+}

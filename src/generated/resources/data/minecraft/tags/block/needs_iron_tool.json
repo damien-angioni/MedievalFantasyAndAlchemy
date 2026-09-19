@@ -11,6 +11,8 @@
     "medievalalchemy:lead_ore",
     "medievalalchemy:deepslate_lead_ore",
     "medievalalchemy:raw_lead_block",
-    "medievalalchemy:lead_block"
+    "medievalalchemy:lead_block",
+    "medievalalchemy:steel_block",
+    "medievalalchemy:wootz_block"
   ]
 }

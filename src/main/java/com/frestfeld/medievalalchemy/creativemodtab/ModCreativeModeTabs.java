@@ -79,6 +79,8 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.RAW_LEAD_BLOCK);
                 output.accept(ModBlocks.LEAD_BLOCK);
                 output.accept(ModBlocks.BRONZE_BLOCK);
+                output.accept(ModBlocks.STEEL_BLOCK);
+                output.accept(ModBlocks.WOOTZ_BLOCK);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_STAIRS);
                 output.accept(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB);
