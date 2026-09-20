@@ -500,6 +500,23 @@ public class ModRecipeProvider extends RecipeProvider {
         oreBlasting(STEEL_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.STEEL_INGOT.get(),0.25f,100,"steels");
         oreBlasting(WOOTZ_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.WOOTZ_INGOT.get(),0.25f,100,"steels");
 
+        //Citrine group
+        List<ItemLike> CITRINE_SMELTABLES = List.of(ModBlocks.CITRINE_ORE,ModBlocks.DEEPSLATE_CITRINE_ORE);
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.CITRINE_BLOCK.get())
+                .pattern("CCC")
+                .pattern("CCC")
+                .pattern("CCC")
+                .define('C', ModItems.CITRINE.get())
+                .unlockedBy(getHasName(ModItems.CITRINE.get()), has(ModItems.CITRINE))
+                .group("citrine")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.CITRINE.get(), 9)
+                .requires(ModBlocks.CITRINE_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.CITRINE_BLOCK.get()), has(ModBlocks.CITRINE_BLOCK))
+                .save(output);
+        oreSmelting(CITRINE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.CITRINE.get(),0.25f,200,"citrine");
+        oreBlasting(CITRINE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.CITRINE.get(),0.25f,100,"citrine");
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))

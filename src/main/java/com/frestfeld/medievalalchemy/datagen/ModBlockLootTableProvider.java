@@ -90,6 +90,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.LEAD_BLOCK.get());
         dropSelf(ModBlocks.STEEL_BLOCK.get());
         dropSelf(ModBlocks.WOOTZ_BLOCK.get());
+        dropSelf(ModBlocks.CITRINE_BLOCK.get());
 
         //Slabs
         add(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
@@ -119,6 +120,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.DEEPSLATE_QUARTZ_ORE.get(), createMultipleOreDrops(ModBlocks.DEEPSLATE_QUARTZ_ORE.get(), Items.QUARTZ,1,4));
         add(ModBlocks.LEAD_ORE.get(), block -> createOreDrop(block, ModItems.RAW_LEAD.get()));
         add(ModBlocks.DEEPSLATE_LEAD_ORE.get(), block -> createOreDrop(block, ModItems.RAW_LEAD.get()));
+        add(ModBlocks.CITRINE_ORE.get(), block -> createOreDrop(block, ModItems.CITRINE.get()));
+        add(ModBlocks.DEEPSLATE_CITRINE_ORE.get(), block -> createOreDrop(block, ModItems.CITRINE.get()));
 
         //Crops
         this.add(ModBlocks.TEA_CROP.get(),

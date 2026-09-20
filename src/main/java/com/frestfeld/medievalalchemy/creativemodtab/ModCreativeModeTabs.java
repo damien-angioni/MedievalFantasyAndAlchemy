@@ -66,6 +66,9 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.RUBY_ORE);
                 output.accept(ModBlocks.DEEPSLATE_RUBY_ORE);
                 output.accept(ModBlocks.RUBY_BLOCK);
+                output.accept(ModBlocks.CITRINE_ORE);
+                output.accept(ModBlocks.DEEPSLATE_CITRINE_ORE);
+                output.accept(ModBlocks.CITRINE_BLOCK);
                 output.accept(ModBlocks.TIN_ORE);
                 output.accept(ModBlocks.DEEPSLATE_TIN_ORE);
                 output.accept(ModBlocks.RAW_TIN_BLOCK);

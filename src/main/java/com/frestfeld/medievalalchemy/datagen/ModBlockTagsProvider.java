@@ -38,6 +38,9 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.RUBY_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_RUBY_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.RUBY_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.CITRINE_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_CITRINE_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.CITRINE_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.SILVER_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_SILVER_ORE.get()))
                 .add(ModBlocks.getRK(ModBlocks.RAW_SILVER_BLOCK.get()))
@@ -105,7 +108,10 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.RAW_LEAD_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.LEAD_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.STEEL_BLOCK.get()))
-                .add(ModBlocks.getRK(ModBlocks.WOOTZ_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.WOOTZ_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.CITRINE_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_CITRINE_ORE.get()))
+                .add(ModBlocks.getRK(ModBlocks.CITRINE_BLOCK.get()));
         tag(BlockTags.CROPS)
                 .add(ModBlocks.getRK(ModBlocks.TEA_CROP.get()));
         tag(BlockTags.WALLS)

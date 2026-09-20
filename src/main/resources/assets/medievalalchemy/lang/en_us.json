@@ -113,5 +113,8 @@
   "block.medievalalchemy.raw_lead_block": "Raw lead block",
   "block.medievalalchemy.lead_block": "Lead block",
   "block.medievalalchemy.steel_block": "Steel block",
-  "block.medievalalchemy.wootz_block": "Wootz block"
+  "block.medievalalchemy.wootz_block": "Wootz block",
+  "block.medievalalchemy.citrine_ore": "Citrine ore",
+  "block.medievalalchemy.deepslate_citrine_ore": "Deepslate citrine ore",
+  "block.medievalalchemy.citrine_block": "Citrine block"
 }

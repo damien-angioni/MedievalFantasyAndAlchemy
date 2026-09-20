@@ -13,6 +13,9 @@
     "medievalalchemy:raw_lead_block",
     "medievalalchemy:lead_block",
     "medievalalchemy:steel_block",
-    "medievalalchemy:wootz_block"
+    "medievalalchemy:wootz_block",
+    "medievalalchemy:citrine_ore",
+    "medievalalchemy:deepslate_citrine_ore",
+    "medievalalchemy:citrine_block"
   ]
 }

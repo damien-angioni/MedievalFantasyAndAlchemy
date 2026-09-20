@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "experience": 0.25,
+  "group": "citrine",
+  "ingredient": "medievalalchemy:citrine_ore",
+  "result": {
+    "id": "medievalalchemy:citrine"
+  }
+}

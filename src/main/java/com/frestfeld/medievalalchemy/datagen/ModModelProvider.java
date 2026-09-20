@@ -51,6 +51,9 @@ public class ModModelProvider extends ModelProvider{
         blockModels.createTrivialCube(ModBlocks.RUBY_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_RUBY_ORE.get());
         blockModels.createTrivialCube(ModBlocks.RUBY_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.CITRINE_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.DEEPSLATE_CITRINE_ORE.get());
+        blockModels.createTrivialCube(ModBlocks.CITRINE_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.SILVER_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_SILVER_ORE.get());
         blockModels.createTrivialCube(ModBlocks.RAW_SILVER_BLOCK.get());

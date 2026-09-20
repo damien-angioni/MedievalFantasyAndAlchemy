@@ -595,6 +595,27 @@ public class ModBlocks {
             .mapColor(MapColor.COLOR_GRAY)
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
+    public static final DeferredBlock<Block> CITRINE_ORE = registerBlock("citrine_ore", properties -> new Block(properties
+            .strength(3.0F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.STONE)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> DEEPSLATE_CITRINE_ORE = registerBlock("deepslate_citrine_ore", properties -> new Block(properties
+            .strength(4.5F, 3.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.DEEPSLATE)
+            .mapColor(MapColor.DEEPSLATE)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> CITRINE_BLOCK = registerBlock("citrine_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_YELLOW)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
 
     //crops
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->

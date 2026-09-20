@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "experience": 0.25,
+  "group": "citrine",
+  "ingredient": "medievalalchemy:deepslate_citrine_ore",
+  "result": {
+    "id": "medievalalchemy:citrine"
+  }
+}

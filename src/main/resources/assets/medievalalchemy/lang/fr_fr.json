@@ -113,5 +113,8 @@
   "block.medievalalchemy.raw_lead_block": "Bloc de plomb brut",
   "block.medievalalchemy.lead_block": "Bloc de plomb",
   "block.medievalalchemy.steel_block": "Bloc d'acier",
-  "block.medievalalchemy.wootz_block": "Bloc d'acier wootz"
+  "block.medievalalchemy.wootz_block": "Bloc d'acier wootz",
+  "block.medievalalchemy.citrine_ore": "Minerai de citrine",
+  "block.medievalalchemy.deepslate_citrine_ore": "Minerai de citrine dans l'ardoise",
+  "block.medievalalchemy.citrine_block": "Bloc de citrine"
 }
