@@ -63,12 +63,17 @@ public class ModCreativeModeTabs {
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_blocks")))
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_consumables_tab"))
             .displayItems((itemDisplayParameters, output) -> {
+                output.accept(ModBlocks.QUARTZ_ORE);
+                output.accept(ModBlocks.DEEPSLATE_QUARTZ_ORE);
                 output.accept(ModBlocks.RUBY_ORE);
                 output.accept(ModBlocks.DEEPSLATE_RUBY_ORE);
                 output.accept(ModBlocks.RUBY_BLOCK);
                 output.accept(ModBlocks.CITRINE_ORE);
                 output.accept(ModBlocks.DEEPSLATE_CITRINE_ORE);
                 output.accept(ModBlocks.CITRINE_BLOCK);
+                output.accept(ModBlocks.SMALL_GEODE);
+                output.accept(ModBlocks.ONYX_BLOCK);
+                output.accept(ModBlocks.OPAL_BLOCK);
                 output.accept(ModBlocks.TIN_ORE);
                 output.accept(ModBlocks.DEEPSLATE_TIN_ORE);
                 output.accept(ModBlocks.RAW_TIN_BLOCK);
@@ -92,8 +97,6 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.LAPIS_LAZULI_BRICKS_STAIRS);
                 output.accept(ModBlocks.LAPIS_LAZULI_BRICKS_SLAB);
                 output.accept(ModBlocks.LAPIS_LAZULI_BRICKS_WALL);
-                output.accept(ModBlocks.QUARTZ_ORE);
-                output.accept(ModBlocks.DEEPSLATE_QUARTZ_ORE);
                 output.accept(ModBlocks.ANDESITE_BRICKS);
                 output.accept(ModBlocks.ANDESITE_BRICKS_STAIRS);
                 output.accept(ModBlocks.ANDESITE_BRICKS_SLAB);

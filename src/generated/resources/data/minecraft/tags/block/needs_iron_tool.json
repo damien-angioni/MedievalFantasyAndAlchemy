@@ -16,6 +16,9 @@
     "medievalalchemy:wootz_block",
     "medievalalchemy:citrine_ore",
     "medievalalchemy:deepslate_citrine_ore",
-    "medievalalchemy:citrine_block"
+    "medievalalchemy:citrine_block",
+    "medievalalchemy:small_geode",
+    "medievalalchemy:opal_block",
+    "medievalalchemy:onyx_block"
   ]
 }

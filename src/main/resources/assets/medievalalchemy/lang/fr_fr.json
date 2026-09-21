@@ -116,5 +116,8 @@
   "block.medievalalchemy.wootz_block": "Bloc d'acier wootz",
   "block.medievalalchemy.citrine_ore": "Minerai de citrine",
   "block.medievalalchemy.deepslate_citrine_ore": "Minerai de citrine dans l'ardoise",
-  "block.medievalalchemy.citrine_block": "Bloc de citrine"
+  "block.medievalalchemy.citrine_block": "Bloc de citrine",
+  "block.medievalalchemy.small_geode": "Petite géode",
+  "block.medievalalchemy.onyx_block": "Bloc d'onyx",
+  "block.medievalalchemy.opal_block": "Bloc d'opale"
 }

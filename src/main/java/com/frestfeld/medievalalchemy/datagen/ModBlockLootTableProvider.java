@@ -3,6 +3,7 @@ package com.frestfeld.medievalalchemy.datagen;
 import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.block.crop.TeaCropBlock;
 import com.frestfeld.medievalalchemy.item.ModItems;
+import com.mojang.datafixers.TypeRewriteRule;
 import net.minecraft.advancements.predicates.StatePropertiesPredicate;
 import net.minecraft.core.Holder;
 import net.minecraft.core.HolderLookup;
@@ -21,8 +22,10 @@ import net.minecraft.world.level.storage.loot.entries.LootPoolEntryContainer;
 import net.minecraft.world.level.storage.loot.functions.ApplyBonusCount;
 import net.minecraft.world.level.storage.loot.functions.SetItemCountFunction;
 import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
+import net.minecraft.world.level.storage.loot.providers.number.ConstantValue;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 
+import java.util.List;
 import java.util.Set;
 
 public class ModBlockLootTableProvider extends BlockLootSubProvider {
@@ -91,6 +94,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.STEEL_BLOCK.get());
         dropSelf(ModBlocks.WOOTZ_BLOCK.get());
         dropSelf(ModBlocks.CITRINE_BLOCK.get());
+        dropSelf(ModBlocks.OPAL_BLOCK.get());
+        dropSelf(ModBlocks.ONYX_BLOCK.get());
 
         //Slabs
         add(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);
@@ -122,6 +127,39 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         add(ModBlocks.DEEPSLATE_LEAD_ORE.get(), block -> createOreDrop(block, ModItems.RAW_LEAD.get()));
         add(ModBlocks.CITRINE_ORE.get(), block -> createOreDrop(block, ModItems.CITRINE.get()));
         add(ModBlocks.DEEPSLATE_CITRINE_ORE.get(), block -> createOreDrop(block, ModItems.CITRINE.get()));
+        List<Item> allGems = List.of(
+                Items.AMETHYST_SHARD,
+                Items.LAPIS_LAZULI,
+                Items.DIAMOND,
+                Items.EMERALD,
+                Items.QUARTZ,
+                ModItems.RUBY.get(),
+                ModItems.CITRINE.get(),
+                ModItems.OPAL.get(),
+                ModItems.ONYX.get()
+        );
+        var fortune = this.registries.lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(Enchantments.FORTUNE);
+
+        // Pool1: drop self Silk Touch
+        LootPool.Builder silkPool = LootPool.lootPool()
+                .setRolls(ConstantValue.exactly(1.0F))
+                .when(this.hasSilkTouch())
+                .add(LootItem.lootTableItem(ModBlocks.SMALL_GEODE.get()));
+
+        // Pool2: gems without Silk Touch
+        LootPool.Builder gemPool = LootPool.lootPool()
+                .setRolls(ConstantValue.exactly(1.0F))
+                .when(this.doesNotHaveSilkTouch());
+
+        for (Item gem : allGems) {
+            gemPool.add(LootItem.lootTableItem(gem)
+                    .apply(ApplyBonusCount.addOreBonusCount(fortune)));
+        }
+
+        this.add(ModBlocks.SMALL_GEODE.get(),
+                LootTable.lootTable()
+                        .withPool(silkPool)
+                        .withPool(gemPool));
 
         //Crops
         this.add(ModBlocks.TEA_CROP.get(),

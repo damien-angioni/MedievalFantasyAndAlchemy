@@ -616,6 +616,27 @@ public class ModBlocks {
             .mapColor(MapColor.COLOR_YELLOW)
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
+    public static final DeferredBlock<Block> SMALL_GEODE = registerBlock("small_geode", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.DEEPSLATE)
+            .mapColor(MapColor.DEEPSLATE)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> OPAL_BLOCK = registerBlock("opal_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_PINK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> ONYX_BLOCK = registerBlock("onyx_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_BLACK)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
 
     //crops
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->

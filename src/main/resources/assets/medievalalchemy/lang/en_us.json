@@ -116,5 +116,8 @@
   "block.medievalalchemy.wootz_block": "Wootz block",
   "block.medievalalchemy.citrine_ore": "Citrine ore",
   "block.medievalalchemy.deepslate_citrine_ore": "Deepslate citrine ore",
-  "block.medievalalchemy.citrine_block": "Citrine block"
+  "block.medievalalchemy.citrine_block": "Citrine block",
+  "block.medievalalchemy.small_geode": "Small geode",
+  "block.medievalalchemy.onyx_block": "Onyx block",
+  "block.medievalalchemy.opal_block": "Opal block"
 }

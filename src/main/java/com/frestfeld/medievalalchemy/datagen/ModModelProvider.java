@@ -54,6 +54,9 @@ public class ModModelProvider extends ModelProvider{
         blockModels.createTrivialCube(ModBlocks.CITRINE_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_CITRINE_ORE.get());
         blockModels.createTrivialCube(ModBlocks.CITRINE_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.SMALL_GEODE.get());
+        blockModels.createTrivialCube(ModBlocks.OPAL_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.ONYX_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.SILVER_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_SILVER_ORE.get());
         blockModels.createTrivialCube(ModBlocks.RAW_SILVER_BLOCK.get());
