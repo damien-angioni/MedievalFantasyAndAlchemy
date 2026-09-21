@@ -96,6 +96,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.CITRINE_BLOCK.get());
         dropSelf(ModBlocks.OPAL_BLOCK.get());
         dropSelf(ModBlocks.ONYX_BLOCK.get());
+        dropSelf(ModBlocks.AMBER_BLOCK.get());
 
         //Slabs
         add(ModBlocks.SMALL_LAPIS_LAZULI_BRICKS_SLAB.get(), this::createSlabItemTable);

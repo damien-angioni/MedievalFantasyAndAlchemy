@@ -517,6 +517,20 @@ public class ModRecipeProvider extends RecipeProvider {
         oreSmelting(CITRINE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.CITRINE.get(),0.25f,200,"citrine");
         oreBlasting(CITRINE_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.CITRINE.get(),0.25f,100,"citrine");
 
+        //Amber group
+        shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AMBER_BLOCK.get())
+                .pattern("AAA")
+                .pattern("AAA")
+                .pattern("AAA")
+                .define('A', ModItems.AMBER.get())
+                .unlockedBy(getHasName(ModItems.AMBER.get()), has(ModItems.AMBER))
+                .group("amber")
+                .save(output);
+        shapeless(RecipeCategory.MISC, ModItems.AMBER.get(), 9)
+                .requires(ModBlocks.AMBER_BLOCK)
+                .unlockedBy(getHasName(ModBlocks.AMBER_BLOCK.get()), has(ModBlocks.AMBER_BLOCK))
+                .save(output);
+
         //Tea group
         SimpleCookingRecipeBuilder.smoking(Ingredient.of(ModItems.TEA_LEAVES.get()), RecipeCategory.MISC, ModItems.OXIDED_TEA_LEAVES.get(), 0.35f, 100)
                 .unlockedBy(getHasName(ModItems.TEA_LEAVES.get()), has(ModItems.TEA_LEAVES.get()))

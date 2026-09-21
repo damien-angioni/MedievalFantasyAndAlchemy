@@ -42,6 +42,7 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.WOOTZ_BLAST.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.WOOTZ_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.WOOTZ_NUGGET.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.AMBER.get(), ModelTemplates.FLAT_ITEM);
         //Blocks:
         blockModels.createTrivialCube(ModBlocks.TIN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RAW_TIN_BLOCK.get());
@@ -131,6 +132,7 @@ public class ModModelProvider extends ModelProvider{
         blockModels.createTrivialCube(ModBlocks.LEAD_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.STEEL_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.WOOTZ_BLOCK.get());
+        blockModels.createTrivialCube(ModBlocks.AMBER_BLOCK.get());
 
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);

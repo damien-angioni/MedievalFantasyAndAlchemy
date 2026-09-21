@@ -31,6 +31,7 @@
   "item.medievalalchemy.wootz_blast": "Alliage d'acier wootz",
   "item.medievalalchemy.wootz_ingot": "Lingot d'acier wootz",
   "item.medievalalchemy.wootz_nugget": "Pépite d'acier wootz",
+  "item.medievalalchemy.amber": "Ambre",
 
   "block.medievalalchemy.tin_ore": "Minerai d'étain",
   "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
@@ -119,5 +120,6 @@
   "block.medievalalchemy.citrine_block": "Bloc de citrine",
   "block.medievalalchemy.small_geode": "Petite géode",
   "block.medievalalchemy.onyx_block": "Bloc d'onyx",
-  "block.medievalalchemy.opal_block": "Bloc d'opale"
+  "block.medievalalchemy.opal_block": "Bloc d'opale",
+  "block.medievalalchemy.amber_block": "Bloc d'ambre"
 }

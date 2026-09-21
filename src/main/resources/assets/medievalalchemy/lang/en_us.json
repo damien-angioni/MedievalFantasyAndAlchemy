@@ -31,6 +31,7 @@
   "item.medievalalchemy.wootz_blast": "Wootz blast",
   "item.medievalalchemy.wootz_ingot": "Wootz ingot",
   "item.medievalalchemy.wootz_nugget": "Wootz nugget",
+  "item.medievalalchemy.amber": "Amber",
 
   "block.medievalalchemy.tin_ore": "Tin ore",
   "block.medievalalchemy.deepslate_tin_ore": "Deepslate tin ore",
@@ -119,5 +120,6 @@
   "block.medievalalchemy.citrine_block": "Citrine block",
   "block.medievalalchemy.small_geode": "Small geode",
   "block.medievalalchemy.onyx_block": "Onyx block",
-  "block.medievalalchemy.opal_block": "Opal block"
+  "block.medievalalchemy.opal_block": "Opal block",
+  "block.medievalalchemy.amber_block": "Amber block"
 }

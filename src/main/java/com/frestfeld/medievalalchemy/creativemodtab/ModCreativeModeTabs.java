@@ -49,6 +49,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.WOOTZ_BLAST);
                 output.accept(ModItems.WOOTZ_INGOT);
                 output.accept(ModItems.WOOTZ_NUGGET);
+                output.accept(ModItems.AMBER);
                 output.accept(ModItems.TEA_SEEDS);
                 output.accept(ModItems.TEA_LEAVES);
                 output.accept(ModItems.OXIDED_TEA_LEAVES);
@@ -151,6 +152,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.NITER_BRICKS_STAIRS);
                 output.accept(ModBlocks.NITER_BRICKS_SLAB);
                 output.accept(ModBlocks.NITER_BRICKS_WALL);
+                output.accept(ModBlocks.AMBER_BLOCK);
             }).build());
     public static void register(IEventBus eventBus) {
         CREATIVE_MODE_TABS.register(eventBus);

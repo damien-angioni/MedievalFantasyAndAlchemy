@@ -91,7 +91,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.NITER_STAIRS.get()))
                 .add(ModBlocks.getRK(ModBlocks.NITER_SLAB.get()))
                 .add(ModBlocks.getRK(ModBlocks.NITER_WALL.get()))
-                .add(ModBlocks.getRK(ModBlocks.CHISELED_NITER.get()));
+                .add(ModBlocks.getRK(ModBlocks.CHISELED_NITER.get()))
+                .add(ModBlocks.getRK(ModBlocks.AMBER_BLOCK.get()));
         tag(BlockTags.NEEDS_STONE_TOOL)
                 .add(ModBlocks.getRK(ModBlocks.RAW_TIN_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.TIN_BLOCK.get()))
@@ -117,7 +118,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.CITRINE_BLOCK.get()))
                 .add(ModBlocks.getRK(ModBlocks.SMALL_GEODE.get()))
                 .add(ModBlocks.getRK(ModBlocks.OPAL_BLOCK.get()))
-                .add(ModBlocks.getRK(ModBlocks.ONYX_BLOCK.get()));
+                .add(ModBlocks.getRK(ModBlocks.ONYX_BLOCK.get()))
+                .add(ModBlocks.getRK(ModBlocks.AMBER_BLOCK.get()));
         tag(BlockTags.CROPS)
                 .add(ModBlocks.getRK(ModBlocks.TEA_CROP.get()));
         tag(BlockTags.WALLS)

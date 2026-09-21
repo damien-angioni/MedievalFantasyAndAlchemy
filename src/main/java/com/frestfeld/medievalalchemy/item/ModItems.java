@@ -95,6 +95,9 @@ public class ModItems {
     public static final DeferredItem<Item> WOOTZ_NUGGET = ITEMS.registerSimpleItem("wootz_nugget",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    public static final DeferredItem<Item> AMBER = ITEMS.registerSimpleItem("amber",
+            ()-> new Item.Properties()
+                    .stacksTo(64));
 
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

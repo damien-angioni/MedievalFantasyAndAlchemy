@@ -637,6 +637,13 @@ public class ModBlocks {
             .mapColor(MapColor.COLOR_BLACK)
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
+    public static final DeferredBlock<Block> AMBER_BLOCK = registerBlock("amber_block", properties -> new Block(properties
+            .strength(5.0F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.METAL)
+            .mapColor(MapColor.COLOR_ORANGE)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
 
     //crops
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop",properties ->
