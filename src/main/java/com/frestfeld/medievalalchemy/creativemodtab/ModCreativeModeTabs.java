@@ -22,6 +22,13 @@ public class ModCreativeModeTabs {
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_tools")))
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
+                output.accept(ModItems.EMERALD_SWORD);
+                output.accept(ModItems.EMERALD_PICKAXE);
+                output.accept(ModItems.EMERALD_AXE);
+                output.accept(ModItems.EMERALD_SHOVEL);
+                output.accept(ModItems.EMERALD_HOE);
+                output.accept(ModItems.EMERALD_SHEARS);
+                output.accept(ModItems.EMERALD_SPEAR);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.ONYX.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_ingredients")))

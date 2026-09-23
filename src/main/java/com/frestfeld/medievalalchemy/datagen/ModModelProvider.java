@@ -43,6 +43,14 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.WOOTZ_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.WOOTZ_NUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.AMBER.get(), ModelTemplates.FLAT_ITEM);
+        //Tools
+        itemModels.generateFlatItem(ModItems.EMERALD_SWORD.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.EMERALD_PICKAXE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.EMERALD_AXE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.EMERALD_SHOVEL.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.EMERALD_HOE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.EMERALD_SHEARS.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateSpear(ModItems.EMERALD_SPEAR.get());
         //Blocks:
         blockModels.createTrivialCube(ModBlocks.TIN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RAW_TIN_BLOCK.get());

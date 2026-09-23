@@ -1,0 +1,9 @@
+package com.frestfeld.medievalalchemy.item;
+
+import com.frestfeld.medievalalchemy.tags.ModTags;
+import net.minecraft.world.item.ToolMaterial;
+
+public class ModToolTiers {
+    public static final ToolMaterial EMERALD = new ToolMaterial(ModTags.Blocks.INCORRECT_FOR_EMERALD_TOOL,
+            2031,8.0f,3.0f,22,ModTags.Items.EMERALD_REPAIRABLE);
+}

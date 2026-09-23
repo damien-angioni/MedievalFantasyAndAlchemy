@@ -5,8 +5,7 @@ import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.food.ModFoods;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
+import net.minecraft.world.item.*;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -16,10 +15,6 @@ public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(MedievalFantasyAndAlchemy.MODID);
 
     // Items are down there:
-    public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.registerSimpleItem("mortar_and_pestle",
-            ()-> new Item.Properties()
-                    .stacksTo(1)
-                    .durability(99));
     public static final DeferredItem<Item> RAW_TIN = ITEMS.registerSimpleItem("raw_tin",
             ()-> new Item.Properties()
                     .stacksTo(64));
@@ -99,6 +94,25 @@ public class ModItems {
             ()-> new Item.Properties()
                     .stacksTo(64));
 
+    //tools
+    public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.registerSimpleItem("mortar_and_pestle",
+            ()-> new Item.Properties()
+                    .stacksTo(1)
+                    .durability(99));
+    public static final DeferredItem<Item> EMERALD_SWORD = ITEMS.registerItem("emerald_sword",
+            properties -> new Item(properties.sword(ModToolTiers.EMERALD, 3, -2.4f)));
+    public static final DeferredItem<Item> EMERALD_PICKAXE = ITEMS.registerItem("emerald_pickaxe",
+            properties -> new Item(properties.pickaxe(ModToolTiers.EMERALD, 1, -2.8f)));
+    public static final DeferredItem<Item> EMERALD_SHOVEL = ITEMS.registerItem("emerald_shovel",
+            properties -> new ShovelItem(ModToolTiers.EMERALD, 1.5f, -3.0f, properties));
+    public static final DeferredItem<Item> EMERALD_AXE = ITEMS.registerItem("emerald_axe",
+            properties -> new AxeItem(ModToolTiers.EMERALD, 6, -3.2f, properties));
+    public static final DeferredItem<Item> EMERALD_HOE = ITEMS.registerItem("emerald_hoe",
+            properties -> new HoeItem(ModToolTiers.EMERALD, 0, -3.0f, properties));
+    public static final DeferredItem<Item> EMERALD_SPEAR = ITEMS.registerItem("emerald_spear",
+            properties -> new Item(properties.spear(ModToolTiers.EMERALD, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
+    public static final DeferredItem<ShearsItem> EMERALD_SHEARS = ITEMS.registerItem("emerald_shears",
+            properties -> new ShearsItem(properties.durability(1750)));
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }

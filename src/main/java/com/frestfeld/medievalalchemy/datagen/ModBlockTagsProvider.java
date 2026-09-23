@@ -3,6 +3,7 @@ package com.frestfeld.medievalalchemy.datagen;
 
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
 import com.frestfeld.medievalalchemy.block.ModBlocks;
+import com.frestfeld.medievalalchemy.tags.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -138,5 +139,9 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.NITER_WALL.get()))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_NITER_WALL.get()))
                 .add(ModBlocks.getRK(ModBlocks.NITER_BRICKS_WALL.get()));
+        tag(ModTags.Blocks.NEEDS_EMERALD_TOOL)
+                .addTags(BlockTags.NEEDS_DIAMOND_TOOL);
+        tag(ModTags.Blocks.INCORRECT_FOR_EMERALD_TOOL)
+                .addTags(BlockTags.INCORRECT_FOR_DIAMOND_TOOL);
     }
 }
