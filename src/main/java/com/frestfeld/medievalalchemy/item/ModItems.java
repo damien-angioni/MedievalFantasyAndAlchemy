@@ -6,6 +6,7 @@ import com.frestfeld.medievalalchemy.food.ModFoods;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.*;
+import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -113,6 +114,15 @@ public class ModItems {
             properties -> new Item(properties.spear(ModToolTiers.EMERALD, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
     public static final DeferredItem<ShearsItem> EMERALD_SHEARS = ITEMS.registerItem("emerald_shears",
             properties -> new ShearsItem(properties.durability(1750)));
+
+    public static final DeferredItem<Item> EMERALD_HELMET = ITEMS.registerItem("emerald_helmet",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.HELMET)));
+    public static final DeferredItem<Item> EMERALD_CHESTPLATE = ITEMS.registerItem("emerald_chestplate",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.CHESTPLATE)));
+    public static final DeferredItem<Item> EMERALD_LEGGINGS = ITEMS.registerItem("emerald_leggings",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
+    public static final DeferredItem<Item> EMERALD_BOOTS = ITEMS.registerItem("emerald_boots",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.BOOTS)));
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }

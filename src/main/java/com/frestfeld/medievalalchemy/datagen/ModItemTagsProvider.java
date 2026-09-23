@@ -1,11 +1,13 @@
 package com.frestfeld.medievalalchemy.datagen;
 
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
+import com.frestfeld.medievalalchemy.item.ModItems;
 import com.frestfeld.medievalalchemy.tags.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.references.ItemIds;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
@@ -20,12 +22,16 @@ public class ModItemTagsProvider extends ItemTagsProvider {
         tag(ModTags.Items.EMERALD_REPAIRABLE)
                 .add(ItemIds.EMERALD);
 
-        tag(ItemTags.SWORDS).add(ItemIds.EMERALD);
-        tag(ItemTags.PICKAXES).add(ItemIds.EMERALD);
-        tag(ItemTags.SHOVELS).add(ItemIds.EMERALD);
-        tag(ItemTags.AXES).add(ItemIds.EMERALD);
-        tag(ItemTags.HOES).add(ItemIds.EMERALD);
-        tag(ItemTags.SPEARS).add(ItemIds.EMERALD);
+        tag(ItemTags.SWORDS).add(ModItems.getRK(ModItems.EMERALD_SWORD.get()));
+        tag(ItemTags.PICKAXES).add(ModItems.getRK(ModItems.EMERALD_PICKAXE.get()));
+        tag(ItemTags.SHOVELS).add(ModItems.getRK(ModItems.EMERALD_SHOVEL.get()));
+        tag(ItemTags.AXES).add(ModItems.getRK(ModItems.EMERALD_AXE.get()));
+        tag(ItemTags.HOES).add(ModItems.getRK(ModItems.EMERALD_HOE.get()));
+        tag(ItemTags.SPEARS).add(ModItems.getRK(ModItems.EMERALD_SPEAR.get()));
 
+        tag(ItemTags.HEAD_ARMOR).add(ModItems.getRK(ModItems.EMERALD_HELMET.get()));
+        tag(ItemTags.CHEST_ARMOR).add(ModItems.getRK(ModItems.EMERALD_CHESTPLATE.get()));
+        tag(ItemTags.LEG_ARMOR).add(ModItems.getRK(ModItems.EMERALD_LEGGINGS.get()));
+        tag(ItemTags.FOOT_ARMOR).add(ModItems.getRK(ModItems.EMERALD_BOOTS.get()));
     }
 }

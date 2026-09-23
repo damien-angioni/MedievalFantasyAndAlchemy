@@ -29,6 +29,10 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.EMERALD_HOE);
                 output.accept(ModItems.EMERALD_SHEARS);
                 output.accept(ModItems.EMERALD_SPEAR);
+                output.accept(ModItems.EMERALD_HELMET);
+                output.accept(ModItems.EMERALD_CHESTPLATE);
+                output.accept(ModItems.EMERALD_LEGGINGS);
+                output.accept(ModItems.EMERALD_BOOTS);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.ONYX.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_ingredients")))

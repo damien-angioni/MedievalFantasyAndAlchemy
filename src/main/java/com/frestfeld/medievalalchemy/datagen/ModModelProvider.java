@@ -3,6 +3,7 @@ package com.frestfeld.medievalalchemy.datagen;
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
 import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.block.crop.TeaCropBlock;
+import com.frestfeld.medievalalchemy.item.ModArmorMaterials;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
@@ -51,6 +52,10 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.EMERALD_HOE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.EMERALD_SHEARS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateSpear(ModItems.EMERALD_SPEAR.get());
+        itemModels.generateTrimmableItem(ModItems.EMERALD_HELMET.get(), ModArmorMaterials.EMERALD_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
+        itemModels.generateTrimmableItem(ModItems.EMERALD_CHESTPLATE.get(), ModArmorMaterials.EMERALD_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
+        itemModels.generateTrimmableItem(ModItems.EMERALD_LEGGINGS.get(), ModArmorMaterials.EMERALD_KEY, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
+        itemModels.generateTrimmableItem(ModItems.EMERALD_BOOTS.get(), ModArmorMaterials.EMERALD_KEY, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
         //Blocks:
         blockModels.createTrivialCube(ModBlocks.TIN_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.RAW_TIN_BLOCK.get());
