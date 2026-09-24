@@ -33,6 +33,17 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.EMERALD_CHESTPLATE);
                 output.accept(ModItems.EMERALD_LEGGINGS);
                 output.accept(ModItems.EMERALD_BOOTS);
+                output.accept(ModItems.RUBY_SWORD);
+                output.accept(ModItems.RUBY_PICKAXE);
+                output.accept(ModItems.RUBY_AXE);
+                output.accept(ModItems.RUBY_SHOVEL);
+                output.accept(ModItems.RUBY_HOE);
+                output.accept(ModItems.RUBY_SHEARS);
+                output.accept(ModItems.RUBY_SPEAR);
+                output.accept(ModItems.RUBY_HELMET);
+                output.accept(ModItems.RUBY_CHESTPLATE);
+                output.accept(ModItems.RUBY_LEGGINGS);
+                output.accept(ModItems.RUBY_BOOTS);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_INGREDIENTS_TAB = CREATIVE_MODE_TABS.register("medieval_ingredients_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.ONYX.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_ingredients")))

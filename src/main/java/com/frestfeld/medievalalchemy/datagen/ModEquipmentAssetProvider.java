@@ -24,7 +24,10 @@ public class ModEquipmentAssetProvider implements DataProvider {
 
     private static void bootstrap(BiConsumer<ResourceKey<EquipmentAsset>, EquipmentClientInfo> output) {
         output.accept(ModArmorMaterials.EMERALD_KEY, EquipmentClientInfo.builder()
-                        .addHumanoidLayers(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID, "emerald"), false)
+                .addHumanoidLayers(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID, "emerald"), false)
+                .build());
+        output.accept(ModArmorMaterials.RUBY_KEY, EquipmentClientInfo.builder()
+                .addHumanoidLayers(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID, "ruby"), false)
                 .build());
     }
     @Override

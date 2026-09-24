@@ -21,17 +21,28 @@ public class ModItemTagsProvider extends ItemTagsProvider {
     protected void addTags(HolderLookup.Provider registries) {
         tag(ModTags.Items.EMERALD_REPAIRABLE)
                 .add(ItemIds.EMERALD);
-
         tag(ItemTags.SWORDS).add(ModItems.getRK(ModItems.EMERALD_SWORD.get()));
         tag(ItemTags.PICKAXES).add(ModItems.getRK(ModItems.EMERALD_PICKAXE.get()));
         tag(ItemTags.SHOVELS).add(ModItems.getRK(ModItems.EMERALD_SHOVEL.get()));
         tag(ItemTags.AXES).add(ModItems.getRK(ModItems.EMERALD_AXE.get()));
         tag(ItemTags.HOES).add(ModItems.getRK(ModItems.EMERALD_HOE.get()));
         tag(ItemTags.SPEARS).add(ModItems.getRK(ModItems.EMERALD_SPEAR.get()));
-
         tag(ItemTags.HEAD_ARMOR).add(ModItems.getRK(ModItems.EMERALD_HELMET.get()));
         tag(ItemTags.CHEST_ARMOR).add(ModItems.getRK(ModItems.EMERALD_CHESTPLATE.get()));
         tag(ItemTags.LEG_ARMOR).add(ModItems.getRK(ModItems.EMERALD_LEGGINGS.get()));
         tag(ItemTags.FOOT_ARMOR).add(ModItems.getRK(ModItems.EMERALD_BOOTS.get()));
+
+        tag(ModTags.Items.RUBY_REPAIRABLE)
+                .add(ModItems.getRK(ModItems.RUBY.get()));
+        tag(ItemTags.SWORDS).add(ModItems.getRK(ModItems.RUBY_SWORD.get()));
+        tag(ItemTags.PICKAXES).add(ModItems.getRK(ModItems.RUBY_PICKAXE.get()));
+        tag(ItemTags.SHOVELS).add(ModItems.getRK(ModItems.RUBY_SHOVEL.get()));
+        tag(ItemTags.AXES).add(ModItems.getRK(ModItems.RUBY_AXE.get()));
+        tag(ItemTags.HOES).add(ModItems.getRK(ModItems.RUBY_HOE.get()));
+        tag(ItemTags.SPEARS).add(ModItems.getRK(ModItems.RUBY_SPEAR.get()));
+        tag(ItemTags.HEAD_ARMOR).add(ModItems.getRK(ModItems.RUBY_HELMET.get()));
+        tag(ItemTags.CHEST_ARMOR).add(ModItems.getRK(ModItems.RUBY_CHESTPLATE.get()));
+        tag(ItemTags.LEG_ARMOR).add(ModItems.getRK(ModItems.RUBY_LEGGINGS.get()));
+        tag(ItemTags.FOOT_ARMOR).add(ModItems.getRK(ModItems.RUBY_BOOTS.get()));
     }
 }

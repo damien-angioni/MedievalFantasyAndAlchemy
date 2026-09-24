@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "medievalalchemy:ruby"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "medievalalchemy:ruby"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "medievalalchemy:ruby"
+      }
+    ]
+  }
+}

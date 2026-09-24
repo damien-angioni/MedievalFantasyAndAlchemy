@@ -213,7 +213,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_emerald", has(Items.EMERALD))
                 .group("emerald")
                 .save(output, "reversed_eamerald_shears");
-        shaped(RecipeCategory.TOOLS, ModItems.EMERALD_SPEAR.get())
+        shaped(RecipeCategory.COMBAT, ModItems.EMERALD_SPEAR.get())
                 .pattern("  E")
                 .pattern(" S ")
                 .pattern("S  ")
@@ -222,7 +222,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_emerald", has(Items.EMERALD))
                 .group("emerald")
                 .save(output);
-        shaped(RecipeCategory.TOOLS, ModItems.EMERALD_SPEAR.get())
+        shaped(RecipeCategory.COMBAT, ModItems.EMERALD_SPEAR.get())
                 .pattern("E  ")
                 .pattern(" S ")
                 .pattern("  S")
@@ -231,14 +231,14 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_emerald", has(Items.EMERALD))
                 .group("emerald")
                 .save(output, "reversed_emerald_spear");
-        shaped(RecipeCategory.TOOLS, ModItems.EMERALD_HELMET.get())
+        shaped(RecipeCategory.COMBAT, ModItems.EMERALD_HELMET.get())
                 .pattern("EEE")
                 .pattern("E E")
                 .define('E', Items.EMERALD)
                 .unlockedBy("has_emerald", has(Items.EMERALD))
                 .group("emerald")
                 .save(output);
-        shaped(RecipeCategory.TOOLS, ModItems.EMERALD_CHESTPLATE.get())
+        shaped(RecipeCategory.COMBAT, ModItems.EMERALD_CHESTPLATE.get())
                 .pattern("E E")
                 .pattern("EEE")
                 .pattern("EEE")
@@ -246,7 +246,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_emerald", has(Items.EMERALD))
                 .group("emerald")
                 .save(output);
-        shaped(RecipeCategory.TOOLS, ModItems.EMERALD_LEGGINGS.get())
+        shaped(RecipeCategory.COMBAT, ModItems.EMERALD_LEGGINGS.get())
                 .pattern("EEE")
                 .pattern("E E")
                 .pattern("E E")
@@ -254,7 +254,7 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_emerald", has(Items.EMERALD))
                 .group("emerald")
                 .save(output);
-        shaped(RecipeCategory.TOOLS, ModItems.EMERALD_BOOTS.get())
+        shaped(RecipeCategory.COMBAT, ModItems.EMERALD_BOOTS.get())
                 .pattern("E E")
                 .pattern("E E")
                 .define('E', Items.EMERALD)

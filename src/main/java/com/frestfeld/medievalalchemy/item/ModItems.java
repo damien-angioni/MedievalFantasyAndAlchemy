@@ -114,7 +114,6 @@ public class ModItems {
             properties -> new Item(properties.spear(ModToolTiers.EMERALD, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
     public static final DeferredItem<ShearsItem> EMERALD_SHEARS = ITEMS.registerItem("emerald_shears",
             properties -> new ShearsItem(properties.durability(1750)));
-
     public static final DeferredItem<Item> EMERALD_HELMET = ITEMS.registerItem("emerald_helmet",
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.HELMET)));
     public static final DeferredItem<Item> EMERALD_CHESTPLATE = ITEMS.registerItem("emerald_chestplate",
@@ -123,6 +122,29 @@ public class ModItems {
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
     public static final DeferredItem<Item> EMERALD_BOOTS = ITEMS.registerItem("emerald_boots",
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.EMERALD_ARMOR_MATERIAL, ArmorType.BOOTS)));
+    public static final DeferredItem<Item> RUBY_SWORD = ITEMS.registerItem("ruby_sword",
+            properties -> new Item(properties.sword(ModToolTiers.RUBY, 3, -2.4f)));
+    public static final DeferredItem<Item> RUBY_PICKAXE = ITEMS.registerItem("ruby_pickaxe",
+            properties -> new Item(properties.pickaxe(ModToolTiers.RUBY, 1, -2.8f)));
+    public static final DeferredItem<Item> RUBY_SHOVEL = ITEMS.registerItem("ruby_shovel",
+            properties -> new ShovelItem(ModToolTiers.RUBY, 1.5f, -3.0f, properties));
+    public static final DeferredItem<Item> RUBY_AXE = ITEMS.registerItem("ruby_axe",
+            properties -> new AxeItem(ModToolTiers.RUBY, 6, -3.2f, properties));
+    public static final DeferredItem<Item> RUBY_HOE = ITEMS.registerItem("ruby_hoe",
+            properties -> new HoeItem(ModToolTiers.RUBY, 0, -3.0f, properties));
+    public static final DeferredItem<Item> RUBY_SPEAR = ITEMS.registerItem("ruby_spear",
+            properties -> new Item(properties.spear(ModToolTiers.RUBY, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
+    public static final DeferredItem<ShearsItem> RUBY_SHEARS = ITEMS.registerItem("ruby_shears",
+
+            properties -> new ShearsItem(properties.durability(4064)));
+    public static final DeferredItem<Item> RUBY_HELMET = ITEMS.registerItem("ruby_helmet",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.RUBY_ARMOR_MATERIAL, ArmorType.HELMET)));
+    public static final DeferredItem<Item> RUBY_CHESTPLATE = ITEMS.registerItem("ruby_chestplate",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.RUBY_ARMOR_MATERIAL, ArmorType.CHESTPLATE)));
+    public static final DeferredItem<Item> RUBY_LEGGINGS = ITEMS.registerItem("ruby_leggings",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.RUBY_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
+    public static final DeferredItem<Item> RUBY_BOOTS = ITEMS.registerItem("ruby_boots",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.RUBY_ARMOR_MATERIAL, ArmorType.BOOTS)));
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }
