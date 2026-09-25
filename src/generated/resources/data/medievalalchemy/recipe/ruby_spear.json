@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "ruby",
+  "key": {
+    "E": "medievalalchemy:ruby",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "  E",
+    " S ",
+    "S  "
+  ],
+  "result": {
+    "id": "medievalalchemy:ruby_spear"
+  }
+}
