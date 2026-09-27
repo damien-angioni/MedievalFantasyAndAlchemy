@@ -3,12 +3,12 @@
   "category": "equipment",
   "group": "ruby",
   "key": {
-    "E": "medievalalchemy:ruby"
+    "R": "medievalalchemy:ruby"
   },
   "pattern": [
-    "E E",
-    "EEE",
-    "EEE"
+    "R R",
+    "RRR",
+    "RRR"
   ],
   "result": {
     "id": "medievalalchemy:ruby_chestplate"

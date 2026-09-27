@@ -3,12 +3,12 @@
   "category": "equipment",
   "group": "ruby",
   "key": {
-    "E": "medievalalchemy:ruby",
+    "R": "medievalalchemy:ruby",
     "S": "minecraft:stick"
   },
   "pattern": [
-    "E",
-    "E",
+    "R",
+    "R",
     "S"
   ],
   "result": {

@@ -3,11 +3,11 @@
   "category": "equipment",
   "group": "ruby",
   "key": {
-    "E": "medievalalchemy:ruby"
+    "R": "medievalalchemy:ruby"
   },
   "pattern": [
-    "E E",
-    "E E"
+    "R R",
+    "R R"
   ],
   "result": {
     "id": "medievalalchemy:ruby_boots"

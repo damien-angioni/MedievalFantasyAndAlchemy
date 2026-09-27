@@ -50,7 +50,6 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.EMERALD_AXE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.EMERALD_SHOVEL.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.EMERALD_HOE.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.EMERALD_SHEARS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateSpear(ModItems.EMERALD_SPEAR.get());
         itemModels.generateTrimmableItem(ModItems.EMERALD_HELMET.get(), ModArmorMaterials.EMERALD_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
         itemModels.generateTrimmableItem(ModItems.EMERALD_CHESTPLATE.get(), ModArmorMaterials.EMERALD_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
@@ -61,7 +60,6 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.RUBY_AXE.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.RUBY_SHOVEL.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.RUBY_HOE.get(), ModelTemplates.FLAT_ITEM);
-        itemModels.generateFlatItem(ModItems.RUBY_SHEARS.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateSpear(ModItems.RUBY_SPEAR.get());
         itemModels.generateTrimmableItem(ModItems.RUBY_HELMET.get(), ModArmorMaterials.RUBY_KEY, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
         itemModels.generateTrimmableItem(ModItems.RUBY_CHESTPLATE.get(), ModArmorMaterials.RUBY_KEY, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);

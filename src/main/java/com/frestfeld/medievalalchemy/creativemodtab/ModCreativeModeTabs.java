@@ -27,7 +27,6 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.EMERALD_AXE);
                 output.accept(ModItems.EMERALD_SHOVEL);
                 output.accept(ModItems.EMERALD_HOE);
-                output.accept(ModItems.EMERALD_SHEARS);
                 output.accept(ModItems.EMERALD_SPEAR);
                 output.accept(ModItems.EMERALD_HELMET);
                 output.accept(ModItems.EMERALD_CHESTPLATE);
@@ -38,7 +37,6 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.RUBY_AXE);
                 output.accept(ModItems.RUBY_SHOVEL);
                 output.accept(ModItems.RUBY_HOE);
-                output.accept(ModItems.RUBY_SHEARS);
                 output.accept(ModItems.RUBY_SPEAR);
                 output.accept(ModItems.RUBY_HELMET);
                 output.accept(ModItems.RUBY_CHESTPLATE);

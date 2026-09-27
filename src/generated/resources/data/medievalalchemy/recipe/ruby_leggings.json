@@ -3,12 +3,12 @@
   "category": "equipment",
   "group": "ruby",
   "key": {
-    "E": "medievalalchemy:ruby"
+    "R": "medievalalchemy:ruby"
   },
   "pattern": [
-    "EEE",
-    "E E",
-    "E E"
+    "RRR",
+    "R R",
+    "R R"
   ],
   "result": {
     "id": "medievalalchemy:ruby_leggings"
