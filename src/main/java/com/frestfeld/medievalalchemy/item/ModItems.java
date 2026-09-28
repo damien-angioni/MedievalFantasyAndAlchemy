@@ -107,7 +107,7 @@ public class ModItems {
     public static final DeferredItem<Item> EMERALD_SHOVEL = ITEMS.registerItem("emerald_shovel",
             properties -> new ShovelItem(ModToolTiers.EMERALD, 1.5f, -3.0f, properties));
     public static final DeferredItem<Item> EMERALD_AXE = ITEMS.registerItem("emerald_axe",
-            properties -> new AxeItem(ModToolTiers.EMERALD, 6, -3.2f, properties));
+            properties -> new AxeItem(ModToolTiers.EMERALD, 5, -3.0f, properties));
     public static final DeferredItem<Item> EMERALD_HOE = ITEMS.registerItem("emerald_hoe",
             properties -> new HoeItem(ModToolTiers.EMERALD, 0, -3.0f, properties));
     public static final DeferredItem<Item> EMERALD_SPEAR = ITEMS.registerItem("emerald_spear",
@@ -127,9 +127,9 @@ public class ModItems {
     public static final DeferredItem<Item> RUBY_SHOVEL = ITEMS.registerItem("ruby_shovel",
             properties -> new ShovelItem(ModToolTiers.RUBY, 1.5f, -3.0f, properties));
     public static final DeferredItem<Item> RUBY_AXE = ITEMS.registerItem("ruby_axe",
-            properties -> new AxeItem(ModToolTiers.RUBY, 6, -3.2f, properties));
+            properties -> new AxeItem(ModToolTiers.RUBY, 7, -3.2f, properties));
     public static final DeferredItem<Item> RUBY_HOE = ITEMS.registerItem("ruby_hoe",
-            properties -> new HoeItem(ModToolTiers.RUBY, 0, -3.0f, properties));
+            properties -> new HoeItem(ModToolTiers.RUBY, -1.0f, -2.0f, properties));
     public static final DeferredItem<Item> RUBY_SPEAR = ITEMS.registerItem("ruby_spear",
             properties -> new Item(properties.spear(ModToolTiers.RUBY, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
     public static final DeferredItem<Item> RUBY_HELMET = ITEMS.registerItem("ruby_helmet",
