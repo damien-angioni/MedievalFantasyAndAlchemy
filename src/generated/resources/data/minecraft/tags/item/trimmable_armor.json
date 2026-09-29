@@ -1,0 +1,9 @@
+{
+  "remove": [
+    "medievalalchemy:bronze_helmet",
+    "medievalalchemy:bronze_chestplate",
+    "medievalalchemy:bronze_leggings",
+    "medievalalchemy:bronze_boots"
+  ],
+  "values": []
+}

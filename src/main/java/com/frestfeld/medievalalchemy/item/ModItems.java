@@ -140,6 +140,26 @@ public class ModItems {
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.RUBY_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
     public static final DeferredItem<Item> RUBY_BOOTS = ITEMS.registerItem("ruby_boots",
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.RUBY_ARMOR_MATERIAL, ArmorType.BOOTS)));
+    public static final DeferredItem<Item> BRONZE_SWORD = ITEMS.registerItem("bronze_sword",
+            properties -> new Item(properties.sword(ModToolTiers.EMERALD, 3, -2.4f)));
+    public static final DeferredItem<Item> BRONZE_PICKAXE = ITEMS.registerItem("bronze_pickaxe",
+            properties -> new Item(properties.pickaxe(ModToolTiers.EMERALD, 1, -2.8f)));
+    public static final DeferredItem<Item> BRONZE_SHOVEL = ITEMS.registerItem("bronze_shovel",
+            properties -> new ShovelItem(ModToolTiers.EMERALD, 1.5f, -3.0f, properties));
+    public static final DeferredItem<Item> BRONZE_AXE = ITEMS.registerItem("bronze_axe",
+            properties -> new AxeItem(ModToolTiers.EMERALD, 5, -3.0f, properties));
+    public static final DeferredItem<Item> BRONZE_HOE = ITEMS.registerItem("bronze_hoe",
+            properties -> new HoeItem(ModToolTiers.EMERALD, 0, -3.0f, properties));
+    public static final DeferredItem<Item> BRONZE_SPEAR = ITEMS.registerItem("bronze_spear",
+            properties -> new Item(properties.spear(ModToolTiers.EMERALD, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
+    public static final DeferredItem<Item> BRONZE_HELMET = ITEMS.registerItem("bronze_helmet",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.BRONZE_ARMOR_MATERIAL, ArmorType.HELMET)));
+    public static final DeferredItem<Item> BRONZE_CHESTPLATE = ITEMS.registerItem("bronze_chestplate",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.BRONZE_ARMOR_MATERIAL, ArmorType.CHESTPLATE)));
+    public static final DeferredItem<Item> BRONZE_LEGGINGS = ITEMS.registerItem("bronze_leggings",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.BRONZE_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
+    public static final DeferredItem<Item> BRONZE_BOOTS = ITEMS.registerItem("bronze_boots",
+            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.BRONZE_ARMOR_MATERIAL, ArmorType.BOOTS)));
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }

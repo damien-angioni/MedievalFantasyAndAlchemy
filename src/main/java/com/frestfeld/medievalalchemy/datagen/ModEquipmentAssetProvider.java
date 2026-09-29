@@ -29,6 +29,9 @@ public class ModEquipmentAssetProvider implements DataProvider {
         output.accept(ModArmorMaterials.RUBY_KEY, EquipmentClientInfo.builder()
                 .addHumanoidLayers(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID, "ruby"), false)
                 .build());
+        output.accept(ModArmorMaterials.BRONZE_KEY, EquipmentClientInfo.builder()
+                .addHumanoidLayers(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID, "bronze"), false)
+                .build());
     }
     @Override
     public CompletableFuture<?> run(CachedOutput cache) {

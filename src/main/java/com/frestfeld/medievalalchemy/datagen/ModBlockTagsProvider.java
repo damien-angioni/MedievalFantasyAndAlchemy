@@ -147,5 +147,7 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .addTags(BlockTags.NEEDS_IRON_TOOL);
         tag(ModTags.Blocks.INCORRECT_FOR_RUBY_TOOL)
                 .addTags(BlockTags.INCORRECT_FOR_IRON_TOOL);
+        tag(ModTags.Blocks.INCORRECT_FOR_BRONZE_TOOL)
+                .addTags(BlockTags.INCORRECT_FOR_IRON_TOOL);
     }
 }

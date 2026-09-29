@@ -44,5 +44,24 @@ public class ModItemTagsProvider extends ItemTagsProvider {
         tag(ItemTags.CHEST_ARMOR).add(ModItems.getRK(ModItems.RUBY_CHESTPLATE.get()));
         tag(ItemTags.LEG_ARMOR).add(ModItems.getRK(ModItems.RUBY_LEGGINGS.get()));
         tag(ItemTags.FOOT_ARMOR).add(ModItems.getRK(ModItems.RUBY_BOOTS.get()));
+        tag(ModTags.Items.RUBY_REPAIRABLE)
+
+                .add(ModItems.getRK(ModItems.BRONZE_INGOT.get()));
+        tag(ItemTags.SWORDS).add(ModItems.getRK(ModItems.BRONZE_SWORD.get()));
+        tag(ItemTags.PICKAXES).add(ModItems.getRK(ModItems.BRONZE_PICKAXE.get()));
+        tag(ItemTags.SHOVELS).add(ModItems.getRK(ModItems.BRONZE_SHOVEL.get()));
+        tag(ItemTags.AXES).add(ModItems.getRK(ModItems.BRONZE_AXE.get()));
+        tag(ItemTags.HOES).add(ModItems.getRK(ModItems.BRONZE_HOE.get()));
+        tag(ItemTags.SPEARS).add(ModItems.getRK(ModItems.BRONZE_SPEAR.get()));
+        tag(ItemTags.HEAD_ARMOR).add(ModItems.getRK(ModItems.BRONZE_HELMET.get()));
+        tag(ItemTags.CHEST_ARMOR).add(ModItems.getRK(ModItems.BRONZE_CHESTPLATE.get()));
+        tag(ItemTags.LEG_ARMOR).add(ModItems.getRK(ModItems.BRONZE_LEGGINGS.get()));
+        tag(ItemTags.FOOT_ARMOR).add(ModItems.getRK(ModItems.BRONZE_BOOTS.get()));
+        tag(ItemTags.TRIMMABLE_ARMOR)
+                .remove(ModItems.getRK(ModItems.BRONZE_HELMET.get()))
+                .remove(ModItems.getRK(ModItems.BRONZE_CHESTPLATE.get()))
+                .remove(ModItems.getRK(ModItems.BRONZE_LEGGINGS.get()))
+                .remove(ModItems.getRK(ModItems.BRONZE_BOOTS.get()));
+
     }
 }
