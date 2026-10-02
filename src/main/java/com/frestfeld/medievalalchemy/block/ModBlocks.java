@@ -627,8 +627,9 @@ public class ModBlocks {
             .strength(5.0F, 6.0F)
             .requiresCorrectToolForDrops()
             .sound(SoundType.METAL)
-            .mapColor(MapColor.COLOR_PINK)
+            .mapColor(MapColor.COLOR_LIGHT_GRAY)
             .instrument(NoteBlockInstrument.BASEDRUM)
+            .noOcclusion()
     ));
     public static final DeferredBlock<Block> ONYX_BLOCK = registerBlock("onyx_block", properties -> new Block(properties
             .strength(5.0F, 6.0F)
