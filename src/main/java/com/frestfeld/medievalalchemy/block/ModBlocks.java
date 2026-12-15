@@ -1,6 +1,7 @@
 package com.frestfeld.medievalalchemy.block;
 import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
 import com.frestfeld.medievalalchemy.block.crop.TeaCropBlock;
+import com.frestfeld.medievalalchemy.block.custom.KettleBlock;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
@@ -659,6 +660,13 @@ public class ModBlocks {
         registerBlockItem(name, toReturn);
         return toReturn;
     }
+    //3d blocks
+    public static final DeferredBlock<Block> KETTLE = registerBlock("kettle",
+            properties -> new KettleBlock(properties
+                    .strength(2.0F, 3.0F)
+                    .sound(SoundType.LANTERN)
+                    .noOcclusion()));
+
 
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) { ModItems.ITEMS.registerItem(name,properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));}
 

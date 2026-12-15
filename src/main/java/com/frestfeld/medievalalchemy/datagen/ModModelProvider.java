@@ -8,8 +8,13 @@ import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
+import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
+import net.minecraft.client.data.models.model.ItemModelUtils;
+import net.minecraft.client.data.models.model.ModelLocationUtils;
 import net.minecraft.client.data.models.model.ModelTemplates;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.Identifier;
+
 public class ModModelProvider extends ModelProvider{
     public ModModelProvider(PackOutput output) {
         super(output, MedievalFantasyAndAlchemy.MODID);
@@ -165,6 +170,17 @@ public class ModModelProvider extends ModelProvider{
         blockModels.createTrivialCube(ModBlocks.STEEL_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.WOOTZ_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.AMBER_BLOCK.get());
+
+        //3D blocks
+        Identifier kettleModel = ModelLocationUtils.getModelLocation(ModBlocks.KETTLE.get());
+        blockModels.blockStateOutput.accept(
+                MultiVariantGenerator.dispatch(ModBlocks.KETTLE.get(), BlockModelGenerators.plainVariant(kettleModel))
+                        .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING)
+        );
+        itemModels.itemModelOutput.accept(
+                ModBlocks.KETTLE.asItem(),
+                ItemModelUtils.plainModel(kettleModel)
+        );
 
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);

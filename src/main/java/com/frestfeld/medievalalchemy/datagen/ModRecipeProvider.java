@@ -82,6 +82,14 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(output);
         oreSmelting(TIN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.TIN_INGOT.get(),0.25f,200,"tin");
         oreBlasting(TIN_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.TIN_INGOT.get(),0.25f,100,"tin");
+        shaped(RecipeCategory.DECORATIONS, ModBlocks.KETTLE.get())
+                .pattern(" T ")
+                .pattern("T T")
+                .pattern("TTT")
+                .define('T', ModItems.TIN_INGOT.get())
+                .unlockedBy(getHasName(ModItems.TIN_INGOT.get()), has(ModItems.TIN_INGOT))
+                .group("tin")
+                .save(output);
 
         //Bronze group
         List<ItemLike> BRONZE_CHARGE = List.of(ModItems.BRONZE_BLAST);

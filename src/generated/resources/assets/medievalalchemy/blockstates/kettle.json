@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "medievalalchemy:block/kettle",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "medievalalchemy:block/kettle"
+    },
+    "facing=south": {
+      "model": "medievalalchemy:block/kettle",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "medievalalchemy:block/kettle",
+      "y": 270
+    }
+  }
+}

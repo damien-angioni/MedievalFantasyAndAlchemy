@@ -22,6 +22,7 @@ public class ModCreativeModeTabs {
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_tools")))
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.MORTAR_AND_PESTLE);
+                output.accept(ModBlocks.KETTLE);
                 output.accept(ModItems.EMERALD_SWORD);
                 output.accept(ModItems.EMERALD_PICKAXE);
                 output.accept(ModItems.EMERALD_AXE);
