@@ -185,7 +185,13 @@ public class ModModelProvider extends ModelProvider{
 
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);
-
+        //Plants
+        blockModels.createCrossBlock(ModBlocks.COMFREY.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        itemModels.generateFlatItem(ModBlocks.COMFREY.asItem(), ModelTemplates.FLAT_ITEM);
+        blockModels.createCrossBlock(ModBlocks.PLANTAIN.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        itemModels.generateFlatItem(ModBlocks.PLANTAIN.asItem(), ModelTemplates.FLAT_ITEM);
+        blockModels.createCrossBlock(ModBlocks.WILD_TEA.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        itemModels.generateFlatItem(ModBlocks.WILD_TEA.asItem(), ModelTemplates.FLAT_ITEM);
 
     }
 }

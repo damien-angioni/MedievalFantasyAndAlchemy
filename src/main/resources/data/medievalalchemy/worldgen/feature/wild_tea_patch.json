@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:single_state_provider",
+    "id": "medievalalchemy:wild_tea"
+  }
+}

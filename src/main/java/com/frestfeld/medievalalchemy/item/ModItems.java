@@ -4,6 +4,7 @@ import com.frestfeld.medievalalchemy.MedievalFantasyAndAlchemy;
 import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.food.ModFoods;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.*;
@@ -13,7 +14,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
 
-
+import javax.annotation.Nullable;
 
 
 public class ModItems {
@@ -115,10 +116,25 @@ public class ModItems {
             () -> new Item.Properties()
                     .stacksTo(64));
     //tools
-    public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.registerSimpleItem("mortar_and_pestle",
-            ()-> new Item.Properties()
+    public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.register("mortar_and_pestle",
+            registryName -> new Item(new Item.Properties()
+                    .setId(ResourceKey.create(Registries.ITEM, registryName))
                     .stacksTo(1)
-                    .durability(99));
+                    .durability(99)) {
+                @Override
+                public @Nullable ItemStackTemplate getCraftingRemainder(ItemInstance itemInstance) {
+                    if (itemInstance instanceof ItemStack stack) {
+                        ItemStack copy = stack.copy();
+                        copy.setDamageValue(copy.getDamageValue() + 1);
+                        if (copy.getDamageValue() >= copy.getMaxDamage()) {
+                            return null;
+                        }
+                        return ItemStackTemplate.fromNonEmptyStack(copy);
+                    }
+                    return super.getCraftingRemainder(itemInstance);
+                }
+            });
+
     public static final DeferredItem<Item> EMERALD_SWORD = ITEMS.registerItem("emerald_sword",
             properties -> new Item(properties.sword(ModToolTiers.EMERALD, 3, -2.4f)));
     public static final DeferredItem<Item> EMERALD_PICKAXE = ITEMS.registerItem("emerald_pickaxe",

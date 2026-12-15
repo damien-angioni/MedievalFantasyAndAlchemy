@@ -5,6 +5,7 @@ import com.frestfeld.medievalalchemy.block.custom.KettleBlock;
 import com.frestfeld.medievalalchemy.item.ModItems;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -667,7 +668,31 @@ public class ModBlocks {
                     .strength(2.0F, 3.0F)
                     .sound(SoundType.LANTERN)
                     .noOcclusion()));
-
+//flowers
+public static final DeferredBlock<FlowerBlock> COMFREY = registerBlock("comfrey",
+        properties -> new FlowerBlock(MobEffects.REGENERATION, 8.0F,
+                properties.mapColor(MapColor.PLANT)
+                        .noCollision()
+                        .instabreak()
+                        .sound(SoundType.GRASS)
+                        .offsetType(BlockBehaviour.OffsetType.XZ)
+                        .pushReaction(PushReaction.POPPED)));
+    public static final DeferredBlock<FlowerBlock> PLANTAIN = registerBlock("plantain",
+            properties -> new FlowerBlock(MobEffects.INSTANT_HEALTH, 8.0F,
+                    properties.mapColor(MapColor.PLANT)
+                            .noCollision()
+                            .instabreak()
+                            .sound(SoundType.GRASS)
+                            .offsetType(BlockBehaviour.OffsetType.XZ)
+                            .pushReaction(PushReaction.POPPED)));
+    public static final DeferredBlock<FlowerBlock> WILD_TEA = registerBlock("wild_tea",
+            properties -> new FlowerBlock(MobEffects.SPEED, 8.0F,
+                    properties.mapColor(MapColor.PLANT)
+                            .noCollision()
+                            .instabreak()
+                            .sound(SoundType.GRASS)
+                            .offsetType(BlockBehaviour.OffsetType.XZ)
+                            .pushReaction(PushReaction.POPPED)));
 
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) { ModItems.ITEMS.registerItem(name,properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));}
 

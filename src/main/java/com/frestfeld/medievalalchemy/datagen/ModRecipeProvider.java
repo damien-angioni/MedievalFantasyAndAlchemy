@@ -21,9 +21,13 @@ public class ModRecipeProvider extends RecipeProvider {
     public ModRecipeProvider(BootstrapContext<Recipe<?>> recipeOutput, BootstrapContext<Advancement> advancementOutput) {
         super(recipeOutput, advancementOutput);
     }
+    public static void bootstrap(BootstrapContext<Recipe<?>> recipeContext, BootstrapContext<Advancement> advancementContext) {
+        new ModRecipeProvider(recipeContext, advancementContext).buildRecipes();
+    }
+
 
     @Override
-    protected void buildRecipes() {
+    public void buildRecipes() {
         //Tin group
         List<ItemLike> TIN_SMELTABLES = List.of(ModItems.RAW_TIN,ModBlocks.TIN_ORE,ModBlocks.DEEPSLATE_TIN_ORE);
         shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.TIN_BLOCK.get())
@@ -863,8 +867,18 @@ public class ModRecipeProvider extends RecipeProvider {
                 .group("tea")
                 .save(output);
         shapeless(RecipeCategory.MISC, ModItems.TEA_SEEDS.get())
-                .requires(Items.WHEAT_SEEDS)
-                .unlockedBy("has_wheat_seeds", has(Items.WHEAT_SEEDS))
+                .requires(ModBlocks.WILD_TEA)
+                .requires(ModItems.MORTAR_AND_PESTLE.get())
+                .unlockedBy(getHasName(ModBlocks.WILD_TEA.get()), has(ModBlocks.WILD_TEA))
+                .save(output);
+
+        //Medicine
+        shapeless(RecipeCategory.MISC, ModItems.SPRAIN_POULTICE.get())
+                .requires(ModItems.MORTAR_AND_PESTLE.get())
+                .requires(ModBlocks.COMFREY)
+                .requires(ModBlocks.PLANTAIN)
+                .requires(Items.CLAY_BALL)
+                .unlockedBy(getHasName(ModItems.MORTAR_AND_PESTLE.get()), has(ModItems.MORTAR_AND_PESTLE))
                 .save(output);
 
         //No group

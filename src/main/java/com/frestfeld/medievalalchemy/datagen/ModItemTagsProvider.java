@@ -7,7 +7,6 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.references.ItemIds;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.common.data.ItemTagsProvider;
 
 import java.util.concurrent.CompletableFuture;
@@ -17,8 +16,11 @@ public class ModItemTagsProvider extends ItemTagsProvider {
         super(output, lookupProvider, MedievalFantasyAndAlchemy.MODID);
     }
 
+
+
     @Override
     protected void addTags(HolderLookup.Provider registries) {
+
         tag(ModTags.Items.EMERALD_REPAIRABLE)
                 .add(ItemIds.EMERALD);
         tag(ItemTags.SWORDS).add(ModItems.getRK(ModItems.EMERALD_SWORD.get()));
@@ -62,6 +64,9 @@ public class ModItemTagsProvider extends ItemTagsProvider {
                 .remove(ModItems.getRK(ModItems.BRONZE_CHESTPLATE.get()))
                 .remove(ModItems.getRK(ModItems.BRONZE_LEGGINGS.get()))
                 .remove(ModItems.getRK(ModItems.BRONZE_BOOTS.get()));
+        tag(ItemTags.COALS)
+                .add(ItemIds.COAL)
+                .add(ItemIds.CHARCOAL);
 
     }
 }

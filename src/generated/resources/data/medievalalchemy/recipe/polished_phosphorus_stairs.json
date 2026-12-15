@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "phosphorus",
+  "key": {
+    "#": "medievalalchemy:polished_phosphorus"
+  },
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "medievalalchemy:polished_phosphorus_stairs"
+  }
+}

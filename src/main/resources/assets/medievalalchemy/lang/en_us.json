@@ -153,5 +153,8 @@
   "block.medievalalchemy.onyx_block": "Onyx block",
   "block.medievalalchemy.opal_block": "Opal block",
   "block.medievalalchemy.amber_block": "Amber block",
-  "block.medievalalchemy.kettle": "Kettle"
+  "block.medievalalchemy.kettle": "Kettle",
+  "block.medievalalchemy.comfrey": "Comfrey",
+  "block.medievalalchemy.plantain": "Plantain",
+  "block.medievalalchemy.wild_tea": "Wild tea"
 }

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_polished_niter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "medievalalchemy:polished_niter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "medievalalchemy:polished_niter_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_polished_niter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "medievalalchemy:polished_niter_slab"
+    ]
+  }
+}

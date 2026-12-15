@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "medievalalchemy:wild_tea",
+    "medievalalchemy:mortar_and_pestle"
+  ],
+  "result": {
+    "id": "medievalalchemy:tea_seeds"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_phosphorus_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "medievalalchemy:phosphorus_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "medievalalchemy:phosphorus_bricks_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_phosphorus_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "medievalalchemy:phosphorus_bricks_wall"
+    ]
+  }
+}

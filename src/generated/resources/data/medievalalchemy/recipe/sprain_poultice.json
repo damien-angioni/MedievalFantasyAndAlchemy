@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "medievalalchemy:mortar_and_pestle",
+    "medievalalchemy:comfrey",
+    "medievalalchemy:plantain",
+    "minecraft:clay_ball"
+  ],
+  "result": {
+    "id": "medievalalchemy:sprain_poultice"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "amber",
+  "key": {
+    "A": "medievalalchemy:amber"
+  },
+  "pattern": [
+    "AAA",
+    "AAA",
+    "AAA"
+  ],
+  "result": {
+    "id": "medievalalchemy:amber_block"
+  }
+}

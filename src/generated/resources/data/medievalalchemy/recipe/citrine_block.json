@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "citrine",
+  "key": {
+    "C": "medievalalchemy:citrine"
+  },
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "result": {
+    "id": "medievalalchemy:citrine_block"
+  }
+}

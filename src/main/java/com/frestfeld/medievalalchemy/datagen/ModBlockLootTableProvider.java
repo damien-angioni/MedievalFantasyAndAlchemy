@@ -55,7 +55,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 ModBlocks.POLISHED_NITER_WALL, ModBlocks.NITER_BRICKS, ModBlocks.NITER_BRICKS_STAIRS,
                 ModBlocks.NITER_BRICKS_WALL, ModBlocks.RAW_LEAD_BLOCK, ModBlocks.LEAD_BLOCK, ModBlocks.STEEL_BLOCK,
                 ModBlocks.WOOTZ_BLOCK, ModBlocks.CITRINE_BLOCK, ModBlocks.OPAL_BLOCK, ModBlocks.ONYX_BLOCK,
-                ModBlocks.AMBER_BLOCK, ModBlocks.KETTLE
+                ModBlocks.AMBER_BLOCK, ModBlocks.KETTLE, ModBlocks.COMFREY,ModBlocks.PLANTAIN,
+                ModBlocks.WILD_TEA
         ).forEach(block -> dropSelf(block.get()));
 
         // Slabs

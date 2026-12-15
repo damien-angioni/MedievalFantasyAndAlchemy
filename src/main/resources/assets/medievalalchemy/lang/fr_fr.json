@@ -153,5 +153,8 @@
   "block.medievalalchemy.onyx_block": "Bloc d'onyx",
   "block.medievalalchemy.opal_block": "Bloc d'opale",
   "block.medievalalchemy.amber_block": "Bloc d'ambre",
-  "block.medievalalchemy.kettle": "Bouilloire"
+  "block.medievalalchemy.kettle": "Bouilloire",
+  "block.medievalalchemy.comfrey": "Consoude",
+  "block.medievalalchemy.plantain": "Plantain",
+  "block.medievalalchemy.wild_tea": "Thé sauvage"
 }

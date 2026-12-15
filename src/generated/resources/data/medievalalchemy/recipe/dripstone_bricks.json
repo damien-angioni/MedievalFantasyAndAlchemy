@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "dripstone",
+  "key": {
+    "P": "medievalalchemy:polished_dripstone"
+  },
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "result": {
+    "count": 4,
+    "id": "medievalalchemy:dripstone_bricks"
+  }
+}

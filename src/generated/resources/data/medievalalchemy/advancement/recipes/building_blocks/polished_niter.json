@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_niter_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "medievalalchemy:niter_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "medievalalchemy:polished_niter"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_niter_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "medievalalchemy:polished_niter"
+    ]
+  }
+}

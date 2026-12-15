@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lead",
+  "key": {
+    "W": "medievalalchemy:wootz_nugget"
+  },
+  "pattern": [
+    "WWW",
+    "WWW",
+    "WWW"
+  ],
+  "result": {
+    "id": "medievalalchemy:wootz_ingot"
+  }
+}

@@ -84,6 +84,9 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.TEA_SEEDS);
                 output.accept(ModItems.TEA_LEAVES);
                 output.accept(ModItems.OXIDED_TEA_LEAVES);
+                output.accept(ModBlocks.COMFREY);
+                output.accept(ModBlocks.PLANTAIN);
+                output.accept(ModBlocks.WILD_TEA);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_CONSUMABLES_TAB = CREATIVE_MODE_TABS.register("medieval_consumables_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModItems.SPRAIN_POULTICE.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_consumables")))
