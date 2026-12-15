@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "experience": 0.25,
-  "group": "silver",
-  "ingredient": "medievalalchemy:deepslate_silver_ore",
-  "result": {
-    "id": "medievalalchemy:silver_ingot"
-  }
-}

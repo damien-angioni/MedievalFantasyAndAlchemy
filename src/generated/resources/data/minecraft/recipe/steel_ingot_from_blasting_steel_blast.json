@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:blasting",
-  "experience": 0.25,
-  "group": "steels",
-  "ingredient": "medievalalchemy:steel_blast",
-  "result": {
-    "id": "medievalalchemy:steel_ingot"
-  }
-}

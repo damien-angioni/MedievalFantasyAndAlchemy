@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:blasting",
-  "experience": 0.25,
-  "group": "silver",
-  "ingredient": "medievalalchemy:silver_ore",
-  "result": {
-    "id": "medievalalchemy:silver_ingot"
-  }
-}

@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "experience": 0.25,
-  "group": "tin",
-  "ingredient": "medievalalchemy:raw_tin",
-  "result": {
-    "id": "medievalalchemy:tin_ingot"
-  }
-}

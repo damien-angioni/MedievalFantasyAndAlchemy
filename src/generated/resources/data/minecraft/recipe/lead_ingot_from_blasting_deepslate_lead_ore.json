@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:blasting",
-  "experience": 0.25,
-  "group": "lead",
-  "ingredient": "medievalalchemy:deepslate_lead_ore",
-  "result": {
-    "id": "medievalalchemy:lead_ingot"
-  }
-}

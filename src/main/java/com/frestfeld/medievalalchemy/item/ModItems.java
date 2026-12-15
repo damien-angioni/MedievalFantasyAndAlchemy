@@ -10,6 +10,10 @@ import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
+
+
+
 
 public class ModItems {
     // Register for NeoForge items management
@@ -26,14 +30,25 @@ public class ModItems {
             ()-> new Item.Properties()
                     .stacksTo(64));
     public static final DeferredItem<Item> TEA_SEEDS = ITEMS.registerItem("tea_seeds",
-            properties -> new net.minecraft.world.item.BlockItem((net.minecraft.world.level.block.Block) ModBlocks.TEA_CROP.get(), properties.stacksTo(64)));
+            properties -> new net.minecraft.world.item.BlockItem(
+                    (net.minecraft.world.level.block.Block) ModBlocks.TEA_CROP.get(),
+                    properties.stacksTo(64)
+                            .compostable(ContextIntProviders.COMPOSTABLE_LOW)
+            ));
 
     public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
-            ()-> new Item.Properties()
-                    .stacksTo(64).food(ModFoods.TEA_LEAVES));
+            () -> new Item.Properties()
+                    .stacksTo(64)
+                    .food(ModFoods.TEA_LEAVES)
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW));
+
     public static final DeferredItem<Item> OXIDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxided_tea_leaves",
-            ()-> new Item.Properties()
-                    .stacksTo(64).food(ModFoods.OXYDED_TEA_LEAVES));
+            () -> new Item.Properties()
+                    .stacksTo(64)
+                    .food(ModFoods.OXYDED_TEA_LEAVES)
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW));
+
+
     public static final DeferredItem<Item> BRONZE_BLAST = ITEMS.registerSimpleItem("bronze_blast",
             ()-> new Item.Properties()
                     .stacksTo(64));
@@ -105,11 +120,11 @@ public class ModItems {
     public static final DeferredItem<Item> EMERALD_PICKAXE = ITEMS.registerItem("emerald_pickaxe",
             properties -> new Item(properties.pickaxe(ModToolTiers.EMERALD, 1, -2.8f)));
     public static final DeferredItem<Item> EMERALD_SHOVEL = ITEMS.registerItem("emerald_shovel",
-            properties -> new ShovelItem(ModToolTiers.EMERALD, 1.5f, -3.0f, properties));
+            properties -> new Item(properties.shovel(ModToolTiers.EMERALD, 1.5f, -3.0f)));
     public static final DeferredItem<Item> EMERALD_AXE = ITEMS.registerItem("emerald_axe",
-            properties -> new AxeItem(ModToolTiers.EMERALD, 5, -3.0f, properties));
+            properties -> new Item(properties.axe(ModToolTiers.EMERALD, 5, -3.0f)));
     public static final DeferredItem<Item> EMERALD_HOE = ITEMS.registerItem("emerald_hoe",
-            properties -> new HoeItem(ModToolTiers.EMERALD, 0, -3.0f, properties));
+            properties -> new Item(properties.hoe(ModToolTiers.EMERALD, 0, -3.0f)));
     public static final DeferredItem<Item> EMERALD_SPEAR = ITEMS.registerItem("emerald_spear",
             properties -> new Item(properties.spear(ModToolTiers.EMERALD, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
     public static final DeferredItem<Item> EMERALD_HELMET = ITEMS.registerItem("emerald_helmet",
@@ -125,11 +140,11 @@ public class ModItems {
     public static final DeferredItem<Item> RUBY_PICKAXE = ITEMS.registerItem("ruby_pickaxe",
             properties -> new Item(properties.pickaxe(ModToolTiers.RUBY, 1, -2.8f)));
     public static final DeferredItem<Item> RUBY_SHOVEL = ITEMS.registerItem("ruby_shovel",
-            properties -> new ShovelItem(ModToolTiers.RUBY, 1.5f, -3.0f, properties));
+            properties -> new Item(properties.shovel(ModToolTiers.RUBY, 1.5f, -3.0f)));
     public static final DeferredItem<Item> RUBY_AXE = ITEMS.registerItem("ruby_axe",
-            properties -> new AxeItem(ModToolTiers.RUBY, 7, -3.2f, properties));
+            properties -> new Item(properties.axe(ModToolTiers.RUBY, 7, -3.2f)));
     public static final DeferredItem<Item> RUBY_HOE = ITEMS.registerItem("ruby_hoe",
-            properties -> new HoeItem(ModToolTiers.RUBY, -1.0f, -2.0f, properties));
+            properties -> new Item(properties.hoe(ModToolTiers.RUBY, -1.0f, -2.0f)));
     public static final DeferredItem<Item> RUBY_SPEAR = ITEMS.registerItem("ruby_spear",
             properties -> new Item(properties.spear(ModToolTiers.RUBY, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
     public static final DeferredItem<Item> RUBY_HELMET = ITEMS.registerItem("ruby_helmet",
@@ -145,11 +160,11 @@ public class ModItems {
     public static final DeferredItem<Item> BRONZE_PICKAXE = ITEMS.registerItem("bronze_pickaxe",
             properties -> new Item(properties.pickaxe(ModToolTiers.EMERALD, 0, -2.8f)));
     public static final DeferredItem<Item> BRONZE_SHOVEL = ITEMS.registerItem("bronze_shovel",
-            properties -> new ShovelItem(ModToolTiers.EMERALD, 0.5f, -3.0f, properties));
+            properties -> new Item(properties.shovel(ModToolTiers.EMERALD, 0.5f, -3.0f)));
     public static final DeferredItem<Item> BRONZE_AXE = ITEMS.registerItem("bronze_axe",
-            properties -> new AxeItem(ModToolTiers.EMERALD, 5, -3.1f, properties));
+            properties -> new Item(properties.axe(ModToolTiers.EMERALD, 5, -3.1f)));
     public static final DeferredItem<Item> BRONZE_HOE = ITEMS.registerItem("bronze_hoe",
-            properties -> new HoeItem(ModToolTiers.EMERALD, -3f, -1.0f, properties));
+            properties -> new Item(properties.hoe(ModToolTiers.EMERALD, -3f, -1.0f)));
     public static final DeferredItem<Item> BRONZE_SPEAR = ITEMS.registerItem("bronze_spear",
             properties -> new Item(properties.spear(ModToolTiers.EMERALD, 0.95f, 0.7f, 0.7f,  3.5f, 13f, 8.5f, 5.1f, 13.37f, 4.67f)));
     public static final DeferredItem<Item> BRONZE_HELMET = ITEMS.registerItem("bronze_helmet",
@@ -160,6 +175,7 @@ public class ModItems {
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.BRONZE_ARMOR_MATERIAL, ArmorType.LEGGINGS)));
     public static final DeferredItem<Item> BRONZE_BOOTS = ITEMS.registerItem("bronze_boots",
             properties -> new Item(properties.humanoidArmor(ModArmorMaterials.BRONZE_ARMOR_MATERIAL, ArmorType.BOOTS)));
+
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }

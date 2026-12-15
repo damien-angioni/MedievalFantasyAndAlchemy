@@ -19,7 +19,6 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jetbrains.annotations.Nullable;
 
 public class KettleBlock extends HorizontalDirectionalBlock {
-    public static final MapCodec<KettleBlock> CODEC = simpleCodec(KettleBlock::new);
 
     private static final VoxelShape SHAPE_NS = Shapes.or(
             Block.box(4.0D, 7.8D, 4.0D, 12.0D, 13.8D, 12.0D),
@@ -34,11 +33,6 @@ public class KettleBlock extends HorizontalDirectionalBlock {
     public KettleBlock(Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH));
-    }
-
-    @Override
-    protected MapCodec<? extends HorizontalDirectionalBlock> codec() {
-        return CODEC;
     }
 
     @Override
