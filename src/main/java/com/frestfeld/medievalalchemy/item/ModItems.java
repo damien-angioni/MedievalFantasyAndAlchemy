@@ -5,6 +5,7 @@ import com.frestfeld.medievalalchemy.block.ModBlocks;
 import com.frestfeld.medievalalchemy.food.ModFoods;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.bus.api.IEventBus;
@@ -35,19 +36,6 @@ public class ModItems {
                     properties.stacksTo(64)
                             .compostable(ContextIntProviders.COMPOSTABLE_LOW)
             ));
-
-    public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
-            () -> new Item.Properties()
-                    .stacksTo(64)
-                    .food(ModFoods.TEA_LEAVES)
-                    .compostable(ContextIntProviders.COMPOSTABLE_LOW));
-
-    public static final DeferredItem<Item> OXIDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxided_tea_leaves",
-            () -> new Item.Properties()
-                    .stacksTo(64)
-                    .food(ModFoods.OXYDED_TEA_LEAVES)
-                    .compostable(ContextIntProviders.COMPOSTABLE_LOW));
-
 
     public static final DeferredItem<Item> BRONZE_BLAST = ITEMS.registerSimpleItem("bronze_blast",
             ()-> new Item.Properties()
@@ -109,7 +97,23 @@ public class ModItems {
     public static final DeferredItem<Item> AMBER = ITEMS.registerSimpleItem("amber",
             ()-> new Item.Properties()
                     .stacksTo(64));
+    //consummables
+    public static final DeferredItem<Item> TEA_LEAVES = ITEMS.registerSimpleItem("tea_leaves",
+            () -> new Item.Properties()
+                    .stacksTo(64)
+                    .food(ModFoods.TEA_LEAVES)
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW));
 
+    public static final DeferredItem<Item> OXIDED_TEA_LEAVES = ITEMS.registerSimpleItem("oxided_tea_leaves",
+            () -> new Item.Properties()
+                    .stacksTo(64)
+                    .food(ModFoods.OXYDED_TEA_LEAVES)
+                    .compostable(ContextIntProviders.COMPOSTABLE_LOW));
+    public static final DeferredItem<EffectItem> SPRAIN_POULTICE = ITEMS.registerItem("sprain_poultice",
+            props -> new EffectItem(props,
+                    new EffectItem.Effect(MobEffects.REGENERATION, 20, 0)),
+            () -> new Item.Properties()
+                    .stacksTo(64));
     //tools
     public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.registerSimpleItem("mortar_and_pestle",
             ()-> new Item.Properties()

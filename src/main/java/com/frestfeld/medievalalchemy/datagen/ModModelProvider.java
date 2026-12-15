@@ -49,6 +49,7 @@ public class ModModelProvider extends ModelProvider{
         itemModels.generateFlatItem(ModItems.WOOTZ_INGOT.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.WOOTZ_NUGGET.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.AMBER.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.SPRAIN_POULTICE.get(), ModelTemplates.FLAT_ITEM);
         //Tools
         itemModels.generateFlatItem(ModItems.EMERALD_SWORD.get(), ModelTemplates.FLAT_ITEM);
         itemModels.generateFlatItem(ModItems.EMERALD_PICKAXE.get(), ModelTemplates.FLAT_ITEM);
