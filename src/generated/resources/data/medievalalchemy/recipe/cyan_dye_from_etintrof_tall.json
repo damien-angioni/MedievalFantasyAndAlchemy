@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "medievalalchemy:mortar_and_pestle",
+    "medievalalchemy:etintrof_tall"
+  ],
+  "result": {
+    "count": 2,
+    "id": "minecraft:cyan_dye"
+  }
+}

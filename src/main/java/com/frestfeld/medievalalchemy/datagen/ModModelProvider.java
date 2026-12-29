@@ -185,11 +185,18 @@ public class ModModelProvider extends ModelProvider{
 
         //Crops:
         blockModels.createCropBlock(ModBlocks.TEA_CROP.get(), TeaCropBlock.AGE, 0,1,2,3,4,5,6,7);
+
+        //Foods
+        itemModels.generateFlatItem(ModItems.MASHED_APPLE.get(), ModelTemplates.FLAT_ITEM);
+        itemModels.generateFlatItem(ModItems.APPLE_SAUCE.get(), ModelTemplates.FLAT_ITEM);
+
         //Plants
-        blockModels.createCrossBlock(ModBlocks.COMFREY.get(), BlockModelGenerators.PlantType.NOT_TINTED);
-        itemModels.generateFlatItem(ModBlocks.COMFREY.asItem(), ModelTemplates.FLAT_ITEM);
-        blockModels.createCrossBlock(ModBlocks.PLANTAIN.get(), BlockModelGenerators.PlantType.NOT_TINTED);
-        itemModels.generateFlatItem(ModBlocks.PLANTAIN.asItem(), ModelTemplates.FLAT_ITEM);
+        blockModels.createDoublePlant(ModBlocks.ETINTROF_TALL.get(), BlockModelGenerators.PlantType.NOT_TINTED);
+        itemModels.generateFlatItem(ModBlocks.ETINTROF_TALL.asItem(), ModelTemplates.FLAT_ITEM);
+        blockModels.createPlantWithDefaultItem(ModBlocks.COMFREY.get(), ModBlocks.POTTED_COMFREY.get(),
+                BlockModelGenerators.PlantType.NOT_TINTED);
+        blockModels.createPlantWithDefaultItem(ModBlocks.PLANTAIN.get(), ModBlocks.POTTED_PLANTAIN.get(),
+                BlockModelGenerators.PlantType.NOT_TINTED);
         blockModels.createCrossBlock(ModBlocks.WILD_TEA.get(), BlockModelGenerators.PlantType.NOT_TINTED);
         itemModels.generateFlatItem(ModBlocks.WILD_TEA.asItem(), ModelTemplates.FLAT_ITEM);
 

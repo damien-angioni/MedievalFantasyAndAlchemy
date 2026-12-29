@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "medievalalchemy:etintrof_tall",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "medievalalchemy:etintrof_tall"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "medievalalchemy:blocks/etintrof_tall"
+}

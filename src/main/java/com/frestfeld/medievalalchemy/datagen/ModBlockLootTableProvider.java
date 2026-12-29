@@ -15,6 +15,8 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DoublePlantBlock;
+import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
@@ -128,6 +130,12 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                                         .when(teaMatureCondition)
                                         .apply(SetItemCountFunction.setCount(ContextIntProviders.between(0, 2)))))
         );
+        // Plants
+        add(ModBlocks.ETINTROF_TALL.get(), block -> createSinglePropConditionTable(
+                block, DoublePlantBlock.HALF, DoubleBlockHalf.LOWER));
+        // Potted
+        add(ModBlocks.POTTED_COMFREY.get(), createPotFlowerItemTable(ModBlocks.COMFREY.get()));
+        add(ModBlocks.POTTED_PLANTAIN.get(), createPotFlowerItemTable(ModBlocks.PLANTAIN.get()));
     }
 
     protected LootTable.Builder createMultipleOreDrops(Block block, Item item, int minDrops, int maxDrops) {

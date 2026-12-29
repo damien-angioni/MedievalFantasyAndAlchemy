@@ -153,5 +153,12 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .addTags(BlockTags.INCORRECT_FOR_IRON_TOOL);
         tag(ModTags.Blocks.INCORRECT_FOR_BRONZE_TOOL)
                 .addTags(BlockTags.INCORRECT_FOR_IRON_TOOL);
+        // Plants
+        tag(BlockTags.FLOWERS).add(ModBlocks.getRK(ModBlocks.ETINTROF_TALL.get()));
+        // Potted
+        tag(BlockTags.FLOWER_POTS)
+                .add(ModBlocks.getRK(ModBlocks.POTTED_COMFREY.get()));
+        tag(BlockTags.FLOWER_POTS)
+                .add(ModBlocks.getRK(ModBlocks.POTTED_PLANTAIN.get()));
     }
 }

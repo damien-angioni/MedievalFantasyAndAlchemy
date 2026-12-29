@@ -669,7 +669,15 @@ public class ModBlocks {
                     .sound(SoundType.LANTERN)
                     .noOcclusion()));
 //flowers
-public static final DeferredBlock<FlowerBlock> COMFREY = registerBlock("comfrey",
+    public static final DeferredBlock<TallFlowerBlock> ETINTROF_TALL = registerBlock("etintrof_tall",
+        properties -> new TallFlowerBlock(
+                properties.mapColor(MapColor.PLANT)
+                        .noCollision()
+                        .instabreak()
+                        .sound(SoundType.GRASS)
+                        .offsetType(BlockBehaviour.OffsetType.XZ)
+                        .pushReaction(PushReaction.POPPED)));
+    public static final DeferredBlock<FlowerBlock> COMFREY = registerBlock("comfrey",
         properties -> new FlowerBlock(MobEffects.REGENERATION, 8.0F,
                 properties.mapColor(MapColor.PLANT)
                         .noCollision()
@@ -677,6 +685,11 @@ public static final DeferredBlock<FlowerBlock> COMFREY = registerBlock("comfrey"
                         .sound(SoundType.GRASS)
                         .offsetType(BlockBehaviour.OffsetType.XZ)
                         .pushReaction(PushReaction.POPPED)));
+    public static final DeferredBlock<FlowerPotBlock> POTTED_COMFREY = BLOCKS.registerBlock("potted_comfrey",
+            properties -> new FlowerPotBlock(COMFREY.get(),
+                    properties.instabreak()
+                            .noOcclusion()
+                            .pushReaction(PushReaction.POPPED)));
     public static final DeferredBlock<FlowerBlock> PLANTAIN = registerBlock("plantain",
             properties -> new FlowerBlock(MobEffects.INSTANT_HEALTH, 8.0F,
                     properties.mapColor(MapColor.PLANT)
@@ -684,6 +697,11 @@ public static final DeferredBlock<FlowerBlock> COMFREY = registerBlock("comfrey"
                             .instabreak()
                             .sound(SoundType.GRASS)
                             .offsetType(BlockBehaviour.OffsetType.XZ)
+                            .pushReaction(PushReaction.POPPED)));
+    public static final DeferredBlock<FlowerPotBlock> POTTED_PLANTAIN = BLOCKS.registerBlock("potted_plantain",
+            properties -> new FlowerPotBlock(PLANTAIN.get(),
+                    properties.instabreak()
+                            .noOcclusion()
                             .pushReaction(PushReaction.POPPED)));
     public static final DeferredBlock<FlowerBlock> WILD_TEA = registerBlock("wild_tea",
             properties -> new FlowerBlock(MobEffects.SPEED, 8.0F,

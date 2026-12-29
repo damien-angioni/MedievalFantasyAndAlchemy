@@ -15,6 +15,7 @@
   "item.medievalalchemy.emerald_chestplate": "Emerald chestplate",
   "item.medievalalchemy.emerald_leggings": "Emerald leggings",
   "item.medievalalchemy.emerald_boots": "Emerald boots",
+
   "item.medievalalchemy.ruby_sword": "Ruby sword",
   "item.medievalalchemy.ruby_pickaxe": "Ruby pickaxe",
   "item.medievalalchemy.ruby_axe": "Ruby axe",
@@ -25,6 +26,7 @@
   "item.medievalalchemy.ruby_chestplate": "Ruby chestplate",
   "item.medievalalchemy.ruby_leggings": "Ruby leggings",
   "item.medievalalchemy.ruby_boots": "Ruby boots",
+
   "item.medievalalchemy.bronze_sword": "Bronze spatha",
   "item.medievalalchemy.bronze_pickaxe": "Bronze pickaxe",
   "item.medievalalchemy.bronze_axe": "Bronze axe",
@@ -63,6 +65,8 @@
   "item.medievalalchemy.wootz_nugget": "Wootz nugget",
   "item.medievalalchemy.amber": "Amber",
   "item.medievalalchemy.sprain_poultice": "Sprain poultice",
+  "item.medievalalchemy.mashed_apple": "Mashed apple",
+  "item.medievalalchemy.apple_sauce": "Apple sauce",
 
   "block.medievalalchemy.tin_ore": "Tin ore",
   "block.medievalalchemy.deepslate_tin_ore": "Deepslate tin ore",
@@ -156,5 +160,8 @@
   "block.medievalalchemy.kettle": "Kettle",
   "block.medievalalchemy.comfrey": "Comfrey",
   "block.medievalalchemy.plantain": "Plantain",
-  "block.medievalalchemy.wild_tea": "Wild tea"
+  "block.medievalalchemy.wild_tea": "Wild tea",
+  "block.medievalalchemy.potted_comfrey": "Potted comfrey",
+  "block.medievalalchemy.potted_plantain": "Potted plantain",
+  "block.medievalalchemy.etintrof_tall": "Etintrof"
 }

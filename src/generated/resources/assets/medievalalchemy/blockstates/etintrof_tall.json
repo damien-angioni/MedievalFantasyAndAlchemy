@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "medievalalchemy:block/etintrof_tall_bottom"
+    },
+    "half=upper": {
+      "model": "medievalalchemy:block/etintrof_tall_top"
+    }
+  }
+}

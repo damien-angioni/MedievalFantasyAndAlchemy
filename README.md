@@ -1,84 +1,152 @@
 # 🧪 Medieval Alchemy Fantasy
 
-A Minecraft mod focused on medieval immersion, alchemy, and new resources.
+A Minecraft mod focused on medieval immersion, alchemy, historical resources, craftsmanship, and exploration.
 
 > ⚠️ This mod is currently in development. Features may change and no public release is available yet.
+🚧 Current Features (Work in Progress)
+🧱 Blocks & Building Materials
 
----
+___
+## A wide variety of decorative blocks and building materials to expand medieval architecture.
 
-## 🚧 Current Features (Work in Progress)
+### Lapis Bricks
 
-### 🧱 New Blocks & Materials
+* Fine Lapis Bricks
+* Large Lapis Bricks
+* Stair, Slab, and Wall variants
 
-* Emerald, Lapis, and Ruby bricks
-* New gem: **Ruby** (found in caves)
-* New ore: **Tin**
+### Stone Bricks
 
----
+* Andesite Bricks
+* Diorite Bricks
+* Granite Bricks
+* Stair, Slab, and Wall variants for each type
 
-### ⚒️ Metals & Crafting
+## Dripstone & Calcite
 
-* **Tin** replaces iron in:
+* Smooth Dripstone and Calcite
+* Dripstone and Calcite Bricks
+* Stair, Slab, and Wall variants
 
-  * Bucket
-  * Cauldron
-    *(more historically accurate for medieval setting)*
+### Nitre & Phosphorus
 
-* **Bronze system**:
+* Naturally generated Nitre and Phosphorus
+Smooth and Brick variants
+Stair, Slab, and Wall variants
+___
+* ## ⛏️ Ores, Gems & Natural Resources
 
-  * Crafted using tin, copper, and coal/charcoal
-  * Smelted in a blast furnace
-  * ⚠️ Currently has no gameplay use
+ New resources to discover through mining and exploration.
 
----
+### Ores
 
-### 🌿 Plants & Nature
+* Quartz Ore (Overworld)
+* Ruby Ore
+* Citrine Ore
+* Tin Ore
+* Lead Ore
+* Silver Ore
 
-* Wild plant: **Etintrof** *(only decorative purposes)*
-* Wild **Tea plants** in world generation
-* Tea system:
+###Gems & Precious Materials
 
-  * Convert wild tea into seeds
-  * Growable crop (8 growth stages)
-  * Harvest tea leaves
-  * Can be processed to create **Black Tea**
-  * ⚠️ No gameplay uses yet (planned)
+* Ruby
+* Citrine
+* Onyx
+* Opal
+* Amber
 
----
+### Metals & Alloys
 
-### ⚔️ Equipment
+* Tin
+* Silver
+* Lead
+* Bronze
+* Steel
+* Wootz Steel
 
-* Emerald tools and armor
-* Ruby tools and armor
+Each ore, gemstone, and alloy has its own corresponding storage block.
 
----
+### Geodes & Amber Deposits
 
-### ⚗️ Alchemy (Early Stage)
+* Naturally generated Geode Blocks and Amber Blocks.
+* Geode Blocks yield a random gemstone when obtained.
+* Geodes are the only way to obtain Onyx and Opal.
+## 🌿 Plants & Nature
 
-* Mortar and pestle to grind plants
-* Example item: **Crushed Apple** *(no gameplay use yet)*
+New wild plants, medicinal herbs, and crops.
 
----
+### Wild Plants
 
+* Comfrey
+* Plantain
+* Etintrof
+* Wild Tea Plants
+
+### Tea Cultivation
+
+* Wild Tea can be converted into seeds.
+* Tea can be cultivated as a crop.
+* 8 growth stages.
+* Harvestable Tea Leaves.
+___
+## 🍎 Food & Ingredients
+
+New ingredients and food items, including resources used in future crafting and alchemy systems.
+
+* Tea Leaves
+* Oxidized Tea Leaves
+* Mashed Apple
+* Apple Compote
+___
+## ⚗️ Alchemy & Medicine
+
+The foundations of a medieval alchemy and herbal medicine system.
+
+### Tools
+
+* Mortar and Pestle: used to grind ingredients.
+* Kettle: a placeable block, with functionality planned for the future.
+
+### Medicinal Preparations
+
+* Sprain Poultice: a medicinal item that can be applied to yourself or another player.
+___
+## ⚒️ Equipment & Crafting
+
+New equipment sets made from precious materials and alloys.
+
+### Complete Equipment Sets
+
+* Emerald: Tools, Weapons, and Armor.
+* Ruby: Tools, Weapons, and Armor.
+* Bronze: Tools, Weapons, and Armor.
+
+### Metalworking
+
+* Bronze crafted using tin, copper, and coal or charcoal.
+* Bronze smelting using a Blast Furnace.
+___
 ## 🚀 Planned Features
+* Expanded alchemy system inspired by historical medicine and alchemical practices.
+* More medicinal plants, ingredients, potions, and remedies.
+* Expanded uses for existing metals, alloys, and gemstones.
+* Luxury resources such as tea, silk, cashmere, and more.
+* Medieval-themed armor and equipment inspired by European, Middle Eastern, and Steppe cultures.
+* New villager professions and trading systems:
+  * Alchemist
+  * Goldsmith
+  * Tinsmith
+  * Tailor
+  * And more.
+* New structures, treasures, and hostile NPCs.
+* Expanded crafting systems, tools, and production methods.
+___
+### 🐞 Feedback & Suggestions
 
-* Alchemy system based on historical medicine and alchemical practices
-* Luxury resources such as tea, silk, and cashmere, and other
-* Gameplay purpose for bronze
-* Medieval themed armors (European, Middle-Eastern, Steppe cultures. And more)
-* New villager jobs and trades according to the features (Alchemist, Goldsmith, Tinsmith, Tailor, and more)
-* Structures, treasures, and hostile NPCs
-* Expanded crafting systems, tools, and production methods
+Suggestions, ideas, and feedback are always welcome!
 
----
-
-## 🐞 Feedback
-
-Suggestions and ideas are welcome!
-Open an issue to share feedback.
-
----
-
+Feel free to open an issue to report bugs, suggest new features, or share your ideas for the mod.
+___
 ## 👤 Author
 
-* Frestfeld
+### Frestfeld

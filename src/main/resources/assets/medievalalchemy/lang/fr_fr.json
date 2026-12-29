@@ -15,6 +15,7 @@
   "item.medievalalchemy.emerald_chestplate": "Cuirasse d'émeraude",
   "item.medievalalchemy.emerald_leggings": "Cuissardes d'émeraude",
   "item.medievalalchemy.emerald_boots": "Solerets d'émeraude",
+
   "item.medievalalchemy.ruby_sword": "Epée de rubis",
   "item.medievalalchemy.ruby_pickaxe": "Pioche de rubis",
   "item.medievalalchemy.ruby_axe": "Hache de rubis",
@@ -25,6 +26,7 @@
   "item.medievalalchemy.ruby_chestplate": "Cuirasse de rubis",
   "item.medievalalchemy.ruby_leggings": "Cuissardes de rubis",
   "item.medievalalchemy.ruby_boots": "Solerets de rubis",
+
   "item.medievalalchemy.bronze_sword": "Spatha de bronze",
   "item.medievalalchemy.bronze_pickaxe": "Pioche de bronze",
   "item.medievalalchemy.bronze_axe": "Hache de bronze",
@@ -63,6 +65,8 @@
   "item.medievalalchemy.wootz_nugget": "Pépite d'acier wootz",
   "item.medievalalchemy.amber": "Ambre",
   "item.medievalalchemy.sprain_poultice": "Onguent à entorse",
+  "item.medievalalchemy.mashed_apple": "Pomme écrasée",
+  "item.medievalalchemy.apple_sauce": "Compote de pomme",
 
   "block.medievalalchemy.tin_ore": "Minerai d'étain",
   "block.medievalalchemy.deepslate_tin_ore": "Minerai d'étain dans l'ardoise",
@@ -156,5 +160,8 @@
   "block.medievalalchemy.kettle": "Bouilloire",
   "block.medievalalchemy.comfrey": "Consoude",
   "block.medievalalchemy.plantain": "Plantain",
-  "block.medievalalchemy.wild_tea": "Thé sauvage"
+  "block.medievalalchemy.wild_tea": "Thé sauvage",
+  "block.medievalalchemy.potted_comfrey": "Pot de consoude",
+  "block.medievalalchemy.potted_plantain": "Pot de plantain",
+  "block.medievalalchemy.etintrof_tall": "Etintrof"
 }

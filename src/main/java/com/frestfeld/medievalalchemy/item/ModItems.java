@@ -6,10 +6,14 @@ import com.frestfeld.medievalalchemy.food.ModFoods;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.*;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
@@ -115,7 +119,24 @@ public class ModItems {
                     new EffectItem.Effect(MobEffects.REGENERATION, 20, 0)),
             () -> new Item.Properties()
                     .stacksTo(64));
-    //tools
+    //Foods
+    public static final DeferredItem<Item> MASHED_APPLE = ITEMS.registerSimpleItem("mashed_apple",
+            props -> props.food(new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationModifier(0.425f)
+                    .build())
+    );
+    public static final DeferredItem<Item> APPLE_SAUCE = ITEMS.registerSimpleItem("apple_sauce",
+            props -> props
+                    .stacksTo(64)
+                    .food(new FoodProperties.Builder()
+                            .nutrition(8)
+                            .saturationModifier(0.3f)
+                            .build())
+                    .usingConvertsTo(Items.BOWL)
+    );
+
+    //Alchemy tools
     public static final DeferredItem<Item> MORTAR_AND_PESTLE = ITEMS.register("mortar_and_pestle",
             registryName -> new Item(new Item.Properties()
                     .setId(ResourceKey.create(Registries.ITEM, registryName))
@@ -198,6 +219,23 @@ public class ModItems {
 
     public static ResourceKey<Item> getRK(Item item){
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
+    }
+    public class ModItemEvents {
+
+        public static void onEntityInteract(PlayerInteractEvent.EntityInteract event) {
+            // Seulement en sneak, et seulement pour nos items à effet
+            if (!event.getEntity().isShiftKeyDown()) return;
+
+            ItemStack stack = event.getItemStack();
+            if (!(stack.getItem() instanceof EffectItem item)) return;
+            if (!(event.getTarget() instanceof LivingEntity target)) return;
+
+            InteractionResult result = item.applyOnTarget(stack, event.getEntity(), target);
+
+            // Annule l'interaction vanilla de l'entité
+            event.setCancellationResult(result);
+            event.setCanceled(true);
+        }
     }
     // load the items register on Mod Event Bus at start.
     public static void register(IEventBus modEventBus) {

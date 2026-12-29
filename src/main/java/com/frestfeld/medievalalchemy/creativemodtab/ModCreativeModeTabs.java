@@ -84,6 +84,7 @@ public class ModCreativeModeTabs {
                 output.accept(ModItems.TEA_SEEDS);
                 output.accept(ModItems.TEA_LEAVES);
                 output.accept(ModItems.OXIDED_TEA_LEAVES);
+                output.accept(ModBlocks.ETINTROF_TALL);
                 output.accept(ModBlocks.COMFREY);
                 output.accept(ModBlocks.PLANTAIN);
                 output.accept(ModBlocks.WILD_TEA);
@@ -93,6 +94,8 @@ public class ModCreativeModeTabs {
             .withTabsBefore(Identifier.fromNamespaceAndPath(MedievalFantasyAndAlchemy.MODID,"medieval_ingredients_tab"))
             .displayItems((itemDisplayParameters, output) -> {
                 output.accept(ModItems.SPRAIN_POULTICE);
+                output.accept(ModItems.MASHED_APPLE);
+                output.accept(ModItems.APPLE_SAUCE);
             }).build());
     public static  final Supplier<CreativeModeTab> MEDIEVAL_BLOCKS_TAB = CREATIVE_MODE_TABS.register("medieval_blocks_tab", ()-> CreativeModeTab.builder().icon(() -> new ItemStack((ModBlocks.SMALL_LAPIS_LAZULI_BRICKS.get())))
             .title(Component.translatable(("creativetab.medievalalchemy.medieval_blocks")))

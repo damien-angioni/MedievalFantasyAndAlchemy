@@ -6,6 +6,7 @@ import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.recipes.SimpleCookingRecipeBuilder;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -881,6 +882,19 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy(getHasName(ModItems.MORTAR_AND_PESTLE.get()), has(ModItems.MORTAR_AND_PESTLE))
                 .save(output);
 
+        //Food
+        shapeless(RecipeCategory.FOOD, ModItems.MASHED_APPLE.get())
+                .requires(ModItems.MORTAR_AND_PESTLE.get())
+                .requires(Items.APPLE)
+                .unlockedBy("has_apple", has(Items.APPLE))
+                .save(output);
+        shapeless(RecipeCategory.FOOD, ModItems.APPLE_SAUCE.get())
+                .requires(Items.BOWL)
+                .requires(ModItems.MASHED_APPLE.get())
+                .requires(Items.SUGAR)
+                .unlockedBy("has_mashed_apple", has(ModItems.MASHED_APPLE.get()))
+                .save(output);
+
         //No group
         shaped(RecipeCategory.TOOLS, ModItems.MORTAR_AND_PESTLE.get())
                 .pattern("S")
@@ -889,5 +903,10 @@ public class ModRecipeProvider extends RecipeProvider {
                 .define('B', Items.BOWL)
                 .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
                 .save(output);
+        shapeless(RecipeCategory.MISC, Items.DYE.pick(DyeColor.CYAN), 2)
+                .requires(ModItems.MORTAR_AND_PESTLE.get())
+                .requires(ModBlocks.ETINTROF_TALL.get())
+                .unlockedBy("has_etintrof_tall", has(ModBlocks.ETINTROF_TALL.get()))
+                .save(output, "medievalalchemy:cyan_dye_from_etintrof_tall");
     }
 }

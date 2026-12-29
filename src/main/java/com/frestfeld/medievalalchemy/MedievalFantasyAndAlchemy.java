@@ -36,6 +36,7 @@ public class MedievalFantasyAndAlchemy {
     public MedievalFantasyAndAlchemy(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
+        NeoForge.EVENT_BUS.addListener(ModItems.ModItemEvents::onEntityInteract);
 
         ModCreativeModeTabs.register(modEventBus);
 
