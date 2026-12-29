@@ -189,6 +189,10 @@ public class ModCreativeModeTabs {
                 output.accept(ModBlocks.NITER_BRICKS_STAIRS);
                 output.accept(ModBlocks.NITER_BRICKS_SLAB);
                 output.accept(ModBlocks.NITER_BRICKS_WALL);
+                output.accept(ModBlocks.DRIED_MUD_BRICKS);
+                output.accept(ModBlocks.DRIED_MUD_BRICKS_STAIRS);
+                output.accept(ModBlocks.DRIED_MUD_BRICKS_SLAB);
+                output.accept(ModBlocks.DRIED_MUD_BRICKS_WALL);
                 output.accept(ModBlocks.AMBER_BLOCK);
             }).build());
     public static void register(IEventBus eventBus) {

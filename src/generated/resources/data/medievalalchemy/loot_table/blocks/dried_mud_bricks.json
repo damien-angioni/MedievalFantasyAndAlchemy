@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "medievalalchemy:dried_mud_bricks"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "medievalalchemy:blocks/dried_mud_bricks"
+}

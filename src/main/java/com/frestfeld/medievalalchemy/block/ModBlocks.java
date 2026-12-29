@@ -647,6 +647,34 @@ public class ModBlocks {
             .mapColor(MapColor.COLOR_ORANGE)
             .instrument(NoteBlockInstrument.BASEDRUM)
     ));
+    public static final DeferredBlock<Block> DRIED_MUD_BRICKS = registerBlock("dried_mud_bricks", properties -> new Block(properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.SAND)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> DRIED_MUD_BRICKS_STAIRS = registerBlock("dried_mud_bricks_stairs", properties -> new StairBlock(ModBlocks.GRANITE_BRICKS.get().defaultBlockState(), properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.SAND)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> DRIED_MUD_BRICKS_SLAB = registerBlock("dried_mud_bricks_slab", properties -> new SlabBlock(properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.SAND)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
+    public static final DeferredBlock<Block> DRIED_MUD_BRICKS_WALL = registerBlock("dried_mud_bricks_wall", properties -> new WallBlock(properties
+            .strength(1.5F, 6.0F)
+            .requiresCorrectToolForDrops()
+            .sound(SoundType.STONE)
+            .mapColor(MapColor.SAND)
+            .instrument(NoteBlockInstrument.BASEDRUM)
+    ));
 
     //crops
     public static final DeferredBlock<Block> TEA_CROP = BLOCKS.registerBlock("tea_crop", properties ->

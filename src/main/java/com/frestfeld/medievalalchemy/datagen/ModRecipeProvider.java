@@ -16,6 +16,7 @@ import java.util.List;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.level.block.Blocks;
 
 public class ModRecipeProvider extends RecipeProvider {
 
@@ -681,6 +682,18 @@ public class ModRecipeProvider extends RecipeProvider {
                 .save(output);
         slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_BRICKS_SLAB.get(), ModBlocks.PHOSPHORUS_BRICKS.get());
         wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.PHOSPHORUS_BRICKS_WALL.get(), ModBlocks.PHOSPHORUS_BRICKS);
+
+        // Dried Mudbricks group
+        SimpleCookingRecipeBuilder.smelting(Ingredient.of(Blocks.MUD_BRICKS),RecipeCategory.BUILDING_BLOCKS,CookingBookCategory.BLOCKS,ModBlocks.DRIED_MUD_BRICKS.get(),0.1f,200)
+                .unlockedBy(getHasName(Blocks.MUD_BRICKS), has(Blocks.MUD_BRICKS))
+                .group("dried_mud_bricks")
+                .save(output);
+        stairBuilder(ModBlocks.DRIED_MUD_BRICKS_STAIRS.get(), Ingredient.of(ModBlocks.DRIED_MUD_BRICKS))
+                .unlockedBy(getHasName(ModBlocks.DRIED_MUD_BRICKS.get()), has(ModBlocks.DRIED_MUD_BRICKS))
+                .group("dried_mud_bricks")
+                .save(output);
+        slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIED_MUD_BRICKS_SLAB.get(), ModBlocks.DRIED_MUD_BRICKS.get());
+        wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIED_MUD_BRICKS_WALL.get(), ModBlocks.DRIED_MUD_BRICKS);
 
         //Niter group
         stairBuilder(ModBlocks.NITER_STAIRS.get(), Ingredient.of(ModBlocks.NITER_BLOCK))

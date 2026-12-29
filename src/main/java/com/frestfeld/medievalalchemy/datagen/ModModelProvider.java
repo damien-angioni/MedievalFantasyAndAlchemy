@@ -164,6 +164,10 @@ public class ModModelProvider extends ModelProvider{
                 .stairs(ModBlocks.NITER_BRICKS_STAIRS.get())
                 .slab(ModBlocks.NITER_BRICKS_SLAB.get())
                 .wall(ModBlocks.NITER_BRICKS_WALL.get());
+        blockModels.family(ModBlocks.DRIED_MUD_BRICKS.get())
+                .stairs(ModBlocks.DRIED_MUD_BRICKS_STAIRS.get())
+                .slab(ModBlocks.DRIED_MUD_BRICKS_SLAB.get())
+                .wall(ModBlocks.DRIED_MUD_BRICKS_WALL.get());
         blockModels.createTrivialCube(ModBlocks.LEAD_ORE.get());
         blockModels.createTrivialCube(ModBlocks.DEEPSLATE_LEAD_ORE.get());
         blockModels.createTrivialCube(ModBlocks.RAW_LEAD_BLOCK.get());

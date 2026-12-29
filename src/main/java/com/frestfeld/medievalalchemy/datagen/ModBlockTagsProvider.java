@@ -138,7 +138,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.PHOSPHORUS_BRICKS_WALL.get()))
                 .add(ModBlocks.getRK(ModBlocks.NITER_WALL.get()))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_NITER_WALL.get()))
-                .add(ModBlocks.getRK(ModBlocks.NITER_BRICKS_WALL.get()));
+                .add(ModBlocks.getRK(ModBlocks.NITER_BRICKS_WALL.get()))
+                .add(ModBlocks.getRK(ModBlocks.DRIED_MUD_BRICKS_WALL.get()));
         tag(BlockTags.SMALL_FLOWERS)
                 .add(ModBlocks.getRK(ModBlocks.COMFREY.get()))
                 .add(ModBlocks.getRK(ModBlocks.PLANTAIN.get()))

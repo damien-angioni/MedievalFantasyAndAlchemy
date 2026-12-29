@@ -55,7 +55,8 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 ModBlocks.PHOSPHORUS_BRICKS_WALL, ModBlocks.NITER_BLOCK, ModBlocks.NITER_STAIRS, ModBlocks.NITER_WALL,
                 ModBlocks.CHISELED_NITER, ModBlocks.POLISHED_NITER, ModBlocks.POLISHED_NITER_STAIRS,
                 ModBlocks.POLISHED_NITER_WALL, ModBlocks.NITER_BRICKS, ModBlocks.NITER_BRICKS_STAIRS,
-                ModBlocks.NITER_BRICKS_WALL, ModBlocks.RAW_LEAD_BLOCK, ModBlocks.LEAD_BLOCK, ModBlocks.STEEL_BLOCK,
+                ModBlocks.NITER_BRICKS_WALL,ModBlocks.DRIED_MUD_BRICKS, ModBlocks.DRIED_MUD_BRICKS_STAIRS,
+                ModBlocks.DRIED_MUD_BRICKS_WALL, ModBlocks.RAW_LEAD_BLOCK, ModBlocks.LEAD_BLOCK, ModBlocks.STEEL_BLOCK,
                 ModBlocks.WOOTZ_BLOCK, ModBlocks.CITRINE_BLOCK, ModBlocks.OPAL_BLOCK, ModBlocks.ONYX_BLOCK,
                 ModBlocks.AMBER_BLOCK, ModBlocks.KETTLE, ModBlocks.COMFREY,ModBlocks.PLANTAIN,
                 ModBlocks.WILD_TEA
@@ -68,7 +69,7 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
                 ModBlocks.POLISHED_DRIPSTONE_SLAB, ModBlocks.DRIPSTONE_BRICKS_SLAB, ModBlocks.POLISHED_CALCITE_SLAB,
                 ModBlocks.CALCITE_BRICKS_SLAB, ModBlocks.PHOSPHORUS_SLAB, ModBlocks.POLISHED_PHOSPHORUS_SLAB,
                 ModBlocks.PHOSPHORUS_BRICKS_SLAB, ModBlocks.NITER_SLAB, ModBlocks.POLISHED_NITER_SLAB,
-                ModBlocks.NITER_BRICKS_SLAB
+                ModBlocks.NITER_BRICKS_SLAB,ModBlocks.DRIED_MUD_BRICKS_SLAB
         ).forEach(slab -> add(slab.get(), this::createSlabItemTable));
 
         // Ores
